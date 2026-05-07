@@ -4,6 +4,8 @@ import Layout from '../../../layouts/Layout.astro';
 import { formatPostDate, listBlogCategories, slugifyTerm, sortPostsDesc, toBlogSummary } from '../../../lib/blog';
 import { siteConfig } from '../../../lib/site';
 
+const POSTS_PER_PAGE = 8;
+
 export async function getStaticPaths() {
   const posts = sortPostsDesc(await getCollection('blog'));
   const categories = listBlogCategories(posts);
@@ -25,17 +27,28 @@ interface Props {
 const { category } = Astro.props;
 const rawPosts = sortPostsDesc(await getCollection('blog'));
 const categories = listBlogCategories(rawPosts);
-const posts = rawPosts
+const allPosts = rawPosts
   .map(toBlogSummary)
   .filter((post) => post.categories.some((item) => slugifyTerm(item) === category.slug));
+const totalPages = Math.max(1, Math.ceil(allPosts.length / POSTS_PER_PAGE));
+const currentPage = 1;
+const posts = allPosts.slice(0, POSTS_PER_PAGE);
+
+function getPageHref(page: number): string {
+  return page <= 1 ? `/blog/category/${category.slug}/` : `/blog/category/${category.slug}/page-${page}/`;
+}
 ---
 
 <Layout title={`blog · ${category.name}`} description={`Posts in ${category.name}`} currentPath={`/blog/category/${category.slug}/`}>
   <section class="blog-header">
     <h1>{siteConfig.blogName}</h1>
     <p>
-      Category: <strong>{category.name}</strong> ({posts.length})
+      Category: <strong>{category.name}</strong> ({allPosts.length})
     </p>
+    <form class="blog-search-form" action="/blog/search/" method="get">
+      <input class="blog-search-input" type="search" name="q" placeholder="Search posts" data-i18n-placeholder="search_placeholder" />
+      <button class="blog-search-button" type="submit" data-i18n-key="search_button">Search</button>
+    </form>
     <div class="blog-category-filter">
       <a href="/blog/">all</a>
       {
@@ -80,4 +93,48 @@ const posts = rawPosts
       }
     </ul>
   )}
+
+  {
+    totalPages > 1 && (
+      <nav class="pagination" aria-label="Category pagination">
+        <ul class="pagination-list">
+          {currentPage > 1 ? (
+            <li>
+              <a class="pagination-link" href={getPageHref(currentPage - 1)} data-i18n-key="pagination_prev">
+                Previous
+              </a>
+            </li>
+          ) : (
+            <li>
+              <span class="pagination-link pagination-link--disabled" data-i18n-key="pagination_prev">
+                Previous
+              </span>
+            </li>
+          )}
+
+          {Array.from({ length: totalPages }, (_, index) => index + 1).map((page) => (
+            <li>
+              <a class={page === currentPage ? 'pagination-link active' : 'pagination-link'} href={getPageHref(page)}>
+                {page}
+              </a>
+            </li>
+          ))}
+
+          {currentPage < totalPages ? (
+            <li>
+              <a class="pagination-link" href={getPageHref(currentPage + 1)} data-i18n-key="pagination_next">
+                Next
+              </a>
+            </li>
+          ) : (
+            <li>
+              <span class="pagination-link pagination-link--disabled" data-i18n-key="pagination_next">
+                Next
+              </span>
+            </li>
+          )}
+        </ul>
+      </nav>
+    )
+  }
 </Layout>
