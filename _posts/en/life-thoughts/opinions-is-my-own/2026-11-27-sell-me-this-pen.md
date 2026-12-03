@@ -4,10 +4,10 @@ categories:
 date: 2026-11-27
 description: '"Sell me this pen."'
 lang: en
-last_updated: 2026-11-27
+last_updated: 2026-12-03
 tags:
   - 생각
-title: 이 펜을 나에게 팔아보세요
+title: Sell me this pen.
 translation_key: sell-me-this-pen
 ---
 
