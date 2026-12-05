@@ -7,9 +7,11 @@ import sys
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import nullcontext
 from datetime import datetime, time, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from threading import Lock
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from zoneinfo import ZoneInfo
 
@@ -18,6 +20,7 @@ ZONE = ZoneInfo("America/Vancouver")
 ATOM = "{http://www.w3.org/2005/Atom}"
 RSS1 = "{http://purl.org/rss/1.0/}"
 DC_DATE = "{http://purl.org/dc/elements/1.1/}date"
+SUBSTACK_REQUEST = Lock()
 
 
 def configured_sources(feeds, favorites):
@@ -88,11 +91,24 @@ def read_feed(xml, source):
 
 
 def fetch_feed(source):
-    result = subprocess.run(
-        ["curl", "--fail", "--silent", "--show-error", "--location", "--proto", "=https", "--connect-timeout", "8", "--max-time", "30",
-         "--retry", "1", "--max-filesize", "16777216", source["feed"]],
-        stdout=subprocess.PIPE, check=True,
-    )
+    is_substack = (urlsplit(source["feed"]).hostname or "").endswith(".substack.com")
+    headers = []
+    if is_substack:
+        headers = [
+            "--user-agent", "WeeklyDigest/1.0 (+https://0xnefertt.github.io/resources/digest/)",
+            "--header", "Accept: application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.1",
+        ]
+    # These publications share one RSS service across their subdomains.
+    with SUBSTACK_REQUEST if is_substack else nullcontext():
+        result = subprocess.run(
+            ["curl", "--fail", "--silent", "--show-error", "--location", "--proto", "=https", "--connect-timeout", "8", "--max-time", "30",
+             "--retry", "1", "--max-filesize", "16777216", *headers, "--write-out",
+             "%{onerror}%{stderr}HTTP %{response_code}, server=%header{server}, cf-mitigated=%header{cf-mitigated}, cf-ray=%header{cf-ray}",
+             source["feed"]],
+            capture_output=True,
+        )
+    if result.returncode:
+        raise ValueError(" ".join(result.stderr.decode(errors="replace").splitlines()) or f"curl exited with status {result.returncode}")
     return read_feed(result.stdout, source)
 
 
