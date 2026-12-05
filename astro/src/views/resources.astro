@@ -1,77 +1,79 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import ResourceFavorites from "../components/ResourceFavorites.astro";
 import UsefulInfo from "../components/UsefulInfo.astro";
-import ResourceLinks from "../components/ResourceLinks.astro";
-import { localeFromPath, localizedPath, localeText } from "../lib/locale";
+import WeeklyDigest from "../components/WeeklyDigest.astro";
+import { digestWeeks, type DigestWeek } from "../lib/digest";
+import { localeFromPath, localizedPath, localeText, unlocalizedPath } from "../lib/locale";
 import { siteSettings } from "../lib/settings";
 
-const locale = localeFromPath(Astro.url.pathname);
-const favorites = siteSettings.favorites
-  .filter((group) => group.items.length > 0)
-  .map((group) => ({ ...group, id: `resource-${encodeURIComponent(group.name.toLowerCase().replace(/\s+/g, "-"))}` }));
-const previewCount = 4;
+interface Props {
+  section?: "digest" | "favorites" | "useful-info";
+  edition?: DigestWeek;
+}
+const { section = "digest", edition } = Astro.props;
+const path = Astro.url.pathname;
+const locale = localeFromPath(path);
+const label = (en: string, ko: string) => localeText(locale, en, ko);
+const tabs = [
+  { section: "digest", label: label("Weekly Digest", "주간 다이제스트") },
+  { section: "favorites", label: label("Favorites", "즐겨찾기") },
+  ...(siteSettings.usefulInfo.enabled ? [{ section: "useful-info", label: label("Useful Info", "생활 정보") }] : []),
+];
+const title = tabs.find((tab) => tab.section === section)?.label ?? label("Resources", "유용한 자료");
 const description = localeText(locale, siteSettings.resourcesDescription, siteSettings.resourcesDescriptionKo);
+const landing = unlocalizedPath(path) === "/resources/";
 ---
 
 <Layout
-  title={localeText(locale, "Resources", "유용한 자료")}
+  title={edition ? `${title} · ${edition.year} W${edition.week}` : landing ? label("Resources", "유용한 자료") : title}
   description={description}
-  currentPath={localizedPath("/resources/", locale)}
+  currentPath={path}
+  canonicalHref={unlocalizedPath(path) === "/resources/digest/" ? localizedPath("/resources/", locale) : undefined}
   mainClass="resources-content"
   disableAds
 >
+  {section === "digest" && <link slot="head" rel="alternate" type="application/rss+xml" title="Weekly Digest" href="/resources/digest/rss.xml" />}
   <header class="page-header">
-    <h1>Resources</h1>
+    <h1>{label("Resources", "유용한 자료")}</h1>
     <p>{description}</p>
   </header>
-  <div class="resources-layout">
-    {(favorites.length > 0 || siteSettings.usefulInfo.enabled) && (
-      <aside class="resources-sidebar">
-        {favorites.length > 0 && (
-          <nav class="card resources-category-nav" aria-labelledby="resources-category-title">
-            <h2 id="resources-category-title">{localeText(locale, "Categories", "카테고리 바로가기")}</h2>
-            <ul>
-              {favorites.map((group) => (
-                <li>
-                  <a href={`#${encodeURIComponent(group.id)}`}>
-                    <span>{group.name}</span>
-                    <span class="resources-category-count">{group.items.length}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-        )}
-        <UsefulInfo config={siteSettings.usefulInfo} />
-      </aside>
-    )}
-    <section class="resources-favorites" aria-labelledby="resources-favorites-title">
-      <h2 id="resources-favorites-title">Favorite</h2>
-      {favorites.length === 0 && <p>{localeText(locale, "No favorite links yet.", "아직 등록된 즐겨찾기가 없습니다.")}</p>}
-      <div class="resources-favorite-groups">
-        {favorites.map((group) => (
-          <section id={group.id} class="favorite-group resources-favorite-group" aria-labelledby={`${group.id}-title`}>
-            <div class="resources-group-heading">
-              <h3 id={`${group.id}-title`} class="favorite-group-title">
-                {group.name}
-              </h3>
-              <span class="favorite-group-count">({group.items.length})</span>
-            </div>
-            <ResourceLinks items={group.items.slice(0, previewCount)} />
-            {group.items.length > previewCount && (
-              <details class="resources-more">
-                <summary>
-                  <span class="resources-show-more">
-                    {localeText(locale, `Show ${group.items.length - previewCount} more`, `${group.items.length - previewCount}개 더 보기`)}
-                  </span>
-                  <span class="resources-show-less">{localeText(locale, "Show less", "접기")}</span>
-                </summary>
-                <ResourceLinks items={group.items.slice(previewCount)} />
-              </details>
-            )}
-          </section>
-        ))}
-      </div>
-    </section>
-  </div>
+  <nav class="resource-tabs" aria-label={label("Resource sections", "자료 메뉴")}>
+    {tabs.map((tab) => (
+      <a href={localizedPath(`/resources/${tab.section}/`, locale)} aria-current={tab.section === section ? "location" : undefined}>
+        {tab.label}
+      </a>
+    ))}
+  </nav>
+  {section === "digest" && <WeeklyDigest edition={edition ?? digestWeeks[0]} />}
+  {section === "favorites" && <ResourceFavorites />}
+  {section === "useful-info" && <UsefulInfo config={siteSettings.usefulInfo} />}
+  {landing && <script is:inline define:vars={{ favoritesPath: localizedPath("/resources/favorites/", locale) }}>
+    if (/^#(?:resource-|resources-favorites-title$|resources-category-title$)/.test(location.hash)) {
+      location.replace(favoritesPath + location.hash);
+    }
+  </script>}
 </Layout>
+
+<style>
+  .resource-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.4rem;
+    margin: 1.4rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .resource-tabs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--text-muted);
+    border-bottom: 2px solid transparent;
+    font-weight: 500;
+  }
+  .resource-tabs a[aria-current] {
+    color: var(--text);
+    border-color: var(--accent);
+    font-weight: 650;
+  }
+</style>

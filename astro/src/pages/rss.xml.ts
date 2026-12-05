@@ -4,9 +4,7 @@ import { getCollection } from "astro:content";
 import { getPostCategories, getPublishedBlogPosts, sortPostsDesc, toBlogSummary } from "../lib/blog";
 import { siteConfig } from "../lib/site";
 
-function escapeXml(input: string): string {
-  return input.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
-}
+import { escapeXml } from "../lib/xml";
 
 function normalizeMarkdown(markdown: string): string {
   return markdown

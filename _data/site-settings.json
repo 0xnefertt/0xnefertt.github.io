@@ -10,8 +10,8 @@
   "xUrl": "https://x.com/0xnefertt",
   "defaultOgImage": "/assets/img/prof_pic.jpg",
   "latestPostsLimit": 5,
-  "resourcesDescription": "Favorite links, Vancouver weather, and exchange rates in one place.",
-  "resourcesDescriptionKo": "자주 찾는 링크와 밴쿠버 날씨, 환율을 한곳에 모았습니다.",
+  "resourcesDescription": "Weekly reads from tech blogs, favorite links, and Vancouver weather and exchange rates.",
+  "resourcesDescriptionKo": "기술 블로그의 주간 새 글과 즐겨찾기, 밴쿠버 날씨와 환율을 모았습니다.",
   "usefulInfo": {
     "enabled": true,
     "location": "Vancouver, BC",

@@ -1,0 +1,203 @@
+{
+  "2026-W47": {
+    "start": "2026-11-16",
+    "missingSources": [],
+    "items": [
+      {
+        "title": "목적마다, 상품마다 늘던 모델을 하나로: 금융 도메인에 멀티태스크 학습 적용하기",
+        "url": "https://toss.tech/article/multi-task-learning-in-finance",
+        "source": "Toss Tech",
+        "category": "Engineering",
+        "published": "2026-11-23T03:02:00Z"
+      },
+      {
+        "title": "How to build and maintain an agentic evaluation",
+        "url": "https://huggingface.co/blog/agentic-evals",
+        "source": "Hugging Face",
+        "category": "AI",
+        "published": "2026-11-23T00:00:00Z"
+      },
+      {
+        "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
+        "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
+        "source": "Cloudflare",
+        "category": "Engineering",
+        "published": "2026-11-20T20:24:38Z"
+      },
+      {
+        "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
+        "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
+        "source": "Cloudflare",
+        "category": "Engineering",
+        "published": "2026-11-20T20:00:45Z"
+      },
+      {
+        "title": "디자인 시스템 만들던 디자이너가 3D 그래픽을 그린다면",
+        "url": "https://toss.tech/article/bankbook_graphic",
+        "source": "Toss Tech",
+        "category": "Engineering",
+        "published": "2026-11-20T08:34:00Z"
+      },
+      {
+        "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
+        "url": "https://blog.cloudflare.com/nginx2root/",
+        "source": "Cloudflare",
+        "category": "Engineering",
+        "published": "2026-11-20T01:58:29Z"
+      },
+      {
+        "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+        "url": "https://huggingface.co/blog/inkling2mini",
+        "source": "Hugging Face",
+        "category": "AI",
+        "published": "2026-11-20T00:00:00Z"
+      },
+      {
+        "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+        "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+        "source": "Hugging Face",
+        "category": "AI",
+        "published": "2026-11-20T00:00:00Z"
+      },
+      {
+        "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
+        "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
+        "source": "Cloudflare",
+        "category": "Engineering",
+        "published": "2026-11-19T14:00:00Z"
+      },
+      {
+        "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
+        "url": "https://blog.cloudflare.com/open-clairic/",
+        "source": "Cloudflare",
+        "category": "Engineering",
+        "published": "2026-11-18T22:00:00Z"
+      },
+      {
+        "title": "Building secure mobile apps in the agentic era",
+        "url": "https://shopify.engineering/secure-agentic-apps",
+        "source": "Shopify Engineering",
+        "category": "Engineering",
+        "published": "2026-11-18T20:34:30Z"
+      },
+      {
+        "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+        "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+        "source": "Hugging Face",
+        "category": "AI",
+        "published": "2026-11-18T19:54:56Z"
+      },
+      {
+        "title": "Why your fine-tuning job takes longer than the FLOPs say",
+        "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+        "source": "Hugging Face",
+        "category": "AI",
+        "published": "2026-11-18T18:53:43Z"
+      },
+      {
+        "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
+        "url": "https://blog.cloudflare.com/java4shell-waf-protection/",
+        "source": "Cloudflare",
+        "category": "Engineering",
+        "published": "2026-11-18T14:52:10Z"
+      },
+      {
+        "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+        "url": "https://huggingface.co/blog/rumble-2-flash",
+        "source": "Hugging Face",
+        "category": "AI",
+        "published": "2026-11-18T00:00:00Z"
+      },
+      {
+        "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+        "url": "https://huggingface.co/blog/moe-expert-streaming",
+        "source": "Hugging Face",
+        "category": "AI",
+        "published": "2026-11-18T00:00:00Z"
+      },
+      {
+        "title": "Quad9’s withdrawal from France: A canary in the coal mine",
+        "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
+        "source": "Cloudflare",
+        "category": "Engineering",
+        "published": "2026-11-17T20:24:27Z"
+      },
+      {
+        "title": "지표 뒤에 숨은 맥락을 한눈에: New20 Timeline Hub 만들기",
+        "url": "https://toss.tech/article/new20-timeline-hub",
+        "source": "Toss Tech",
+        "category": "Engineering",
+        "published": "2026-11-17T09:39:00Z"
+      },
+      {
+        "title": "판단에만 집중하세요: 토스 타겟팅 모델 개발 자동화",
+        "url": "https://toss.tech/article/targeting-model-automation",
+        "source": "Toss Tech",
+        "category": "Engineering",
+        "published": "2026-11-17T07:14:00Z"
+      },
+      {
+        "title": "같은 모델, 다른 예측",
+        "url": "https://toss.tech/article/training-serving-skew",
+        "source": "Toss Tech",
+        "category": "Engineering",
+        "published": "2026-11-17T01:00:00Z"
+      }
+    ]
+  },
+  "2026-W48": {
+    "start": "2026-11-23",
+    "missingSources": [],
+    "items": [
+      {
+        "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+        "url": "https://huggingface.co/blog/video-trainium3",
+        "source": "Hugging Face",
+        "category": "AI",
+        "published": "2026-11-27T00:00:00Z"
+      },
+      {
+        "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+        "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+        "source": "Hugging Face",
+        "category": "AI",
+        "published": "2026-11-26T11:37:17Z"
+      },
+      {
+        "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+        "url": "https://huggingface.co/blog/training-swarms",
+        "source": "Hugging Face",
+        "category": "AI",
+        "published": "2026-11-26T00:00:00Z"
+      },
+      {
+        "title": "Introducing Search for Agents",
+        "url": "https://blog.cloudflare.com/search-for-agents/",
+        "source": "Cloudflare",
+        "category": "Engineering",
+        "published": "2026-11-25T14:00:00Z"
+      },
+      {
+        "title": "디자인 시스템이 있는데도 화면은 왜 제각각일까?",
+        "url": "https://toss.tech/article/loan_review",
+        "source": "Toss Tech",
+        "category": "Engineering",
+        "published": "2026-11-25T08:06:00Z"
+      },
+      {
+        "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+        "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+        "source": "Hugging Face",
+        "category": "AI",
+        "published": "2026-11-25T00:00:00Z"
+      },
+      {
+        "title": "Probing DNS at Cloudflare",
+        "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
+        "source": "Cloudflare",
+        "category": "Engineering",
+        "published": "2026-11-23T14:00:00Z"
+      }
+    ]
+  }
+}

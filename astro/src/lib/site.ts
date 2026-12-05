@@ -60,5 +60,6 @@ export async function getNavItems(locale: Locale = "en"): Promise<NavItem[]> {
     },
     { label: t(locale, "nav_bookshelf"), href: localizedPath("/books/", locale) },
     { label: t(locale, "nav_projects"), href: localizedPath("/projects/", locale) },
+    { label: t(locale, "nav_resources"), href: localizedPath("/resources/", locale) },
   ];
 }

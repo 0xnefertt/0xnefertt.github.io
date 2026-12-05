@@ -9,6 +9,8 @@ import {
   sortPostsDesc,
 } from "./blog";
 import { getBookRoute, getProjectRoute } from "./content";
+import { digestWeeks } from "./digest";
+import { siteSettings } from "./settings";
 import { contentLocale, inLocale, locales, localizedPath, translationKey, unlocalizedPath, type Locale } from "./locale";
 
 export interface SiteRoute {
@@ -48,6 +50,11 @@ async function buildRoutes(): Promise<SiteRoute[]> {
     ]) {
       add(path, view, locale, {}, path, path === "/blog/search/");
     }
+    for (const section of ["digest", "favorites", ...(siteSettings.usefulInfo.enabled ? ["useful-info"] : [])]) {
+      const path = `/resources/${section}/`;
+      add(path, "resources", locale, { section }, path, section === "digest");
+    }
+    for (const edition of digestWeeks) add(edition.path, "resources", locale, { edition }, edition.path);
     const published = getPublishedBlogPosts(sortPostsDesc(posts), locale);
     for (let page = 2; page <= Math.ceil(published.length / 8); page++)
       add(`/blog/page-${page}/`, "blog/page-[page]", locale, { currentPage: page }, undefined, true);
