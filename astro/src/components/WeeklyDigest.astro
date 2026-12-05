@@ -30,7 +30,6 @@ const categoryLabel = (category: string) => (category === "Engineering" ? label(
       {edition && (
         <p class="edition-meta">
           {label("Last updated", "마지막 업데이트")} <time datetime={edition.updatedAt}>{updateDate.format(new Date(edition.updatedAt))}</time>
-          {label(" (Vancouver time)", " (밴쿠버 시간)")}
         </p>
       )}
     </div>

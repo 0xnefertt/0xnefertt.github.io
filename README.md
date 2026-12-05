@@ -11,9 +11,30 @@ Notes on development, life in Canada, money, and the things I learn along the wa
 - [Blog](https://0xnefertt.github.io/ko/blog/) — learning notes, everyday experiences, and reflections.
 - [Bookshelf](https://0xnefertt.github.io/ko/books/) — books I've read and the thoughts they left behind.
 - [Projects](https://0xnefertt.github.io/ko/projects/) — things I've made and lessons from making them.
+- [Resources](https://0xnefertt.github.io/ko/resources/) — the Weekly Digest, favorite sites, Vancouver weather, and exchange rates.
 - [About](https://0xnefertt.github.io/ko/about/) — a little about me.
 
 Follow new posts via RSS: [한국어](https://0xnefertt.github.io/ko/rss.xml) · [English](https://0xnefertt.github.io/rss.xml).
+
+## Weekly Digest
+
+Every Monday, the digest brings together articles published the previous Monday through Sunday in Vancouver. Each entry links to the original article and lists its title, publisher, topic, and publication date. The publishers’ official RSS and Atom feeds are checked daily at 16:17 UTC.
+
+<details>
+<summary>Browse the 52 sources by topic</summary>
+
+- **AI** — Apple Newsroom, GitHub Blog, Google Blog, Harness Blog, Hugging Face, Meta Newsroom, Mistral AI News, Ollama Blog, OpenAI Foundation, OpenAI News, OpenClaw Blog, React Blog
+- **Blockchain** — a16z Crypto, CoinDesk, CoinGecko, DefiLlama Research, ETHBEAT (L2BEAT), Ethereum Blog, Four Pillars Newsletter, Pantera Capital, Polymarket
+- **Canada** — BC Gov News, Government of Canada, The Governor General of Canada
+- **Engineering** — Cloudflare, Shopify Engineering, Toss Tech
+- **Health / Bio** — Calico
+- **Reading** — BIS, FSB, GeekNews, On Substack, Reddit Blog, rekt
+- **Security** — Bishop Fox, CertiK, Cobalt, Halborn, Include Security, IOActive, Latacora, Mandiant, NetSPI, OpenZeppelin, Praetorian, Quantstamp, Quarkslab, RET2 Systems, Sigma Prime, Trail of Bits, Zellic
+- **Space** — AST SpaceMobile
+
+</details>
+
+[Read the latest edition](https://0xnefertt.github.io/resources/) · [Subscribe to the digest RSS](https://0xnefertt.github.io/resources/digest/rss.xml) · [Official feed URLs](_data/digest/sources.json)
 
 ## Content license
 
