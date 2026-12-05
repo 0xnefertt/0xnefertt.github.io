@@ -10,6 +10,7 @@ interface DigestArticle {
 
 interface Edition {
   start: string;
+  updatedAt: string;
   missingSources: string[];
   items: DigestArticle[];
 }

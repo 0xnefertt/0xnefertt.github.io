@@ -11,3 +11,4 @@ writer/worker-configuration.d.ts
 playwright-report/
 test-results/
 _data/digest/archive.json
+_data/digest/pending.json

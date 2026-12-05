@@ -16,6 +16,8 @@ def changed_paths(base):
 
 
 def is_build_input(path):
+    if path == "_data/digest/pending.json":
+        return False
     directories = ("astro/", "writer/", "shared/", "tests/browser/", "scripts/", "_pages/", "_posts/", "_projects/", "_books/", "_data/")
     files = {
         ".github/workflows/deploy.yml", ".lycheeignore", ".prettierrc", ".prettierignore",
