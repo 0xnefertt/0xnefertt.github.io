@@ -10,6 +10,23 @@ source = {"name": "Example", "category": "Engineering", "feed": "https://example
 
 
 class DigestTests(unittest.TestCase):
+    def test_favorite_feeds_follow_resource_groups(self):
+        linked = {"name": "Publisher", "favorite": "https://example.com/blog", "feed": "https://example.com/feed"}
+        favorites = [{"name": "Reading", "items": [{"href": linked["favorite"], "title": "A new bookmark label"}]}]
+        configured = collector["configured_sources"]
+        self.assertEqual(configured([source, linked], favorites), [source, {**linked, "category": "Reading"}])
+        self.assertEqual(configured([source, linked], []), [source])
+
+    def test_rss_one_uses_the_article_link_and_dublin_core_date(self):
+        xml = b'''<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+        xmlns="http://purl.org/rss/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+        <channel rdf:about="https://example.com/feed"/><item rdf:about="https://example.com/post">
+        <title>A &amp; B</title><link>https://example.com/post</link><dc:date>2026-11-19T00:00:00Z</dc:date>
+        </item></rdf:RDF>'''
+        items = collector["read_feed"](xml, source)
+        self.assertEqual([(i["title"], i["url"], i["published"]) for i in items],
+                         [("A & B", "https://example.com/post", "2026-11-19T00:00:00Z")])
+
     def test_rss_atom_dates_and_article_links(self):
         rss = b"""<rss><channel><item><title>A &amp; B</title><link>/post?utm_medium=rss&amp;v=1#comments</link>
         <pubDate>Sun, 03 Jan 2027 17:00:00 -0800</pubDate></item></channel></rss>"""
