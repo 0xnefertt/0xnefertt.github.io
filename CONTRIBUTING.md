@@ -32,6 +32,6 @@ By contributing, you agree that your contributions are licensed under the reposi
 
 Edit `_data/digest/sources.json` to select official RSS or Atom feeds with dated article links. For a bookmarked publisher, set `favorite` to its URL in Resources. The collector uses the bookmark’s current category and skips publishers whose bookmark was removed. Standalone sources use an explicit `category`.
 
-Run `python3 scripts/collect-digest.py` to refresh the two most recently completed Monday–Sunday weeks in Vancouver time. The collector merges the links still present in each feed into `_data/digest/archive.json` and retains previously collected articles. A publisher with a short feed may only expose a portion of the week.
+Run `python3 scripts/collect-digest.py` to collect feed entries into `_data/digest/pending.json`. Daily checks include the current Vancouver week and the two preceding weeks. Links remain queued even after a publisher removes them from its feed.
 
-The **Collect weekly digest** workflow runs on Mondays at 16:17 UTC and also supports manual runs. It saves the archive on the default branch and requests a verified site deployment. The pages and digest RSS build from the saved archive.
+The **Collect weekly digest** workflow runs every day at 16:17 UTC. On Mondays it moves completed weeks and late arrivals into `_data/digest/archive.json` and requests a verified site deployment. Manual runs follow the same weekday rules. Resources and RSS read only the published archive. Each edition keeps its own last-update time across daily collections and unrelated site builds.

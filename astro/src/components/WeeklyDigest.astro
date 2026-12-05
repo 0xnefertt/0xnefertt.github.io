@@ -11,6 +11,7 @@ const label = (en: string, ko: string) => localeText(locale, en, ko);
 const weekLabel = (week: DigestWeek) => label(`${week.year} · Week ${Number(week.week)}`, `${week.year}년 ${Number(week.week)}주차`);
 const range = new Intl.DateTimeFormat(locale, { month: "short", day: "numeric", timeZone: "UTC" });
 const articleDate = new Intl.DateTimeFormat(locale, { month: "short", day: "numeric", timeZone: "America/Vancouver" });
+const updateDate = new Intl.DateTimeFormat(locale, { dateStyle: "medium", timeStyle: "short", timeZone: "America/Vancouver" });
 const monday = edition ? new Date(edition.start + "T00:00:00Z") : undefined;
 const sunday = monday && new Date(monday.getTime() + 6 * 86400000);
 const categories = Array.from(new Set(edition?.items.map((item) => item.category))).sort();
@@ -24,6 +25,12 @@ const categoryLabel = (category: string) => (category === "Engineering" ? label(
       {edition && monday && sunday && (
         <p class="edition-meta">
           {range.formatRange(monday, sunday)} · {label(`${edition.items.length} articles`, `글 ${edition.items.length}개`)}
+        </p>
+      )}
+      {edition && (
+        <p class="edition-meta">
+          {label("Last updated", "마지막 업데이트")} <time datetime={edition.updatedAt}>{updateDate.format(new Date(edition.updatedAt))}</time>
+          {label("(Vancouver time)", "(밴쿠버 시간)")}
         </p>
       )}
     </div>
@@ -80,7 +87,7 @@ const categoryLabel = (category: string) => (category === "Engineering" ? label(
     </p>
   )}
   <div class="digest-footer">
-    <span>{label("Updated on Mondays", "매주 월요일 업데이트")}</span>
+    <span>{label("Feeds checked daily · Published on Mondays", "피드 수집은 매일 · 발행은 매주 월요일")}</span>
     <a href="/resources/digest/rss.xml">RSS</a>
   </div>
 </section>
@@ -230,7 +237,7 @@ const categoryLabel = (category: string) => (category === "Engineering" ? label(
     .article-source {
       padding-right: 4.2rem;
     }
-    time {
+    .digest-list time {
       position: absolute;
       right: 0;
       bottom: 0.7rem;

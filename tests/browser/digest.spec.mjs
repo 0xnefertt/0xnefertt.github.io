@@ -14,6 +14,10 @@ for (const [width, prefix] of [
     await page.route("**/*", (route) => (new URL(route.request().url()).hostname === "127.0.0.1" ? route.continue() : route.abort()));
     await page.goto(`${prefix}/resources/`);
     const articles = page.locator(".digest-list .article-title");
+    const updateTime = page.locator(".edition-meta time");
+    await expect(updateTime).toHaveAttribute("datetime", editions[0][1].updatedAt);
+    await expect(updateTime).toBeVisible();
+    await expect(updateTime.locator("..")).toContainText(prefix ? "밴쿠버 시간" : "Vancouver time");
     await expect(articles).toHaveCount(editions[0][1].items.length);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
     await test.info().attach(`digest-${width}`, { body: await page.screenshot(), contentType: "image/png" });
@@ -23,6 +27,7 @@ for (const [width, prefix] of [
     await page.locator(".week-picker summary").click();
     await page.locator(`.week-picker a[href="${prefix}${path}"]`).click();
     await expect(page).toHaveURL(new RegExp(path + "$"));
+    await expect(updateTime).toHaveAttribute("datetime", edition.updatedAt);
     await expect(page.locator(".language-option:not(.is-active)")).toHaveAttribute("href", (prefix ? "" : "/ko") + path);
     const category = edition.items[0].category;
     const button = page.locator(`button[data-category="${category}"]`);

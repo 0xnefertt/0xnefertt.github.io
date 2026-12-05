@@ -1,11 +1,13 @@
-"""Collect dated RSS and Atom links for completed Vancouver calendar weeks."""
+"""Collect RSS and Atom links daily and publish completed Vancouver weeks on Mondays."""
 
 import json
+import os
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
+from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, time, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
@@ -94,10 +96,7 @@ def fetch_feed(source):
     return read_feed(result.stdout, source)
 
 
-def collect(sources, archive_path, today, fetch=fetch_feed):
-    # Revisit the previous edition too, to catch delayed or temporarily unavailable feeds.
-    this_monday = today - timedelta(days=today.weekday())
-    starts = [this_monday - timedelta(weeks=n) for n in (2, 1)]
+def fetch_sources(sources, fetch):
     by_source = {}
     # Preserve source order when two feeds publish the same link.
     with ThreadPoolExecutor(max_workers=8) as pool:
@@ -107,40 +106,104 @@ def collect(sources, archive_path, today, fetch=fetch_feed):
                 by_source[name] = future.result()
             except (subprocess.CalledProcessError, ET.ParseError, ValueError) as exc:
                 print(f"{name}: {exc}", file=sys.stderr)
-    if not by_source:
-        raise RuntimeError("All feeds failed. The archive was preserved.")
+    return by_source
 
-    archive = json.loads(archive_path.read_text()) if archive_path.exists() else {}
-    known_weeks = {item["url"]: key for key, edition in archive.items() for item in edition["items"]}
-    for start in starts:
-        year, week, _ = start.isocalendar()
-        key = f"{year}-W{week:02}"
-        previous = archive.get(key, {"items": []})
-        items = {item["url"]: item for item in previous["items"]}
-        end = start + timedelta(weeks=1)
-        for articles in by_source.values():
-            for article in articles:
-                local_day = datetime.fromisoformat(article["published"].replace("Z", "+00:00")).astimezone(ZONE).date()
-                url = article["url"]
-                if start <= local_day < end and known_weeks.get(url, key) == key:
-                    items[url] = article
-                    known_weeks[url] = key
-        edition = {
-            "start": start.isoformat(),
-            "missingSources": [s["name"] for s in sources if s["name"] not in by_source],
-            "items": sorted(items.values(), key=lambda item: (item["published"], item["url"]), reverse=True),
-        }
-        archive[key] = edition
-        print(f"{key}: {len(items)} articles")
 
-    content = json.dumps(archive, ensure_ascii=False, indent=2) + "\n"
-    if not archive_path.exists() or archive_path.read_text() != content:
-        temporary = archive_path.with_suffix(".tmp")
+def week_start(day):
+    return day - timedelta(days=day.weekday())
+
+
+def week_key(start):
+    year, week, _ = start.isocalendar()
+    return f"{year}-W{week:02}"
+
+
+def published_at(item):
+    return datetime.fromisoformat(item["published"].replace("Z", "+00:00")).astimezone(ZONE)
+
+
+def write_json(path, data):
+    content = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+    if not path.exists() or path.read_text() != content:
+        temporary = path.with_suffix(".tmp")
         temporary.write_text(content)
-        temporary.replace(archive_path)
+        temporary.replace(path)
+
+
+def publish_completed(archive, pending, monday, now, missing_sources):
+    # Include queued weeks even if a previous Monday's workflow was missed.
+    ready = defaultdict(list)
+    ready[monday - timedelta(weeks=1)] = []
+    ready[monday - timedelta(weeks=2)] = []
+    for item in pending.values():
+        start = week_start(published_at(item).date())
+        if start < monday:
+            ready[start].append(item)
+
+    for start, additions in sorted(ready.items()):
+        key = week_key(start)
+        previous = archive.get(key, {})
+        items = {item["url"]: item for item in previous.get("items", [])}
+        for item in additions:
+            items[item["url"]] = item
+            del pending[item["url"]]
+        ordered = sorted(items.values(), key=lambda item: (item["published"], item["url"]), reverse=True)
+        if previous.get("items") != ordered or previous.get("missingSources") != missing_sources:
+            archive[key] = {
+                "start": start.isoformat(),
+                "updatedAt": now.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
+                "missingSources": missing_sources,
+                "items": ordered,
+            }
+            print(f"{key}: published {len(ordered)} articles")
+
+
+def collect(sources, archive_path, now, fetch=fetch_feed):
+    now = now.astimezone(ZONE)
+    monday = week_start(now.date())
+    oldest = monday - timedelta(weeks=2)
+    archive = json.loads(archive_path.read_text()) if archive_path.exists() else {}
+    published = {item["url"]: item for edition in archive.values() for item in edition["items"]}
+    pending_path = archive_path.with_name("pending.json")
+    saved = json.loads(pending_path.read_text()) if pending_path.exists() else []
+    pending = {item["url"]: item for item in saved if item != published.get(item["url"])}
+    scheduled = datetime.combine(monday, time(16, 17), tzinfo=timezone.utc)
+    release_window = now.date() == monday and now >= scheduled
+    release_due = release_window and week_key(monday - timedelta(weeks=1)) not in archive
+
+    by_source = fetch_sources(sources, fetch)
+    if not by_source and not (release_due and any(published_at(item).date() < monday for item in pending.values())):
+        raise RuntimeError("All feeds failed. The archive and pending articles were preserved.")
+
+    for articles in by_source.values():
+        for item in articles:
+            when = published_at(item)
+            if when.date() < oldest or when > now:
+                continue
+            url = item["url"]
+            known = published.get(url) or pending.get(url)
+            if known and week_start(published_at(known).date()) != week_start(when.date()):
+                continue
+            if item == published.get(url):
+                pending.pop(url, None)
+            else:
+                pending[url] = item
+
+    if release_due:
+        missing_sources = [source["name"] for source in sources if source["name"] not in by_source]
+        publish_completed(archive, pending, monday, now, missing_sources)
+        write_json(archive_path, archive)
+
+    write_json(pending_path, sorted(pending.values(), key=lambda item: item["url"]))
+    print(f"{len(by_source)}/{len(sources)} feeds checked; {len(pending)} articles queued")
+    return release_window
 
 
 if __name__ == "__main__":
     feeds = json.loads((DATA / "sources.json").read_text())
     favorites = json.loads((DATA.parent / "site-settings.json").read_text())["favorites"]
-    collect(configured_sources(feeds, favorites), DATA / "archive.json", datetime.now(ZONE).date())
+    now = datetime.now(ZONE)
+    release_window = collect(configured_sources(feeds, favorites), DATA / "archive.json", now)
+    if output := os.environ.get("GITHUB_OUTPUT"):
+        with open(output, "a") as file:
+            print(f"release_window={str(release_window).lower()}", file=file)

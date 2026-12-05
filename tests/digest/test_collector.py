@@ -1,7 +1,7 @@
 import json
 import runpy
 import unittest
-from datetime import date
+from datetime import datetime, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -39,34 +39,68 @@ class DigestTests(unittest.TestCase):
         self.assertEqual(items[0]["published"], "2027-01-04T01:00:00Z")
         self.assertEqual(items[0]["title"], "A & B")
 
-    def test_week_boundary_retries_and_feed_outages(self):
-        monday = date(2021, 1, 4)
-        item = {"title": "A", "url": "https://example.com/a", "published": "2021-01-04T07:59:59Z",
+class DailyPublicationTests(unittest.TestCase):
+    def setUp(self):
+        folder = TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.archive = Path(folder.name) / "archive.json"
+        self.pending = self.archive.with_name("pending.json")
+        self.other = {**source, "name": "Other"}
+
+    def article(self, slug, published):
+        return {"title": slug, "url": f"https://example.com/{slug}", "published": published,
                 "source": source["name"], "category": source["category"]}
-        other = {**source, "name": "Other"}
 
-        def failed(_):
-            raise ValueError("Unavailable")
+    def run_at(self, when, items=(), failing=()):
+        def fetch(feed):
+            if feed["name"] in failing:
+                raise ValueError("Unavailable")
+            return items if feed == source else []
 
-        with TemporaryDirectory() as folder:
-            path = Path(folder) / "archive.json"
-            def collect(fetch):
-                collector["collect"]([source, other], path, monday, fetch)
-                return json.loads(path.read_text())
+        collector["collect"]([source, self.other], self.archive, datetime.fromisoformat(when).replace(tzinfo=timezone.utc), fetch)
 
-            def fetch(feed):
-                return [item, item, {**item, "url": "https://example.com/b", "published": "2021-01-04T08:00:00Z"}] if feed == source else []
+    def test_daily_buffer_rotating_feed_and_monday_cutoff(self):
+        early = self.article("early", "2020-12-31T08:00:00Z")
+        sunday = self.article("sunday", "2021-01-04T07:59:59Z")
+        monday = self.article("monday", "2021-01-04T08:00:00Z")
+        self.run_at("2020-12-31T16:17:00", [early, early])
+        self.run_at("2021-01-02T16:17:00", [], failing=["Example"])
+        self.assertFalse(self.archive.exists())
+        self.assertEqual(json.loads(self.pending.read_text()), [early])
 
-            result = collect(fetch)
-            self.assertEqual(result["2020-W53"]["items"], [item])
-            self.assertEqual(result["2020-W52"]["items"], [])
-            self.assertEqual(result, collect(fetch))
-            partial = collect(lambda feed: failed(feed) if feed == source else [])
-            self.assertEqual(partial["2020-W53"]["items"], [item])
-            self.assertEqual(partial["2020-W53"]["missingSources"], ["Example"])
-            with self.assertRaises(RuntimeError):
-                collect(failed)
-            self.assertEqual(partial, json.loads(path.read_text()))
-            self.assertEqual(result, collect(fetch))
-            collector["collect"]([source], path, date(2021, 1, 11), lambda _: [{**item, "published": "2021-01-06T12:00:00Z"}])
-            self.assertEqual(json.loads(path.read_text())["2021-W01"]["items"], [])
+        self.run_at("2021-01-04T16:16:59", [sunday, monday])
+        self.assertFalse(self.archive.exists())
+        self.run_at("2021-01-04T16:17:00")
+        published = json.loads(self.archive.read_text())
+        self.assertEqual(published["2020-W53"]["items"], [sunday, early])
+        self.assertEqual(published["2020-W53"]["updatedAt"], "2021-01-04T16:17:00Z")
+        self.assertEqual(json.loads(self.pending.read_text()), [monday])
+
+        original = self.archive.read_bytes()
+        late = self.article("late", "2021-01-03T09:00:00Z")
+        self.run_at("2021-01-04T18:00:00", [late])
+        self.run_at("2021-01-08T16:17:00", [{**early, "published": monday["published"]}])
+        self.assertEqual(original, self.archive.read_bytes())
+        self.run_at("2021-01-11T16:17:00")
+        updated = json.loads(self.archive.read_text())
+        self.assertEqual(updated["2020-W53"]["items"], [sunday, late, early])
+        self.assertEqual(updated["2020-W53"]["updatedAt"], "2021-01-11T16:17:00Z")
+        self.assertEqual(updated["2021-W01"]["items"], [monday])
+        self.assertEqual(updated["2020-W52"], published["2020-W52"])
+        self.assertEqual(json.loads(self.pending.read_text()), [])
+        self.run_at("2021-01-18T16:17:00")
+        self.assertEqual(json.loads(self.archive.read_text())["2021-W01"], updated["2021-W01"])
+
+    def test_total_outage_preserves_queue_and_missed_monday_catches_up(self):
+        item = self.article("saved", "2020-12-31T08:00:00Z")
+        self.run_at("2020-12-31T16:17:00", [item])
+        with self.assertRaises(RuntimeError):
+            self.run_at("2021-01-02T16:17:00", failing=["Example", "Other"])
+        self.assertEqual(json.loads(self.pending.read_text()), [item])
+        self.run_at("2021-01-12T16:17:00")
+        self.assertFalse(self.archive.exists())
+        self.run_at("2021-01-18T16:17:00", failing=["Example", "Other"])
+        archive = json.loads(self.archive.read_text())
+        self.assertEqual(archive["2020-W53"]["items"], [item])
+        self.assertEqual(archive["2020-W53"]["missingSources"], ["Example", "Other"])
+        self.assertEqual(json.loads(self.pending.read_text()), [])
