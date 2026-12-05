@@ -10,3 +10,4 @@ writer/worker-configuration.d.ts
 .private-backups/
 playwright-report/
 test-results/
+_data/digest/archive.json

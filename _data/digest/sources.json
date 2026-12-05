@@ -1,0 +1,6 @@
+[
+  { "name": "Cloudflare", "category": "Engineering", "feed": "https://blog.cloudflare.com/rss/" },
+  { "name": "Hugging Face", "category": "AI", "feed": "https://huggingface.co/blog/feed.xml" },
+  { "name": "Shopify Engineering", "category": "Engineering", "feed": "https://shopify.engineering/blog.atom" },
+  { "name": "Toss Tech", "category": "Engineering", "feed": "https://toss.tech/rss.xml" }
+]

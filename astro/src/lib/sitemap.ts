@@ -1,3 +1,4 @@
+import { escapeXml } from "./xml";
 import { execFileSync } from "node:child_process";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
@@ -42,9 +43,6 @@ export function createLastmodResolver(repositoryRoot = resolve(process.cwd(), ex
   };
 }
 
-const xml = (value: string) =>
-  value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
-
 export function renderSitemap(entries: SitemapEntry[]): string {
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
@@ -52,8 +50,8 @@ export function renderSitemap(entries: SitemapEntry[]): string {
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     ...entries.flatMap((entry) => [
       "  <url>",
-      `    <loc>${xml(entry.location)}</loc>`,
-      ...(entry.lastmod ? [`    <lastmod>${xml(entry.lastmod)}</lastmod>`] : []),
+      `    <loc>${escapeXml(entry.location)}</loc>`,
+      ...(entry.lastmod ? [`    <lastmod>${escapeXml(entry.lastmod)}</lastmod>`] : []),
       "  </url>",
     ]),
     "</urlset>",

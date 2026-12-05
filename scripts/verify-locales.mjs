@@ -38,7 +38,18 @@ for (const file of await contentFiles("_posts", ".md")) {
 }
 for (const locale of ["en", "ko"]) {
   const prefix = locale === "ko" ? "ko/" : "";
-  for (const page of ["", "about/", "blog/", "blog/search/", "books/", "projects/", "privacy/", "resources/"]) {
+  for (const page of [
+    "",
+    "about/",
+    "blog/",
+    "blog/search/",
+    "books/",
+    "projects/",
+    "privacy/",
+    "resources/",
+    "resources/digest/",
+    "resources/favorites/",
+  ]) {
     const html = await fs.readFile(path.join(root, prefix, page, "index.html"), "utf8");
     assert.ok(html.includes(`<html lang="${locale}">`), `${prefix}${page} has the wrong HTML language`);
     assert.ok(!html.includes("site-language"), "The URL must control language independently of stored preferences");
@@ -46,7 +57,7 @@ for (const locale of ["en", "ko"]) {
     assert.ok(html.includes('href="/admin/"'), "Both languages must use one admin page");
     assert.ok(html.includes(`href="/${prefix}about/"`), "About navigation must open the localized introduction page");
     const navigation = html.match(/<nav[^>]+id="primary-nav"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
-    assert.ok(navigation && !navigation.includes("resources/"), "Resources must not appear in the primary navigation");
+    assert.ok(navigation?.includes(`href="/${prefix}resources/"`), "Primary navigation must include localized Resources");
     for (const match of navigation.matchAll(/<a\b[^>]*href="([^"]+)"/g)) {
       const href = new URL(match[1], "https://0xnefertt.github.io");
       if (href.pathname.includes("/blog/category/"))
@@ -64,8 +75,9 @@ for (const locale of ["en", "ko"]) {
     if (page === "") {
       assert.ok(!html.includes("data-useful-info") && !html.includes("data-favorite-disclosure"), "Homepage resource panels must move to Resources");
     }
-    if (page === "resources/") {
-      assert.ok(html.includes('class="resources-favorites"'), "Resources must display the favorite links section");
+    if (page.startsWith("resources/")) {
+      if (page === "resources/favorites/") assert.ok(html.includes('class="resources-favorites"'), "Favorites must display the saved links");
+      else assert.ok(html.includes('id="digest-heading"'), "Resources must open the weekly digest");
       assert.ok(!html.includes("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"), "Resources must stay ad-free");
     }
     if (page === "about/") {

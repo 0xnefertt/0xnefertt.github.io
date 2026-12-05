@@ -1,0 +1,59 @@
+---
+import ResourceLinks from "./ResourceLinks.astro";
+import { localeFromPath, localeText } from "../lib/locale";
+import { siteSettings } from "../lib/settings";
+
+const locale = localeFromPath(Astro.url.pathname);
+const favorites = siteSettings.favorites
+  .filter((group) => group.items.length > 0)
+  .map((group) => ({ ...group, id: `resource-${encodeURIComponent(group.name.toLowerCase().replace(/\s+/g, "-"))}` }));
+const previewCount = 4;
+---
+
+<div class="resources-layout">
+  {favorites.length > 0 && (
+    <aside class="resources-sidebar">
+      <nav class="card resources-category-nav" aria-labelledby="resources-category-title">
+        <h2 id="resources-category-title">{localeText(locale, "Categories", "카테고리 바로가기")}</h2>
+        <ul>
+          {favorites.map((group) => (
+            <li>
+              <a href={`#${encodeURIComponent(group.id)}`}>
+                <span>{group.name}</span>
+                <span class="resources-category-count">{group.items.length}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </aside>
+  )}
+  <section class="resources-favorites" aria-labelledby="resources-favorites-title">
+    <h2 id="resources-favorites-title">{localeText(locale, "Favorites", "즐겨찾기")}</h2>
+    {favorites.length === 0 && <p>{localeText(locale, "No favorite links yet.", "아직 등록된 즐겨찾기가 없습니다.")}</p>}
+    <div class="resources-favorite-groups">
+      {favorites.map((group) => (
+        <section id={group.id} class="favorite-group resources-favorite-group" aria-labelledby={`${group.id}-title`}>
+          <div class="resources-group-heading">
+            <h3 id={`${group.id}-title`} class="favorite-group-title">
+              {group.name}
+            </h3>
+            <span class="favorite-group-count">({group.items.length})</span>
+          </div>
+          <ResourceLinks items={group.items.slice(0, previewCount)} />
+          {group.items.length > previewCount && (
+            <details class="resources-more">
+              <summary>
+                <span class="resources-show-more">
+                  {localeText(locale, `Show ${group.items.length - previewCount} more`, `${group.items.length - previewCount}개 더 보기`)}
+                </span>
+                <span class="resources-show-less">{localeText(locale, "Show less", "접기")}</span>
+              </summary>
+              <ResourceLinks items={group.items.slice(previewCount)} />
+            </details>
+          )}
+        </section>
+      ))}
+    </div>
+  </section>
+</div>
