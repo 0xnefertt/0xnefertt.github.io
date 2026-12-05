@@ -4,7 +4,7 @@ categories:
 date: 2024-06-20
 description: 여기서 주변이란 친구, 배우자, 가족, 직장 동료 모두를 포함해서 말하는 거임.
 lang: ko
-last_updated: 2026-11-14
+last_updated: 2026-12-05
 naver_date: 2026-09-26
 naver_url: https://blog.naver.com/martin-lee/224422162443
 tags:
@@ -27,11 +27,13 @@ translation_key: 2024-06-20-people-around-us
 
 사소하게 몇 번정도는 참고 대화할 수 있지만 본인 이야기보다 남 얘기를 많이 한다면 그 사람은 껍데기일 확률이 큼
 
-그리고 이런 DNS를 가진 사람들은 말의 진정성보다는 가십거리를 일삼는 경우가 드물어서
+그리고 이런 DNA 를 가진 사람들은 말의 진정성보다는 가십거리를 일삼는 경우가 드물어서
 
 내 얘기를 진지하게 털어놓으면 어디가서 뒷담화 할 확률이 매우 농후함.
 
 두 번째로는 **자기만의 세상에서 갇혀 사는 사람**임.
+
+<p data-youtube="true" data-width="600">https://youtu.be/Kk4Fxrehaqo</p>
 
 [변희재가 간첩?변희재 재평가하는 태극기부대#shorts](https://www.youtube.com/watch?v=Kk4Fxrehaqo)
 
