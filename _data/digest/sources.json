@@ -1,6 +1,262 @@
 [
-  { "name": "Cloudflare", "category": "Engineering", "feed": "https://blog.cloudflare.com/rss/" },
-  { "name": "Hugging Face", "category": "AI", "feed": "https://huggingface.co/blog/feed.xml" },
-  { "name": "Shopify Engineering", "category": "Engineering", "feed": "https://shopify.engineering/blog.atom" },
-  { "name": "Toss Tech", "category": "Engineering", "feed": "https://toss.tech/rss.xml" }
+  {
+    "name": "a16z Crypto",
+    "favorite": "https://a16zcrypto.com/",
+    "feed": "https://a16zfrontier.com/feed.xml"
+  },
+  {
+    "name": "Apple Newsroom",
+    "favorite": "https://www.apple.com/newsroom/",
+    "feed": "https://www.apple.com/newsroom/rss-feed.rss"
+  },
+  {
+    "name": "AST SpaceMobile",
+    "favorite": "https://ast-science.com/",
+    "feed": "https://ast-science.com/feed/"
+  },
+  {
+    "name": "BC Gov News",
+    "favorite": "https://news.gov.bc.ca/",
+    "feed": "https://news.gov.bc.ca/feed"
+  },
+  {
+    "name": "BIS",
+    "favorite": "https://www.bis.org/",
+    "feed": "https://www.bis.org/doclist/all_pressrels.rss"
+  },
+  {
+    "name": "Bishop Fox",
+    "favorite": "https://bishopfox.com/",
+    "feed": "https://bishopfox.com/feeds/blog.rss"
+  },
+  {
+    "name": "Calico",
+    "favorite": "https://www.calicolabs.com/",
+    "feed": "https://www.calicolabs.com/?post_type=press&feed=rss2"
+  },
+  {
+    "name": "CertiK",
+    "favorite": "https://www.certik.com/",
+    "feed": "https://www.certik.com/blog/rss.xml"
+  },
+  {
+    "name": "Cloudflare",
+    "category": "Engineering",
+    "feed": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "name": "Cobalt",
+    "favorite": "https://www.cobalt.io/",
+    "feed": "https://www.cobalt.io/blog/rss.xml"
+  },
+  {
+    "name": "CoinDesk",
+    "favorite": "https://www.coindesk.com/",
+    "feed": "https://www.coindesk.com/arc/outboundfeeds/rss/"
+  },
+  {
+    "name": "CoinGecko",
+    "favorite": "https://www.coingecko.com/",
+    "feed": "https://www.coingecko.com/learn.atom"
+  },
+  {
+    "name": "DefiLlama Research",
+    "favorite": "https://defillama.com/",
+    "feed": "https://defillama.com/research/feed.xml"
+  },
+  {
+    "name": "ETHBEAT (L2BEAT)",
+    "favorite": "https://l2beat.com/scaling/summary",
+    "feed": "https://medium.com/feed/l2beat"
+  },
+  {
+    "name": "Ethereum Blog",
+    "favorite": "https://blog.ethereum.org/",
+    "feed": "https://blog.ethereum.org/en/feed.xml"
+  },
+  {
+    "name": "Four Pillars Newsletter",
+    "favorite": "https://research.4pillars.io/en/",
+    "feed": "https://fourpillarsfp.substack.com/feed"
+  },
+  {
+    "name": "FSB",
+    "favorite": "https://www.fsb.org/",
+    "feed": "https://www.fsb.org/feed/"
+  },
+  {
+    "name": "GeekNews",
+    "favorite": "https://news.hada.io/",
+    "feed": "https://news.hada.io/rss/news"
+  },
+  {
+    "name": "GitHub Blog",
+    "favorite": "https://github.blog/",
+    "feed": "https://blog.github.com/feed/"
+  },
+  {
+    "name": "Google Blog",
+    "favorite": "https://blog.google/",
+    "feed": "https://blog.google/rss/"
+  },
+  {
+    "name": "Government of Canada",
+    "favorite": "https://www.canada.ca/en.html",
+    "feed": "https://api.io.canada.ca/io-server/gc/news/en/v2?type=newsreleases&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=news%20releases"
+  },
+  {
+    "name": "Halborn",
+    "favorite": "https://www.halborn.com/",
+    "feed": "https://www.halborn.com/blog/feed.xml"
+  },
+  {
+    "name": "Harness Blog",
+    "favorite": "https://www.harness.io/blog",
+    "feed": "https://www.harness.io/blog/rss.xml"
+  },
+  {
+    "name": "Hugging Face",
+    "category": "AI",
+    "feed": "https://huggingface.co/blog/feed.xml"
+  },
+  {
+    "name": "Include Security",
+    "favorite": "https://includesecurity.com/",
+    "feed": "https://blog.includesecurity.com/feed/"
+  },
+  {
+    "name": "IOActive",
+    "favorite": "https://www.ioactive.com/",
+    "feed": "https://ioactive.com/feed/"
+  },
+  {
+    "name": "Latacora",
+    "favorite": "https://www.latacora.com/",
+    "feed": "https://www.latacora.com/blog/index.xml"
+  },
+  {
+    "name": "Mandiant",
+    "favorite": "https://www.mandiant.com/",
+    "feed": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v"
+  },
+  {
+    "name": "Meta Newsroom",
+    "favorite": "https://about.fb.com/news/",
+    "feed": "https://about.fb.com/feed/"
+  },
+  {
+    "name": "Mistral AI News",
+    "favorite": "https://mistral.ai/news/",
+    "feed": "https://mistral.ai/news/rss"
+  },
+  {
+    "name": "NetSPI",
+    "favorite": "https://www.netspi.com/",
+    "feed": "https://www.netspi.com/feed/"
+  },
+  {
+    "name": "Ollama Blog",
+    "favorite": "https://ollama.com/blog",
+    "feed": "https://ollama.com/blog/rss.xml"
+  },
+  {
+    "name": "On Substack",
+    "favorite": "https://substack.com/",
+    "feed": "https://on.substack.com/feed"
+  },
+  {
+    "name": "OpenAI Foundation",
+    "favorite": "https://openaifoundation.org/",
+    "feed": "https://openaifoundation.org/rss.xml"
+  },
+  {
+    "name": "OpenAI News",
+    "favorite": "https://openai.com/news/",
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  {
+    "name": "OpenClaw Blog",
+    "favorite": "https://openclaw.ai/blog",
+    "feed": "https://openclaw.ai/rss.xml"
+  },
+  {
+    "name": "OpenZeppelin",
+    "favorite": "https://www.openzeppelin.com/security-audits",
+    "feed": "https://www.openzeppelin.com/news/rss.xml"
+  },
+  {
+    "name": "Pantera Capital",
+    "favorite": "https://panteracapital.com/insights/",
+    "feed": "https://panteracapital.com/blockchain-letter/feed/"
+  },
+  {
+    "name": "Polymarket",
+    "favorite": "https://polymarket.com/",
+    "feed": "https://news.polymarket.com/feed"
+  },
+  {
+    "name": "Praetorian",
+    "favorite": "https://www.praetorian.com/",
+    "feed": "https://www.praetorian.com/feed/"
+  },
+  {
+    "name": "Quantstamp",
+    "favorite": "https://quantstamp.com/",
+    "feed": "https://quantstamp.com/rss.xml"
+  },
+  {
+    "name": "Quarkslab",
+    "favorite": "https://www.quarkslab.com/",
+    "feed": "https://blog.quarkslab.com/feeds/all.atom.xml"
+  },
+  {
+    "name": "React Blog",
+    "favorite": "https://react.dev/blog",
+    "feed": "https://react.dev/rss.xml"
+  },
+  {
+    "name": "Reddit Blog",
+    "favorite": "https://www.reddit.com/",
+    "feed": "https://redditinc.com/blog/rss.xml"
+  },
+  {
+    "name": "rekt",
+    "favorite": "https://rekt.news/",
+    "feed": "https://rekt.news/rss/feed.xml"
+  },
+  {
+    "name": "RET2 Systems",
+    "favorite": "https://ret2.io/",
+    "feed": "https://blog.ret2.io/feed.xml"
+  },
+  {
+    "name": "Shopify Engineering",
+    "category": "Engineering",
+    "feed": "https://shopify.engineering/blog.atom"
+  },
+  {
+    "name": "Sigma Prime",
+    "favorite": "https://sigmaprime.io/",
+    "feed": "https://sigmaprime.io/blog/feed.xml"
+  },
+  {
+    "name": "The Governor General of Canada",
+    "favorite": "https://gg.ca/en",
+    "feed": "https://www.gg.ca/en/rss.xml"
+  },
+  {
+    "name": "Toss Tech",
+    "category": "Engineering",
+    "feed": "https://toss.tech/rss.xml"
+  },
+  {
+    "name": "Trail of Bits",
+    "favorite": "https://trailofbits.com/",
+    "feed": "https://blog.trailofbits.com/feed/"
+  },
+  {
+    "name": "Zellic",
+    "favorite": "https://www.zellic.io/",
+    "feed": "https://www.zellic.io/blog/rss.xml"
+  }
 ]

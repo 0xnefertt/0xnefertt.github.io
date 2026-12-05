@@ -4,6 +4,7 @@ import json
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -13,6 +14,21 @@ from zoneinfo import ZoneInfo
 DATA = Path(__file__).resolve().parents[1] / "_data" / "digest"
 ZONE = ZoneInfo("America/Vancouver")
 ATOM = "{http://www.w3.org/2005/Atom}"
+RSS1 = "{http://purl.org/rss/1.0/}"
+DC_DATE = "{http://purl.org/dc/elements/1.1/}date"
+
+
+def configured_sources(feeds, favorites):
+    categories = {item["href"]: group["name"] for group in favorites for item in group["items"]}
+    sources = []
+    for feed in feeds:
+        if "favorite" in feed:
+            category = categories.get(feed["favorite"])
+            if category is None:
+                continue
+            feed = {**feed, "category": category}
+        sources.append(feed)
+    return sources
 
 
 def article_url(value, base):
@@ -27,10 +43,14 @@ def article_url(value, base):
 
 def read_feed(xml, source):
     root = ET.fromstring(xml)
+    rss_namespace = ""
     if root.tag == ATOM + "feed":
         entries = root.findall(ATOM + "entry")
     elif root.tag == "rss" and root.find("channel") is not None:
         entries = root.findall("channel/item")
+    elif root.tag == "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}RDF" and root.find(RSS1 + "channel") is not None:
+        rss_namespace = RSS1
+        entries = root.findall(RSS1 + "item")
     else:
         raise ValueError("Unrecognized feed format")
 
@@ -41,9 +61,9 @@ def read_feed(xml, source):
             href = next((link.get("href") for link in entry.findall(ATOM + "link") if link.get("rel", "alternate") == "alternate"), None)
             when = entry.findtext(ATOM + "published") or entry.findtext(ATOM + "updated")
         else:
-            title = entry.findtext("title")
-            href = entry.findtext("link")
-            when = entry.findtext("pubDate") or entry.findtext("{http://purl.org/dc/elements/1.1/}date")
+            title = entry.findtext(rss_namespace + "title")
+            href = entry.findtext(rss_namespace + "link")
+            when = entry.findtext("pubDate") or entry.findtext(DC_DATE)
         if not title or not when:
             continue
         try:
@@ -67,8 +87,8 @@ def read_feed(xml, source):
 
 def fetch_feed(source):
     result = subprocess.run(
-        ["curl", "--fail", "--silent", "--show-error", "--location", "--proto", "=https", "--max-time", "40",
-         "--retry", "2", "--max-filesize", "16777216", source["feed"]],
+        ["curl", "--fail", "--silent", "--show-error", "--location", "--proto", "=https", "--connect-timeout", "8", "--max-time", "30",
+         "--retry", "1", "--max-filesize", "16777216", source["feed"]],
         stdout=subprocess.PIPE, check=True,
     )
     return read_feed(result.stdout, source)
@@ -79,11 +99,14 @@ def collect(sources, archive_path, today, fetch=fetch_feed):
     this_monday = today - timedelta(days=today.weekday())
     starts = [this_monday - timedelta(weeks=n) for n in (2, 1)]
     by_source = {}
-    for source in sources:
-        try:
-            by_source[source["name"]] = fetch(source)
-        except (subprocess.CalledProcessError, ET.ParseError, ValueError) as exc:
-            print(f'{source["name"]}: {exc}', file=sys.stderr)
+    # Preserve source order when two feeds publish the same link.
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        pending = [(source["name"], pool.submit(fetch, source)) for source in sources]
+        for name, future in pending:
+            try:
+                by_source[name] = future.result()
+            except (subprocess.CalledProcessError, ET.ParseError, ValueError) as exc:
+                print(f"{name}: {exc}", file=sys.stderr)
     if not by_source:
         raise RuntimeError("All feeds failed. The archive was preserved.")
 
@@ -118,4 +141,6 @@ def collect(sources, archive_path, today, fetch=fetch_feed):
 
 
 if __name__ == "__main__":
-    collect(json.loads((DATA / "sources.json").read_text()), DATA / "archive.json", datetime.now(ZONE).date())
+    feeds = json.loads((DATA / "sources.json").read_text())
+    favorites = json.loads((DATA.parent / "site-settings.json").read_text())["favorites"]
+    collect(configured_sources(feeds, favorites), DATA / "archive.json", datetime.now(ZONE).date())

@@ -11,11 +11,67 @@
         "published": "2026-11-23T03:02:00Z"
       },
       {
+        "title": "What Is Prompt Injection? Attacks, Examples & Prevention",
+        "url": "https://www.harness.io/blog/prompt-injection",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-23T00:00:00Z"
+      },
+      {
         "title": "How to build and maintain an agentic evaluation",
         "url": "https://huggingface.co/blog/agentic-evals",
         "source": "Hugging Face",
         "category": "AI",
         "published": "2026-11-23T00:00:00Z"
+      },
+      {
+        "title": "PQAI #0: Preparing Ethereum for a post-quantum, post-AI world",
+        "url": "https://blog.ethereum.org/en/2026/11/23/pqai-0",
+        "source": "Ethereum Blog",
+        "category": "Blockchain",
+        "published": "2026-11-23T00:00:00Z"
+      },
+      {
+        "title": "Red CI builds, fixed by a Harness Worker Agent",
+        "url": "https://www.harness.io/blog/google-antigravity-ci-cd",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-22T21:52:00Z"
+      },
+      {
+        "title": "Perplexity and Intelligence",
+        "url": "https://openai.com/index/perplexity-and-intelligence",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-22T00:00:00Z"
+      },
+      {
+        "title": "Why do math when AI can?",
+        "url": "https://a16zfrontier.com/posts/article/ai-math-human-why/",
+        "source": "a16z Crypto",
+        "category": "Blockchain",
+        "published": "2026-11-21T17:00:29Z"
+      },
+      {
+        "title": "The Ultimate Guide to Bitget Wallet",
+        "url": "https://www.coingecko.com/learn/bitget-wallet-guide?locale=en",
+        "source": "CoinGecko",
+        "category": "Blockchain",
+        "published": "2026-11-21T06:36:39Z"
+      },
+      {
+        "title": "How I tricked a hacking agent into running my code",
+        "url": "https://a16zfrontier.com/posts/article/deceiving-ai-hacking-agents/",
+        "source": "a16z Crypto",
+        "category": "Blockchain",
+        "published": "2026-11-20T20:55:42Z"
+      },
+      {
+        "title": "phpAfterShell: Critical PHP Vulnerabilities (CVE-2026-115560 & CVE-2026-126714)",
+        "url": "https://www.netspi.com/blog/executive-blog/critical-vulnerability/phpaftershell-critical-php-vulnerabilities-cve-2026-115560-cve-2026-126714/",
+        "source": "NetSPI",
+        "category": "Security",
+        "published": "2026-11-20T20:54:17Z"
       },
       {
         "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
@@ -32,6 +88,41 @@
         "published": "2026-11-20T20:00:45Z"
       },
       {
+        "title": "Model Behavior: Azeem Azhar has a team of AI agents. He starts nearly every piece by hand anyway",
+        "url": "https://on.substack.com/p/model-behavior-azeem-azhar-has-a",
+        "source": "On Substack",
+        "category": "Reading",
+        "published": "2026-11-20T18:03:09Z"
+      },
+      {
+        "title": "GitOps Security for AI-Generated Kubernetes YAML",
+        "url": "https://www.harness.io/blog/gitops-ai-generated-kubernetes-yaml-safety-layered-setup",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-20T16:50:00Z"
+      },
+      {
+        "title": "AI-Assisted Phishing Simulations: Boosting Your Exercises",
+        "url": "https://www.ioactive.com/ai-assisted-phishing-simulations-microsoft-attack-simulation-training/",
+        "source": "IOActive",
+        "category": "Security",
+        "published": "2026-11-20T14:52:11Z"
+      },
+      {
+        "title": "TensorLean: CertiK and Columbia University Researchers Formally Verified Production AI Kernels from DeepSeek and FlashAttention",
+        "url": "https://www.certik.com/blog/tensorlean-certik-and-columbia-university-researchers-formally-verified-production-ai-kernels-from-deepseek-and-flashattention",
+        "source": "CertiK",
+        "category": "Security",
+        "published": "2026-11-20T13:55:00Z"
+      },
+      {
+        "title": "Combatting adversarial distillation",
+        "url": "https://openai.com/index/combatting-adversarial-distillation",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-20T10:00:00Z"
+      },
+      {
         "title": "디자인 시스템 만들던 디자이너가 3D 그래픽을 그린다면",
         "url": "https://toss.tech/article/bankbook_graphic",
         "source": "Toss Tech",
@@ -44,6 +135,34 @@
         "source": "Cloudflare",
         "category": "Engineering",
         "published": "2026-11-20T01:58:29Z"
+      },
+      {
+        "title": "Autonomous SDLC: What Happens After an Agent Opens a PR",
+        "url": "https://www.harness.io/blog/what-happens-after-a-coding-agent-opens-a-pull-request-a-guide-to-the-autonomous-sdlc",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-20T00:00:00Z"
+      },
+      {
+        "title": "OpenClaw Isn't Free.",
+        "url": "https://openclaw.ai/blog/openclaw-isnt-free/",
+        "source": "OpenClaw Blog",
+        "category": "AI",
+        "published": "2026-11-20T00:00:00Z"
+      },
+      {
+        "title": "Can AI help scientists identify promising drug candidates?",
+        "url": "https://openai.com/index/introducing-medchembench",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-20T00:00:00Z"
+      },
+      {
+        "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+        "url": "https://openai.com/business/customer-stories/hebbia",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-20T00:00:00Z"
       },
       {
         "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
@@ -60,11 +179,151 @@
         "published": "2026-11-20T00:00:00Z"
       },
       {
+        "title": "Breaking Free: A New Jailbreak for the Unitree Go2",
+        "url": "https://www.praetorian.com/blog/breaking-free-a-new-jailbreak-for-the-unitree-go2/",
+        "source": "Praetorian",
+        "category": "Security",
+        "published": "2026-11-19T22:03:34Z"
+      },
+      {
+        "title": "Machines Have Entered The Loop",
+        "url": "https://panteracapital.com/blockchain-letter/machines-have-entered-the-loop/",
+        "source": "Pantera Capital",
+        "category": "Blockchain",
+        "published": "2026-11-19T19:33:10Z"
+      },
+      {
+        "title": "Optimum and the economics of faster block propagation",
+        "url": "https://defillama.com/research/spotlight/optimum-mump2p-block-propagation",
+        "source": "DefiLlama Research",
+        "category": "Blockchain",
+        "published": "2026-11-19T16:50:00Z"
+      },
+      {
+        "title": "The best things in open source are built together",
+        "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+        "source": "GitHub Blog",
+        "category": "AI",
+        "published": "2026-11-19T16:00:00Z"
+      },
+      {
+        "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
+        "url": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
+        "source": "Apple Newsroom",
+        "category": "AI",
+        "published": "2026-11-19T15:59:07Z"
+      },
+      {
+        "title": "ARMORY CASTLE Exploits vSphere",
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/",
+        "source": "Mandiant",
+        "category": "Security",
+        "published": "2026-11-19T14:00:00Z"
+      },
+      {
         "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
         "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
         "source": "Cloudflare",
         "category": "Engineering",
         "published": "2026-11-19T14:00:00Z"
+      },
+      {
+        "title": "FINMA's Post-Quantum Cryptography Requirements: What Swiss Financial Institutions Need to Know About Crypto-Agility and Quantum-Vulnerable Algorithms",
+        "url": "https://www.halborn.com/blog/post/finma-guidance-05-2026-pqc-roadmap-crypto-agility",
+        "source": "Halborn",
+        "category": "Security",
+        "published": "2026-11-19T12:07:38Z"
+      },
+      {
+        "title": "Explained: The Fireworks AI Hack (October 2026)",
+        "url": "https://www.halborn.com/blog/post/explained-the-fireworks-ai-hack-october-2026",
+        "source": "Halborn",
+        "category": "Security",
+        "published": "2026-11-19T10:12:46Z"
+      },
+      {
+        "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+        "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-19T08:00:00Z"
+      },
+      {
+        "title": "How Crypto Exchange Security Works: A WEEX Case Study",
+        "url": "https://www.coingecko.com/learn/weex-crypto-exchange-security-layers?locale=en",
+        "source": "CoinGecko",
+        "category": "Blockchain",
+        "published": "2026-11-19T02:03:49Z"
+      },
+      {
+        "title": "NGINX ( HTTP/2 ) – Critical Remote Code Execution Vulnerability (CVE-2026-123007)",
+        "url": "https://www.netspi.com/blog/executive-blog/critical-vulnerability/nginx-http-2-critical-remote-code-execution-vulnerability-cve-2026-123007/",
+        "source": "NetSPI",
+        "category": "Security",
+        "published": "2026-11-19T00:29:53Z"
+      },
+      {
+        "title": "The One and Only Bug in glibc memrchr?",
+        "url": "https://www.zellic.io/blog/x86-formal-verification-memrchr",
+        "source": "Zellic",
+        "category": "Security",
+        "published": "2026-11-19T00:00:00Z"
+      },
+      {
+        "title": "nginx2root: 5 nginx RCE Flaws, Patches and Mitigations",
+        "url": "https://www.harness.io/blog/nginx2root-five-nginx-rce-flaws-cve-2026-123007-and-how-to-patch-them",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-19T00:00:00Z"
+      },
+      {
+        "title": "Gradle Build Cache Guide: Zero-Config CI Caching | Harness",
+        "url": "https://www.harness.io/blog/fast-ci-master-gradle-build-caching",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-19T00:00:00Z"
+      },
+      {
+        "title": "Cloud Runners: Private Connectivity and Egress Control",
+        "url": "https://www.harness.io/blog/enterprise-ready-harness-cloud-runners",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-19T00:00:00Z"
+      },
+      {
+        "title": "See PR scans in action",
+        "url": "https://openai.com/business/learn/pr-scans-demo",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-19T00:00:00Z"
+      },
+      {
+        "title": "Deploying Daybreak Red",
+        "url": "https://openai.com/business/learn/deploying-daybreak-red",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-19T00:00:00Z"
+      },
+      {
+        "title": "Get started with Daybreak Blue",
+        "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-19T00:00:00Z"
+      },
+      {
+        "title": "Explore the Codex Security Plugin",
+        "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-19T00:00:00Z"
+      },
+      {
+        "title": "If AI can do the math, what do mathematicians do?",
+        "url": "https://a16zfrontier.com/posts/videos/ai-math-what-do-mathematicians-do/",
+        "source": "a16z Crypto",
+        "category": "Blockchain",
+        "published": "2026-11-18T22:34:39Z"
       },
       {
         "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
@@ -95,11 +354,116 @@
         "published": "2026-11-18T18:53:43Z"
       },
       {
+        "title": "OpenJDK Base64 Decoder – Critical Memory Corruption Vulnerability (CVE-2026-114938)",
+        "url": "https://www.netspi.com/blog/executive-blog/critical-vulnerability/openjdk-base64-decoder-critical-memory-corruption-cve-2026-114938/",
+        "source": "NetSPI",
+        "category": "Security",
+        "published": "2026-11-18T18:34:39Z"
+      },
+      {
+        "title": "1inch Aqua: Rethinking liquidity provision in DeFi",
+        "url": "https://defillama.com/research/spotlight/1inch-aqua-liquidity-provision-lp-defi",
+        "source": "DefiLlama Research",
+        "category": "Blockchain",
+        "published": "2026-11-18T15:13:38Z"
+      },
+      {
         "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
         "url": "https://blog.cloudflare.com/java4shell-waf-protection/",
         "source": "Cloudflare",
         "category": "Engineering",
         "published": "2026-11-18T14:52:10Z"
+      },
+      {
+        "title": "Meet the 2026 App Store Award finalists",
+        "url": "https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/",
+        "source": "Apple Newsroom",
+        "category": "AI",
+        "published": "2026-11-18T13:59:20Z"
+      },
+      {
+        "title": "After the Midterms: What a Democratic Congress Means for U.S. Crypto Policy",
+        "url": "https://www.certik.com/blog/after-the-midterms-what-a-democratic-congress-means-for-u-s-crypto-policy",
+        "source": "CertiK",
+        "category": "Security",
+        "published": "2026-11-18T13:00:00Z"
+      },
+      {
+        "title": "The Silent Consensus",
+        "url": "https://openai.com/index/the-silent-consensus",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-18T10:00:00Z"
+      },
+      {
+        "title": "Jenkins CI Bottlenecks: How Harness Helps Teams Scale CI",
+        "url": "https://www.harness.io/blog/is-your-jenkins-pipeline-ready-for-what-cursor-just-handed-you",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-18T09:07:00Z"
+      },
+      {
+        "title": "How Pendle Is Building DeFi’s Fixed Income Desk with Ethena’s USDe",
+        "url": "https://www.coingecko.com/learn/pendle-usde-fixed-term-markets?locale=en",
+        "source": "CoinGecko",
+        "category": "Blockchain",
+        "published": "2026-11-18T08:49:56Z"
+      },
+      {
+        "title": "Research acceleration: The jagged frontier",
+        "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-18T08:00:00Z"
+      },
+      {
+        "title": "Inside the Codex sandbox",
+        "url": "https://openai.com/index/inside-the-codex-sandbox",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-18T08:00:00Z"
+      },
+      {
+        "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+        "url": "https://openai.com/business/customer-stories/sumitomo-life",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-18T08:00:00Z"
+      },
+      {
+        "title": "Managing frontier AI risk: From training to deployment",
+        "url": "https://openai.com/index/managing-frontier-ai-risk",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-18T06:00:00Z"
+      },
+      {
+        "title": "API Discovery: How to Find Shadow and Orphaned APIs",
+        "url": "https://www.harness.io/blog/api-discovery",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-18T00:00:00Z"
+      },
+      {
+        "title": "Basel Committee discusses risks and vulnerabilities faced by global banking system",
+        "url": "https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system",
+        "source": "BIS",
+        "category": "Reading",
+        "published": "2026-11-18T00:00:00Z"
+      },
+      {
+        "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+        "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-18T00:00:00Z"
+      },
+      {
+        "title": "Advancing chip design with OpenAI models",
+        "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-18T00:00:00Z"
       },
       {
         "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
@@ -123,11 +487,123 @@
         "published": "2026-11-17T20:24:27Z"
       },
       {
+        "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+        "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+        "source": "GitHub Blog",
+        "category": "AI",
+        "published": "2026-11-17T18:29:29Z"
+      },
+      {
+        "title": "Building the Agent Host Protocol for sessions that continue across devices",
+        "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+        "source": "GitHub Blog",
+        "category": "AI",
+        "published": "2026-11-17T18:20:40Z"
+      },
+      {
+        "title": "Introducing GPT-6.2 Astra and Sol",
+        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-17T17:45:00Z"
+      },
+      {
+        "title": "Spiko InstantRedemption Audit",
+        "url": "https://www.openzeppelin.com/news/spiko-instantredemption-audit",
+        "source": "OpenZeppelin",
+        "category": "Security",
+        "published": "2026-11-17T17:36:07Z"
+      },
+      {
+        "title": "Katana brings its revenue home",
+        "url": "https://defillama.com/research/spotlight/katana-revenue-kat-buybacks",
+        "source": "DefiLlama Research",
+        "category": "Blockchain",
+        "published": "2026-11-17T17:04:56Z"
+      },
+      {
+        "title": "Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend",
+        "url": "https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/",
+        "source": "Apple Newsroom",
+        "category": "AI",
+        "published": "2026-11-17T16:59:36Z"
+      },
+      {
+        "title": "FSB sets out its priorities for 2027",
+        "url": "https://www.fsb.org/2026/11/fsb-sets-out-its-priorities-for-2027/",
+        "source": "FSB",
+        "category": "Reading",
+        "published": "2026-11-17T16:00:32Z"
+      },
+      {
+        "title": "The FAA Ground Stop Wasn’t a Cyberattack. The Next One Might Be.",
+        "url": "https://www.ioactive.com/faa-ground-stop-legacy-infrastructure-cybersecurity/",
+        "source": "IOActive",
+        "category": "Security",
+        "published": "2026-11-17T14:59:55Z"
+      },
+      {
+        "title": "5 Takeaways From the Autonomous Pentesting Pulse Report: Where AI Fits in Continuous Pentesting",
+        "url": "https://www.cobalt.io/blog/5-takeaways-from-the-autonomous-pentesting-pulse-report",
+        "source": "Cobalt",
+        "category": "Security",
+        "published": "2026-11-17T14:53:48Z"
+      },
+      {
+        "title": "COLD RELIC: A Case Study in Impersonation and Compromise",
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/",
+        "source": "Mandiant",
+        "category": "Security",
+        "published": "2026-11-17T14:00:00Z"
+      },
+      {
+        "title": "Patch Me If You Can: Tracing CVEs to Deployed Code",
+        "url": "https://bishopfox.com/blog/tracing-cves-to-deployed-code",
+        "source": "Bishop Fox",
+        "category": "Security",
+        "published": "2026-11-17T14:00:00Z"
+      },
+      {
+        "title": "Enterprises need more than payments to put agents to work",
+        "url": "https://a16zfrontier.com/posts/article/enterprises-need-more-than-payments/",
+        "source": "a16z Crypto",
+        "category": "Blockchain",
+        "published": "2026-11-17T13:56:54Z"
+      },
+      {
+        "title": "CertiK Uncovers PolinRider-Linked Malware in a Smart Contract Development Workflow",
+        "url": "https://www.certik.com/blog/certik-uncovers-polinrider-linked-malware-in-a-smart-contract-development-workflow",
+        "source": "CertiK",
+        "category": "Security",
+        "published": "2026-11-17T13:00:00Z"
+      },
+      {
+        "title": "Apple Podcasts names Baby, this is Keke Palmer the 2026 Show of the Year",
+        "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year/",
+        "source": "Apple Newsroom",
+        "category": "AI",
+        "published": "2026-11-17T10:59:28Z"
+      },
+      {
         "title": "지표 뒤에 숨은 맥락을 한눈에: New20 Timeline Hub 만들기",
         "url": "https://toss.tech/article/new20-timeline-hub",
         "source": "Toss Tech",
         "category": "Engineering",
         "published": "2026-11-17T09:39:00Z"
+      },
+      {
+        "title": "CoinGecko Accelerates Next Phase of Growth with Solana Foundation’s Backing",
+        "url": "https://www.coingecko.com/learn/next-chapter-of-growth-solana-foundation?locale=en",
+        "source": "CoinGecko",
+        "category": "Blockchain",
+        "published": "2026-11-17T08:16:07Z"
+      },
+      {
+        "title": "Introducing ChatGPT for Sales",
+        "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-17T08:00:00Z"
       },
       {
         "title": "판단에만 집중하세요: 토스 타겟팅 모델 개발 자동화",
@@ -142,6 +618,167 @@
         "source": "Toss Tech",
         "category": "Engineering",
         "published": "2026-11-17T01:00:00Z"
+      },
+      {
+        "title": "Proof of Reserves isn’t enough: Gate’s new standard for exchange security",
+        "url": "https://defillama.com/research/spotlight/gate-proof-security-posec-exchange",
+        "source": "DefiLlama Research",
+        "category": "Blockchain",
+        "published": "2026-11-17T00:33:42Z"
+      },
+      {
+        "title": "The 2026 Flaky-Test Tooling Landscape: An Honest Comparison",
+        "url": "https://www.harness.io/blog/flaky-test-tooling-landscape-2026",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-17T00:01:00Z"
+      },
+      {
+        "title": "Past the End of the Buffer (CVE-2026-114938)",
+        "url": "https://www.harness.io/blog/past-the-end-of-the-buffer-cve-2026-114938",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-17T00:00:00Z"
+      },
+      {
+        "title": "Confidence Without Control: The AI Agent Confidence Gap",
+        "url": "https://www.harness.io/blog/confidence-without-control-the-ai-agent-confidence-gap-in-2026",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-17T00:00:00Z"
+      },
+      {
+        "title": "Protecting AI coding assistants",
+        "url": "https://www.harness.io/blog/ai-coding-assistants-the-disguise-in-plain-sight",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-17T00:00:00Z"
+      },
+      {
+        "title": "Strengthening NATO and allied cyber defenses with AI",
+        "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-17T00:00:00Z"
+      },
+      {
+        "title": "Introducing OpenAI for Chile",
+        "url": "https://openai.com/index/introducing-openai-for-chile",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-17T00:00:00Z"
+      },
+      {
+        "title": "Astra for Law leads in legal intelligence",
+        "url": "https://openai.com/index/astra-law-6-2",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-17T00:00:00Z"
+      },
+      {
+        "title": "The Attack Path Problem: How Complexity Hides Risk in Financial Services",
+        "url": "https://www.netspi.com/blog/executive-blog/penetration-testing-as-a-service/the-attack-path-problem-how-complexity-hides-risk-in-financial-services/",
+        "source": "NetSPI",
+        "category": "Security",
+        "published": "2026-11-16T19:18:38Z"
+      },
+      {
+        "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+        "url": "https://openai.com/index/strengthening-online-child-safety",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-16T17:00:00Z"
+      },
+      {
+        "title": "Broadening access to AI for scientists",
+        "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-16T17:00:00Z"
+      },
+      {
+        "title": "Microsoft 365 Outage: Testing Infrastructure Resilience",
+        "url": "https://www.harness.io/blog/microsoft-365-outage-how-harness-resilience-testing-helps-identify-and-prevent-similar-infrastructure-failures",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-16T16:01:00Z"
+      },
+      {
+        "title": "ASTSpaceMobile – Blacklift Official Unveiling Video",
+        "url": "https://ast-science.com/astspacemobile-blacklift-official-unveiling-video/",
+        "source": "AST SpaceMobile",
+        "category": "Space",
+        "published": "2026-11-16T15:46:23Z"
+      },
+      {
+        "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
+        "source": "Mandiant",
+        "category": "Security",
+        "published": "2026-11-16T14:00:00Z"
+      },
+      {
+        "title": "Science at the Frontier: How scientists use ChatGPT",
+        "url": "https://openai.com/index/science-at-the-frontier",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-16T12:00:00Z"
+      },
+      {
+        "title": "Debug Kubernetes Deployment Failures with AI",
+        "url": "https://www.harness.io/blog/debug-kubernetes-deployment-failures-with-ai",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-16T09:58:00Z"
+      },
+      {
+        "title": "How Revolut raises ambition without lowering the bar",
+        "url": "https://openai.com/business/customer-stories/revolut",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-16T09:30:00Z"
+      },
+      {
+        "title": "Virtual outreach event on FSB Regulatory and Supervisory Modernisation Principles",
+        "url": "https://www.fsb.org/2026/11/virtual-outreach-event-on-fsb-regulatory-and-supervisory-modernisation-principles/",
+        "source": "FSB",
+        "category": "Reading",
+        "published": "2026-11-16T09:00:00Z"
+      },
+      {
+        "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+        "url": "https://openai.com/index/lvmh-media-division-partnership",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-16T09:00:00Z"
+      },
+      {
+        "title": "Automate Bedrock AgentCore Security with Harness",
+        "url": "https://www.harness.io/blog/control-access-to-ai-agents-deployed-on-aws-bedrock-agentcore",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-16T08:09:00Z"
+      },
+      {
+        "title": "Our first phase of embedded assessments",
+        "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-16T08:00:00Z"
+      },
+      {
+        "title": "Nov, Winter is Here [FP Weekly 47]",
+        "url": "https://fourpillarsfp.substack.com/p/nov-winter-is-here-fp-weekly-47",
+        "source": "Four Pillars Newsletter",
+        "category": "Blockchain",
+        "published": "2026-11-16T07:48:22Z"
+      },
+      {
+        "title": "All You Need to Know Before Anthropic's IPO",
+        "url": "https://www.coingecko.com/learn/all-you-need-to-know-before-anthropic-ipo?locale=en",
+        "source": "CoinGecko",
+        "category": "Blockchain",
+        "published": "2026-11-16T07:47:25Z"
       }
     ]
   },
@@ -149,6 +786,265 @@
     "start": "2026-11-23",
     "missingSources": [],
     "items": [
+      {
+        "title": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+        "url": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
+        "source": "Meta Newsroom",
+        "category": "AI",
+        "published": "2026-11-30T06:28:34Z"
+      },
+      {
+        "title": "Best MPC Crypto Wallets in 2026",
+        "url": "https://www.coingecko.com/learn/best-mpc-crypto-wallets?locale=en",
+        "source": "CoinGecko",
+        "category": "Blockchain",
+        "published": "2026-11-30T01:55:55Z"
+      },
+      {
+        "title": "Manage Argo CD from the Harness CLI",
+        "url": "https://www.harness.io/blog/stop-clicking-around-use-the-cli-to-manage-argo-cd-with-harness-gitops",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-30T00:00:00Z"
+      },
+      {
+        "title": "Protecting agents using tracing to understand intent",
+        "url": "https://www.harness.io/blog/a-practical-framework-for-agent-security",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-30T00:00:00Z"
+      },
+      {
+        "title": "People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-30T00:00:00Z"
+      },
+      {
+        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-30T00:00:00Z"
+      },
+      {
+        "title": "Evaluating agents entirely on the Hub",
+        "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+        "source": "Hugging Face",
+        "category": "AI",
+        "published": "2026-11-28T00:00:00Z"
+      },
+      {
+        "title": "Government of Canada announces seven teams shortlisted to modernize 24 Sussex Drive",
+        "url": "https://www.canada.ca/en/public-services-procurement/news/2026/11/government-of-canada-announces-seven-teams-shortlisted-to-modernize-24-sussex-drive.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T22:03:22Z"
+      },
+      {
+        "title": "Minister Olszewski highlights Canada’s first-ever federal forest sector strategy and the Prairies forest sector",
+        "url": "https://www.canada.ca/en/prairies-economic-development/news/2026/11/minister-olszewski-highlights-canadas-first-ever-federal-forest-sector-strategy-and-the-prairies-forest-sector.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T21:37:36Z"
+      },
+      {
+        "title": "CBSA reminds travellers of upcoming closure of the Remote Area Border Crossing Program and expansion of telephone reporting",
+        "url": "https://www.canada.ca/en/border-services-agency/news/2026/11/cbsa-reminds-travellers-of-upcoming-closure-of-the-remote-area-border-crossing-program-and-expansion-of-telephone-reporting.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T20:30:50Z"
+      },
+      {
+        "title": "Parliamentary Secretary Claude Guay highlights Canada’s first-ever federal forest sector strategy in Quebec",
+        "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/parliamentary-secretary-claude-guay-highlights-canadas-first-ever-federal-forest-sector-strategy-in-quebec.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T20:30:27Z"
+      },
+      {
+        "title": "Parliamentary Secretary Pauline Rochefort highlights Canada’s first-ever federal forest sector strategy in Ontario",
+        "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/parliamentary-secretary-pauline-rochefort-highlights-canadas-first-ever-federal-forest-sector-strategy-in-ontario.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T19:31:12Z"
+      },
+      {
+        "title": "Minister Sidhu advances Canada’s trade diversification and expands opportunities for Canadian businesses at Comprehensive and Progressive Agreement for Trans-Pacific Partnership meeting in Vietnam",
+        "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-sidhu-advances-canadas-trade-diversification-and-expands-opportunities-for-canadian-businesses-at-comprehensive-and-progressive-agreement-.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T19:27:48Z"
+      },
+      {
+        "title": "Department of National Defence marks start of construction on new ammunition manufacturing facility in St. Thomas",
+        "url": "https://www.canada.ca/en/department-national-defence/news/2026/11/department-of-national-defence-marks-start-of-construction-on-new-ammunition-manufacturing-facility-in-st-thomas.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T19:06:09Z"
+      },
+      {
+        "title": "Government of Canada launches consultations on the Canada Creative Credit to support artists and creators, foster artistic production, and encourage cultural entrepreneurship across Canada",
+        "url": "https://www.canada.ca/en/canadian-heritage/news/2026/11/government-of-canada-launches-consultations-on-the-canada-creative-credit-to-support-artists-and-creators-foster-artistic-production-and-encourage-.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T19:00:00Z"
+      },
+      {
+        "title": "Canadian Coast Guard strengthens Arctic maritime capabilities with delivery of first Arctic and Offshore Patrol Ship",
+        "url": "https://www.canada.ca/en/canadian-coast-guard/news/2026/11/canadian-coast-guard-strengthens-arctic-maritime-capabilities-with-delivery-of-first-arctic-and-offshore-patrol-ship.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T18:56:46Z"
+      },
+      {
+        "title": "Parliamentary Secretary Blois highlights Canada’s first-ever federal forest sector strategy in Atlantic Canada",
+        "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/parliamentary-secretary-blois-highlights-canadas-first-ever-federal-forest-sector-strategy-in-atlantic-canada.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T18:35:54Z"
+      },
+      {
+        "title": "Government highlights support for Tla’amin Nation’s acquisition of British Columbia forestry operation",
+        "url": "https://www.canada.ca/en/department-finance/news/2026/11/government-highlights-support-for-tlaamin-nations-acquisition-of-british-columbia-forestry-operation.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T18:27:49Z"
+      },
+      {
+        "title": "Minister Hodgson unveils first-ever federal strategy for Canada's forest sector",
+        "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/minister-hodgson-unveils-first-ever-federal-strategy-for-canadas-forest-sector0.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T17:42:52Z"
+      },
+      {
+        "title": "Build Canada Homes selects builders for Naawi-Oodena Direct Build project, advancing housing delivery on public lands",
+        "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/11/build-canada-homes-selects-builders-for-naawi-oodena-direct-build-project-advancing-housing-delivery-on-public-lands.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T17:00:34Z"
+      },
+      {
+        "title": "Government of Canada announces over $19.2 million to protect businesses and jobs in B.C.’s forest sector",
+        "url": "https://www.canada.ca/en/pacific-economic-development/news/2026/11/government-of-canada-announces-over-192-million-to-protect-businesses-and-jobs-in-bcs-forest-sector.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T17:00:03Z"
+      },
+      {
+        "title": "Seizures of contraband and unauthorized items at Drummond Institution",
+        "url": "https://www.canada.ca/en/correctional-service/news/2026/11/seizures-of-contraband-and-unauthorized-items-at-drummond-institution.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T16:40:32Z"
+      },
+      {
+        "title": "Seizure of contraband at Stony Mountain Institution",
+        "url": "https://www.canada.ca/en/correctional-service/news/2026/11/seizure-of-contraband-at-stony-mountain-institution.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T16:25:52Z"
+      },
+      {
+        "title": "Seizures of contraband and unauthorized items at Saskatchewan Penitentiary",
+        "url": "https://www.canada.ca/en/correctional-service/news/2026/11/seizures-of-contraband-and-unauthorized-items-at-saskatchewan-penitentiary.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T16:20:31Z"
+      },
+      {
+        "title": "Minister of Justice and Attorney General of Canada announces judicial appointments in the province of Ontario",
+        "url": "https://www.canada.ca/en/department-justice/news/2026/11/minister-of-justice-and-attorney-general-of-canada-announces-judicial-appointments-in-the-province-of-ontario.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T15:56:05Z"
+      },
+      {
+        "title": "Minister of Justice and Attorney General of Canada announces a judicial appointment to the Federal Court",
+        "url": "https://www.canada.ca/en/department-justice/news/2026/11/minister-of-justice-and-attorney-general-of-canada-announces-a-judicial-appointment-to-the-federal-court.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T15:55:55Z"
+      },
+      {
+        "title": "Minister of Justice and Attorney General of Canada announces judicial appointment in the province of Manitoba",
+        "url": "https://www.canada.ca/en/department-justice/news/2026/11/minister-of-justice-and-attorney-general-of-canada-announces-judicial-appointment-in-the-province-of-manitoba.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T15:55:32Z"
+      },
+      {
+        "title": "Federal government supports Manitoba businesses in building resilience amid trade pressures and U.S. tariffs",
+        "url": "https://www.canada.ca/en/prairies-economic-development/news/2026/11/federal-government-supports-manitoba-businesses-in-building-resilience-amid-trade-pressures-and-us-tariffs.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T15:16:31Z"
+      },
+      {
+        "title": "Government of Canada announces funding for Small Craft Harbours in Val-Comeau and McEachern’s Point (Wishart Point)",
+        "url": "https://www.canada.ca/en/fisheries-oceans/news/2026/11/government-of-canada-announces-funding-for-small-craft-harbours-in-val-comeau-and-mceacherns-point-wishart-point.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T15:00:16Z"
+      },
+      {
+        "title": "Women-led wind energy company will develop, test and prove its portable turbine technology",
+        "url": "https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/11/women-led-wind-energy-company-will-develop-test-and-prove-its-portable-turbine-technology.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T14:47:20Z"
+      },
+      {
+        "title": "Federal government invests in active transportation in Halifax",
+        "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/11/federal-government-invests-in-active-transportation-in-halifax.html",
+        "source": "Government of Canada",
+        "category": "Canada",
+        "published": "2026-11-27T14:45:14Z"
+      },
+      {
+        "title": "From Contracts to Custody: Security Assessment for ABToken's Multichain Proposal to Brazil's CVM",
+        "url": "https://www.certik.com/case-studies/from-contracts-to-custody-security-assessment-for-abtokens-multichain-proposal-to-brazils-cvm",
+        "source": "CertiK",
+        "category": "Security",
+        "published": "2026-11-27T14:00:00Z"
+      },
+      {
+        "title": "Buyer guide | How Banks Can Assess a Tokenised Network Using GL1",
+        "url": "https://www.certik.com/blog/buyer-guide-or-how-banks-can-assess-a-tokenised-network-using-gl1",
+        "source": "CertiK",
+        "category": "Security",
+        "published": "2026-11-27T13:30:00Z"
+      },
+      {
+        "title": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
+        "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
+        "source": "Meta Newsroom",
+        "category": "AI",
+        "published": "2026-11-27T12:33:00Z"
+      },
+      {
+        "title": "Nimiq GaslessTransfer Audit",
+        "url": "https://www.openzeppelin.com/news/nimiq-gaslesstransfer-audit",
+        "source": "OpenZeppelin",
+        "category": "Security",
+        "published": "2026-11-27T10:19:03Z"
+      },
+      {
+        "title": "XT Exchange at Eight: Building One Platform, Not More Destinations",
+        "url": "https://www.coingecko.com/learn/xt-exchange-eight-years-one-platform?locale=en",
+        "source": "CoinGecko",
+        "category": "Blockchain",
+        "published": "2026-11-27T04:28:22Z"
+      },
+      {
+        "title": "Protect coding agents with value and permission controls",
+        "url": "https://www.harness.io/blog/ai-coding-assistants-turning-off-the-alarm",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-27T00:00:00Z"
+      },
       {
         "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
         "url": "https://huggingface.co/blog/video-trainium3",
@@ -164,11 +1060,74 @@
         "published": "2026-11-26T11:37:17Z"
       },
       {
+        "title": "What Is STX? A Guide to the Leading Bitcoin Beta Asset by Market Cap",
+        "url": "https://www.coingecko.com/learn/stx-bitcoin-beta-staking?locale=en",
+        "source": "CoinGecko",
+        "category": "Blockchain",
+        "published": "2026-11-26T03:29:13Z"
+      },
+      {
+        "title": "Testing PHP2Shell Across Apache and PHP-FPM",
+        "url": "https://www.cobalt.io/blog/testing-php2shell-across-apache-and-php-fpm",
+        "source": "Cobalt",
+        "category": "Security",
+        "published": "2026-11-26T00:09:55Z"
+      },
+      {
+        "title": "Benchmarking open AI models vs closed ones",
+        "url": "https://www.harness.io/blog/benchmarking-open-vs-closed-ai-models",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-26T00:00:00Z"
+      },
+      {
         "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
         "url": "https://huggingface.co/blog/training-swarms",
         "source": "Hugging Face",
         "category": "AI",
         "published": "2026-11-26T00:00:00Z"
+      },
+      {
+        "title": "I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion",
+        "url": "http://blog.quarkslab.com/ill-have-a-raw-json-please-leaking-a-langchain-assistant-through-format-coercion.html",
+        "source": "Quarkslab",
+        "category": "Security",
+        "published": "2026-11-25T23:00:00Z"
+      },
+      {
+        "title": "FSB publishes 2026 G-SIB list",
+        "url": "https://www.fsb.org/2026/11/fsb-publishes-2026-g-sib-list/",
+        "source": "FSB",
+        "category": "Reading",
+        "published": "2026-11-25T17:00:00Z"
+      },
+      {
+        "title": "2026 List of Global Systemically Important Banks (G-SIBs)",
+        "url": "https://www.fsb.org/2026/11/2026-list-of-global-systemically-important-banks-g-sibs/",
+        "source": "FSB",
+        "category": "Reading",
+        "published": "2026-11-25T17:00:00Z"
+      },
+      {
+        "title": "Art of play in the age of AI",
+        "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+        "source": "GitHub Blog",
+        "category": "AI",
+        "published": "2026-11-25T16:00:00Z"
+      },
+      {
+        "title": "How to choose the next safe step in application modernization",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+        "source": "GitHub Blog",
+        "category": "AI",
+        "published": "2026-11-25T15:00:00Z"
+      },
+      {
+        "title": "Explained: The Chainflip Hack (November 2026)",
+        "url": "https://www.halborn.com/blog/post/explained-the-chainflip-hack-november-2026",
+        "source": "Halborn",
+        "category": "Security",
+        "published": "2026-11-25T14:08:12Z"
       },
       {
         "title": "Introducing Search for Agents",
@@ -178,11 +1137,67 @@
         "published": "2026-11-25T14:00:00Z"
       },
       {
+        "title": "icsScanner: Safe Active Vulnerability Scanning for ICS and OT Networks",
+        "url": "https://bishopfox.com/blog/icsscanner-safe-vulnerability-scanning-ics-ot",
+        "source": "Bishop Fox",
+        "category": "Security",
+        "published": "2026-11-25T14:00:00Z"
+      },
+      {
+        "title": "DTCC: From Canton to Solana, the Next Step in U.S. Tokenization",
+        "url": "https://www.coingecko.com/learn/dtcc-securities-tokenization-canton-solana?locale=en",
+        "source": "CoinGecko",
+        "category": "Blockchain",
+        "published": "2026-11-25T13:18:08Z"
+      },
+      {
+        "title": "Weight2Shell: How Floating-Point Differences Can Trigger LLM Backdoors",
+        "url": "https://www.certik.com/blog/weight2shell-how-floating-point-differences-can-trigger-llm-backdoors",
+        "source": "CertiK",
+        "category": "Security",
+        "published": "2026-11-25T13:00:00Z"
+      },
+      {
+        "title": "Proving zkWasm Sound: Inside CertiK and Delphinus Lab’s Formal Verification Research",
+        "url": "https://www.certik.com/blog/proving-zkwasm-sound-inside-certik-and-delphinus-labs-formal-verification-research",
+        "source": "CertiK",
+        "category": "Security",
+        "published": "2026-11-25T13:00:00Z"
+      },
+      {
+        "title": "Market derisking: Four forces converging",
+        "url": "https://defillama.com/research/spotlight/market-derisking-bitcoin-forces-converging",
+        "source": "DefiLlama Research",
+        "category": "Blockchain",
+        "published": "2026-11-25T10:15:45Z"
+      },
+      {
+        "title": "Why Your CI Pipeline Failed: Decoding Exit Status 1 & OOM",
+        "url": "https://www.harness.io/blog/your-ci-pipeline-just-failed-with-system-failure",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-25T10:12:00Z"
+      },
+      {
         "title": "디자인 시스템이 있는데도 화면은 왜 제각각일까?",
         "url": "https://toss.tech/article/loan_review",
         "source": "Toss Tech",
         "category": "Engineering",
         "published": "2026-11-25T08:06:00Z"
+      },
+      {
+        "title": "OWASP API Security risks explained and how to prevent them",
+        "url": "https://www.harness.io/blog/owasp-api-security-top-10",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-25T00:00:00Z"
+      },
+      {
+        "title": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
+        "url": "https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks",
+        "source": "BIS",
+        "category": "Reading",
+        "published": "2026-11-25T00:00:00Z"
       },
       {
         "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
@@ -192,11 +1207,207 @@
         "published": "2026-11-25T00:00:00Z"
       },
       {
+        "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
+        "url": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap",
+        "source": "Ethereum Blog",
+        "category": "Blockchain",
+        "published": "2026-11-25T00:00:00Z"
+      },
+      {
+        "title": "Understanding the Root Cause of CVE‑2026‑119618",
+        "url": "https://www.praetorian.com/blog/cve-2026-119618-2/",
+        "source": "Praetorian",
+        "category": "Security",
+        "published": "2026-11-24T21:16:56Z"
+      },
+      {
+        "title": "AI Agents vs Experts: What the Data Says for 2027",
+        "url": "https://www.netspi.com/blog/executive-blog/penetration-testing-as-a-service/ai-agents-vs-experts-what-the-data-says-for-2027/",
+        "source": "NetSPI",
+        "category": "Security",
+        "published": "2026-11-24T17:48:58Z"
+      },
+      {
+        "title": "These are the gifts developers will actually want",
+        "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+        "source": "GitHub Blog",
+        "category": "AI",
+        "published": "2026-11-24T16:00:00Z"
+      },
+      {
+        "title": "300+ books to read: A gift guide for curious readers",
+        "url": "https://a16zfrontier.com/posts/article/300-books-to-read-gift-guide/",
+        "source": "a16z Crypto",
+        "category": "Blockchain",
+        "published": "2026-11-24T15:00:13Z"
+      },
+      {
+        "title": "Supply Chain Attack Prevention: What Each Strategy Covers and Misses",
+        "url": "https://www.ioactive.com/supply-chain-attack-prevention-what-each-strategy-covers-and-misses/",
+        "source": "IOActive",
+        "category": "Security",
+        "published": "2026-11-24T14:47:06Z"
+      },
+      {
+        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-24T13:00:00Z"
+      },
+      {
+        "title": "Agentic Offense Doesn't Need New TTPs. It Needs Your Response Time.",
+        "url": "https://www.halborn.com/blog/post/artex-ai-attacks-fbi-flash-banks-digital-assets",
+        "source": "Halborn",
+        "category": "Security",
+        "published": "2026-11-24T12:11:49Z"
+      },
+      {
+        "title": "Searching for distant planets with Astra",
+        "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-24T11:00:00Z"
+      },
+      {
+        "title": "FSB Regional Consultative Group for Asia meets in Sydney",
+        "url": "https://www.fsb.org/2026/11/fsb-regional-consultative-group-for-asia-meets-in-sydney-2/",
+        "source": "FSB",
+        "category": "Reading",
+        "published": "2026-11-24T06:30:00Z"
+      },
+      {
+        "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+        "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+        "source": "Meta Newsroom",
+        "category": "AI",
+        "published": "2026-11-24T06:00:40Z"
+      },
+      {
+        "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+        "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+        "source": "Meta Newsroom",
+        "category": "AI",
+        "published": "2026-11-24T06:00:04Z"
+      },
+      {
+        "title": "CertiK Independently Verifies Over $11 Million in FortisX Reserve Assets",
+        "url": "https://www.certik.com/blog/certik-independently-verifies-over-11-million-in-fortisx-reserve-assets",
+        "source": "CertiK",
+        "category": "Security",
+        "published": "2026-11-24T05:00:00Z"
+      },
+      {
+        "title": "When agents write the code, coverage becomes the contract",
+        "url": "https://www.harness.io/blog/when-agents-write-the-code-coverage-becomes-the-contract",
+        "source": "Harness Blog",
+        "category": "AI",
+        "published": "2026-11-24T00:00:00Z"
+      },
+      {
+        "title": "Introducing ShellBench, the benchmark for real-world tasks",
+        "url": "https://openclaw.ai/blog/shellbench/",
+        "source": "OpenClaw Blog",
+        "category": "AI",
+        "published": "2026-11-24T00:00:00Z"
+      },
+      {
+        "title": "A year of the Claw",
+        "url": "https://openclaw.ai/blog/a-year-of-the-claw/",
+        "source": "OpenClaw Blog",
+        "category": "AI",
+        "published": "2026-11-24T00:00:00Z"
+      },
+      {
+        "title": "How Intentful uses dots to make more time for growth",
+        "url": "https://openai.com/business/customer-stories/intentful-dots",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-24T00:00:00Z"
+      },
+      {
+        "title": "How iFood scales coding agents across 15,000 repositories",
+        "url": "https://openai.com/business/customer-stories/ifood",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-24T00:00:00Z"
+      },
+      {
+        "title": "Clay helps sales teams win with Codex and ChatGPT",
+        "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-24T00:00:00Z"
+      },
+      {
+        "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
+        "url": "https://blog.ethereum.org/en/2026/11/24/pqai-1",
+        "source": "Ethereum Blog",
+        "category": "Blockchain",
+        "published": "2026-11-24T00:00:00Z"
+      },
+      {
+        "title": "OpenAI and Cisco introduce Shirudo",
+        "url": "https://openai.com/index/introducing-shirudo",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-23T21:20:00Z"
+      },
+      {
+        "title": "Securing Ground",
+        "url": "https://quantstamp.com/blog/securing-ground",
+        "source": "Quantstamp",
+        "category": "Security",
+        "published": "2026-11-23T20:04:00Z"
+      },
+      {
+        "title": "The Future Isn't Humans vs. AI. It's Humans + AI.",
+        "url": "https://www.cobalt.io/blog/the-future-isnt-humans-vs.-ai.-its-humans-ai",
+        "source": "Cobalt",
+        "category": "Security",
+        "published": "2026-11-23T18:49:31Z"
+      },
+      {
+        "title": "Beyond Annual Pentests: Building Your Offensive Security Program with Cobalt",
+        "url": "https://www.cobalt.io/blog/beyond-annual-pentests-building-your-offensive-security-program-with-cobalt",
+        "source": "Cobalt",
+        "category": "Security",
+        "published": "2026-11-23T17:51:32Z"
+      },
+      {
+        "title": "Fees or execution? What a cross-chain BTC to ETH swap really costs",
+        "url": "https://defillama.com/research/spotlight/thorchain-cross-chain-btc-to-eth-swap-cost",
+        "source": "DefiLlama Research",
+        "category": "Blockchain",
+        "published": "2026-11-23T14:51:13Z"
+      },
+      {
         "title": "Probing DNS at Cloudflare",
         "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
         "source": "Cloudflare",
         "category": "Engineering",
         "published": "2026-11-23T14:00:00Z"
+      },
+      {
+        "title": "FSB publishes 2026 list of insurers subject to resolution standards",
+        "url": "https://www.fsb.org/2026/11/fsb-publishes-2026-list-of-insurers-subject-to-resolution-standards/",
+        "source": "FSB",
+        "category": "Reading",
+        "published": "2026-11-23T09:00:00Z"
+      },
+      {
+        "title": "Connected intelligence for in-house legal",
+        "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-23T08:00:00Z"
+      },
+      {
+        "title": "Richpanel helps companies automate 50% of support in 30 days",
+        "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+        "source": "OpenAI News",
+        "category": "AI",
+        "published": "2026-11-23T08:00:00Z"
       }
     ]
   }
