@@ -17,7 +17,7 @@ for (const [width, prefix] of [
     const updateTime = page.locator(".edition-meta time");
     await expect(updateTime).toHaveAttribute("datetime", editions[0][1].updatedAt);
     await expect(updateTime).toBeVisible();
-    await expect(updateTime.locator("..")).toContainText(prefix ? "밴쿠버 시간" : "Vancouver time");
+    await expect(updateTime.locator("..")).toHaveText(prefix ? /\s\(밴쿠버 시간\)$/ : /\s\(Vancouver time\)$/);
     await expect(articles).toHaveCount(editions[0][1].items.length);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
     await test.info().attach(`digest-${width}`, { body: await page.screenshot(), contentType: "image/png" });
