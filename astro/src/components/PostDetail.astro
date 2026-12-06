@@ -27,6 +27,7 @@ interface Props {
 const { post } = Astro.props;
 const { Content, headings } = await render(post);
 const headerImage = getPostImages(post).previewImages[0];
+const articleImageUrl = new URL(headerImage ?? siteConfig.defaultOgImage, siteConfig.siteUrl).href;
 const outline = headings.filter((heading) => heading.depth === 2);
 const tags = normalizeTaxonomy(post.data.tags);
 const categories = getPostCategories(post);
@@ -58,16 +59,6 @@ const nextPost = currentIndex > 0 ? toBlogSummary(allPosts[currentIndex - 1]) : 
 const { href: postHref } = getBlogHref(post);
 const canonicalPostUrl = new URL(postHref, siteConfig.siteUrl).toString();
 
-function toAbsoluteUrl(input: string): string {
-  if (/^https?:\/\//.test(input)) {
-    return input;
-  }
-
-  const normalized = input.startsWith("/") ? input : `/${input}`;
-  return new URL(normalized, siteConfig.siteUrl).toString();
-}
-
-const articleImageUrl = toAbsoluteUrl(post.data.thumbnail ?? siteConfig.defaultOgImage);
 const aboutPage = (await getCollection("pages")).find((entry) => entry.filePath?.endsWith("/about.md") && contentLocale(entry) === locale);
 const profile = aboutPage?.data.profile;
 const ownerPost = !post.data.author || post.data.author === "0xnefertt" || post.data.author === profile?.name;
@@ -113,7 +104,7 @@ const showComments = hasGiscus && (post.data.giscus_comments ?? true) && !redire
   currentPath={l("/blog/")}
   canonicalHref={post.data.canonical ?? post.data.canonical_url ?? postHref}
   ogType="article"
-  ogImage={post.data.thumbnail ?? siteConfig.defaultOgImage}
+  ogImage={articleImageUrl}
   articlePublishedTime={post.data.date}
   articleModifiedTime={post.data.last_updated ?? post.data.date}
   lang={locale}
