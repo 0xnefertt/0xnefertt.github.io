@@ -45,6 +45,12 @@ for (const url of urls) {
   if (pathname === "/ko/projects/") assert.ok(title.startsWith("프로젝트 |"), "Korean projects title must be localized");
   if (pathname.startsWith("/ko/blog/category/"))
     assert.ok(!meta("description").startsWith("Posts in"), "Korean category descriptions must be localized");
+  if (attr(elements("main")[0], "class")?.split(" ").includes("blog-post-content")) {
+    const headerImage = elements("img").find((node) => attr(node, "class")?.split(" ").includes("post-header-image"));
+    const expectedImage = new URL(attr(headerImage, "src") ?? (settings.defaultOgImage || "/favicon.svg"), url).href;
+    assert.equal(meta("og:image"), expectedImage, `${url}: share the post's selected image`);
+    assert.equal(meta("twitter:image"), expectedImage, `${url}: Twitter card image`);
+  }
   for (const script of elements("script").filter((node) => attr(node, "type") === "application/ld+json")) {
     const schema = JSON.parse(text(script));
     if (schema["@type"] !== "Article") continue;
