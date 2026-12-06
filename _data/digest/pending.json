@@ -112,6 +112,13 @@
     "published": "2026-12-01T00:00:00Z"
   },
   {
+    "title": "A security warning about the BN254 curve",
+    "url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+    "source": "Ethereum Blog",
+    "category": "Blockchain",
+    "published": "2026-12-06T00:00:00Z"
+  },
+  {
     "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
     "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
     "source": "GitHub Blog",
@@ -420,6 +427,13 @@
     "published": "2026-12-01T12:00:23Z"
   },
   {
+    "title": "Attorney general’s statement on the National Day of Remembrance and Action on Violence Against Women",
+    "url": "https://news.gov.bc.ca/releases/2026AG0071-001166",
+    "source": "BC Gov News",
+    "category": "Canada",
+    "published": "2026-12-06T15:00:00Z"
+  },
+  {
     "title": "Robson Square ice rink opens for the season",
     "url": "https://news.gov.bc.ca/releases/2026CITZ0011-001154",
     "source": "BC Gov News",
@@ -637,6 +651,146 @@
     "published": "2026-12-05T20:32:55Z"
   },
   {
+    "title": "Show GN: SWC anyformat - Rust로 만든 Node.js/Python용 웹 파일 포맷 처리 라이브러리",
+    "url": "https://news.hada.io/topic?id=38451",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T08:18:58Z"
+  },
+  {
+    "title": "DKIM은 운 나쁜 시기에 도입됐다, 또는 CVE-2008-0166 20주년을 축하하며",
+    "url": "https://news.hada.io/topic?id=38452",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T08:39:04Z"
+  },
+  {
+    "title": "NSA, NIST, 그리고 양자내성암호(2022)",
+    "url": "https://news.hada.io/topic?id=38453",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T08:42:04Z"
+  },
+  {
+    "title": "암호학 관련 소문이 더 구체화되고 있음",
+    "url": "https://news.hada.io/topic?id=38454",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T08:45:04Z"
+  },
+  {
+    "title": "MAI Transcribe 2.5 - 1시간 분량의 음성을 6초 미만에 받아쓰는 모델",
+    "url": "https://news.hada.io/topic?id=38455",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T09:34:13Z"
+  },
+  {
+    "title": "Show GN: Git Graph Plus - VS Code 안에서 쓰는 Git GUI",
+    "url": "https://news.hada.io/topic?id=38456",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T09:52:05Z"
+  },
+  {
+    "title": "Show GN: foldmux - 접으면 pane 하나, 펼치면 tmux 분할 그대로 보이는 폴더블용 tmux 클라이언트",
+    "url": "https://news.hada.io/topic?id=38457",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T10:21:45Z"
+  },
+  {
+    "title": "Claude에게 100달러짜리 드론과 몇 가지 지시를 줘봤다",
+    "url": "https://news.hada.io/topic?id=38458",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T10:33:06Z"
+  },
+  {
+    "title": "Show GN: HTML Review Bridge – AI 코딩 에이전트에게 브라우저 화면 피드백을 바로 넘기는 로컬 메뉴바 앱",
+    "url": "https://news.hada.io/topic?id=38459",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T10:44:17Z"
+  },
+  {
+    "title": "OpenSSH, ML-DSA 87 / ECDSA p384 복합 서명 지원 추가",
+    "url": "https://news.hada.io/topic?id=38460",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T11:32:12Z"
+  },
+  {
+    "title": "LLM이 제안한 노트 병합을 버그로 보고 프롬프트를 세 번 고쳤는데, 맞는 제안이었다",
+    "url": "https://news.hada.io/topic?id=38461",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T12:51:21Z"
+  },
+  {
+    "title": "Show GN: mac-ops - 지운 걸 72시간 안에 되돌릴 수 있는 Mac 자동 정리 CLI",
+    "url": "https://news.hada.io/topic?id=38462",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T12:57:08Z"
+  },
+  {
+    "title": "Show GN: 론칫 매출 성적표 - 배달앱·카드 정산 엑셀로 매출이 새는 요일·채널 찾기",
+    "url": "https://news.hada.io/topic?id=38463",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T12:57:14Z"
+  },
+  {
+    "title": "Nix를 위해 설계한 소프트웨어",
+    "url": "https://news.hada.io/topic?id=38464",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T13:01:42Z"
+  },
+  {
+    "title": "Gaia, 우리 은하와 그 너머의 별 20억 개를 담은 지도 공개",
+    "url": "https://news.hada.io/topic?id=38466",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T13:32:52Z"
+  },
+  {
+    "title": "Open Music Theory - 대학 음악이론 과정을 위한 무료 온라인 교재와 워크북",
+    "url": "https://news.hada.io/topic?id=38467",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T14:32:02Z"
+  },
+  {
+    "title": "CDN 로그에서 다운로드와 앱 실행을 어떻게 구분할까",
+    "url": "https://news.hada.io/topic?id=38468",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T15:15:51Z"
+  },
+  {
+    "title": "Intel, 여러 CPU의 Hyper-Threading 결함 확인",
+    "url": "https://news.hada.io/topic?id=38469",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T15:35:06Z"
+  },
+  {
+    "title": "브라질, YouTube의 가짜 AI 의사에 Google 배상 책임 물어",
+    "url": "https://news.hada.io/topic?id=38470",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T15:38:06Z"
+  },
+  {
+    "title": "Show GN: Claude Code·Cursor 토큰 소모를 줄이는 100% 로컬 MCP 서버 CDX Code Booster (MIT 오픈코어)",
+    "url": "https://news.hada.io/topic?id=38471",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-06T15:39:13Z"
+  },
+  {
     "title": "FIGHT DIRTY",
     "url": "https://news.polymarket.com/p/fight-dirty",
     "source": "Polymarket",
@@ -791,6 +945,13 @@
     "published": "2026-12-03T00:00:00Z"
   },
   {
+    "title": "Tencent deepens its partnership with the OpenClaw Foundation",
+    "url": "https://openclaw.ai/blog/tencent-openclaw-foundation-partnership/",
+    "source": "OpenClaw Blog",
+    "category": "AI",
+    "published": "2026-12-06T00:00:00Z"
+  },
+  {
     "title": "Inside Shopify’s 2026 BFCM skate game",
     "url": "https://shopify.engineering/bfcm-skate-game",
     "source": "Shopify Engineering",
@@ -922,6 +1083,13 @@
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-01T18:28:33Z"
+  },
+  {
+    "title": "Government of Canada supports Coopérative Radio Restigouche in its efforts to promote the French language",
+    "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/government-of-canada-supports-cooperative-radio-restigouche-in-its-efforts-to-promote-the-french-language.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-06T15:00:00Z"
   },
   {
     "title": "Member of Parliament Shannon Miedema announces permanent free admission to national museums for children and youth under 25",
@@ -1211,6 +1379,13 @@
     "published": "2026-12-01T14:30:01Z"
   },
   {
+    "title": "Minister Sidhu strengthens Canada-India economic ties during visit to Mumbai and New Delhi",
+    "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-strengthens-canada-india-economic-ties-during-visit-to-mumbai-and-new-delhi.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-06T14:16:20Z"
+  },
+  {
     "title": "Minister Sidhu to advance trade and investment opportunities during visits to India and United Arab Emirates",
     "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-to-advance-trade-and-investment-opportunities-during-visits-to-india-and-united-arab-emirates.html",
     "source": "Government of Canada",
@@ -1251,6 +1426,13 @@
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-04T18:15:23Z"
+  },
+  {
+    "title": "Canada and New Brunswick invest in essential wastewater infrastructure to support more housing in Bois-Joli",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-new-brunswick-invest-in-essential-wastewater-infrastructure-to-support-more-housing-in-bois-joli.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-06T15:15:00Z"
   },
   {
     "title": "Federal and provincial governments invest in the Lake Milo Trail in Yarmouth",
@@ -1568,7 +1750,7 @@
     "published": "2026-12-04T13:32:32Z"
   },
   {
-    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+    "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
     "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
     "source": "CoinDesk",
     "category": "Blockchain",
