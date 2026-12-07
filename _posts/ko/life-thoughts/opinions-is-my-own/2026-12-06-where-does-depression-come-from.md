@@ -7,7 +7,7 @@ lang: ko
 last_updated: 2026-12-07
 tags:
   - 생각
-title: 우울의 원인은 어디로부터 오는가
+title: 우울은 어디에서 오는가?
 translation_key: where-does-depression-come-from
 ---
 
