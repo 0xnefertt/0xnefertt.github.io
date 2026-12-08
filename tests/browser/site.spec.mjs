@@ -417,7 +417,7 @@ test("real Worker/D1 login, save, publish, unpublish, republish and logout", asy
   await accessible(page);
   await page.locator("#title").fill("브라우저 복구 검증");
   await page.locator("#description").fill("로그인과 발행 흐름을 확인하는 테스트입니다.");
-  await page.locator("#content-language").selectOption("ko");
+  await page.locator("#content-language").selectOption("en");
   await expect(page.locator("#tags")).toBeVisible();
   await page.locator("#tags").fill("test");
   await page.locator("#slug").fill("browser-smoke");
@@ -513,6 +513,20 @@ test("real Worker/D1 login, save, publish, unpublish, republish and logout", asy
   expect(restored.posts[0].path).toBe(originalPath);
   expect(restored.posts[0].content).toContain("아직 발행하지 않은 변경");
   expect(restored.posts[0].content).not.toContain("draft: true");
+  await page.locator("#content-language").selectOption("ko");
+  await page.locator("#publish").click();
+  await page.locator("#publish-dialog button[value=publish]").click();
+  await expect(page.locator("#save-status")).toContainText("발행 완료");
+  const corrected = await (await request.get("http://127.0.0.1:8789/test/state")).json();
+  expect(originalPath).toMatch(/^_posts\/en\//);
+  expect(corrected.publications).toBe(4);
+  expect(corrected.posts).toEqual([
+    { path: originalPath.replace("_posts/en/", "_posts/ko/"), content: restored.posts[0].content.replace("lang: en\n", "lang: ko\n") },
+  ]);
+  await page.locator("#post-tab").click();
+  await page.locator("#language-filter").selectOption("ko");
+  await page.locator("#post-list button").filter({ hasText: "browser-smoke" }).click();
+  await expect(page.locator("#content-language")).toHaveValue("ko");
   await test.info().attach("writer-republished", { body: await page.screenshot(), contentType: "image/png" });
   await page.locator("#logout").click();
   await expect(page.locator("#login-screen")).toBeVisible();

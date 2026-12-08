@@ -992,14 +992,9 @@ test("translated book publication reuses the original cover and Markdown and HTM
   assert.equal(calls.find((call) => call.path.endsWith("/git/trees") && call.method === "POST").data.tree.length, 1);
 });
 
-test("English translations may share a Korean slug, while duplicate translation groups and language changes are rejected", async () => {
+test("English translations may share a Korean slug, while duplicate translation groups are rejected", async () => {
   const opened = await (await request("/api/posts/open", { method: "POST", data: { path: sourcePath } })).json();
   const original = opened.document;
-  const languageChange = await request(`/api/drafts/${opened.id}`, {
-    method: "PUT",
-    data: { version: opened.version, document: { ...original, metadata: { ...original.metadata, lang: "en" } } },
-  });
-  assert.equal(languageChange.status, 400);
   const english = await create(
     document({
       title: "English translation",
@@ -1018,6 +1013,25 @@ test("English translations may share a Korean slug, while duplicate translation 
   assert.equal((await request(`/api/drafts/${duplicate.id}/publish`, { method: "POST", data: { version: duplicate.version } })).status, 409);
   assert.ok(!calls.some((call) => call.method === "POST" && call.path.endsWith("/git/blobs")));
   assert.equal((await request("/api/drafts", { method: "POST", data: { document: document({ metadata: { lang: "fr" } }) } })).status, 422);
+});
+
+test("correcting a post language refuses an occupied destination and preserves a legacy source path", async () => {
+  const path = "_posts/en/study-log/dev/2026-01-01-language-fix.md";
+  const destination = path.replace("_posts/en/", "_posts/ko/");
+  const content = existing.replace("lang: ko", "lang: en").replace("slug: existing", "slug: language-fix");
+  noticeSources.set(path, content);
+  noticeSources.set(destination, content.replace("lang: en", "lang: ko"));
+  const opened = await (await request("/api/posts/open", { method: "POST", data: { path } })).json();
+  const corrected = { ...opened.document, metadata: { ...opened.document.metadata, lang: "ko" } };
+  const response = await request(`/api/drafts/${opened.id}`, { method: "PUT", data: { version: opened.version, document: corrected } });
+  assert.equal(response.status, 200, await response.clone().text());
+  const saved = await response.json();
+  assert.equal(saved.document.sourcePath, path);
+  calls = [];
+  const collision = await request(`/api/drafts/${saved.id}/publish`, { method: "POST", data: { version: saved.version } });
+  assert.equal(collision.status, 409);
+  assert.ok(!calls.some((call) => call.path.endsWith("/git/blobs") || call.path.endsWith("/git/refs/heads/main")));
+  assert.equal(model.postPath({ ...corrected, sourcePath }), sourcePath);
 });
 
 test("Korean About edits its own source and profile without changing English About", async () => {

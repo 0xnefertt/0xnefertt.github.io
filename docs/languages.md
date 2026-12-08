@@ -12,8 +12,8 @@ Existing Korean article URLs redirect to their Korean canonical URL. English tra
 
 ## Writing and translations
 
-The shared `/admin/` supports a language filter and a content language selector. A published item's language and source path stay fixed.
-Use **다른 언어 버전 추가** to create a blank private draft linked to the original. Write and publish each version separately.
+To correct a published blog post in `/admin/`, select its **콘텐츠 언어** and click **발행하기**. Saving a draft keeps the correction private until publication.
+Use **번역 추가** to create a separate translation draft linked to the original. Write and publish each version separately.
 Both versions use the same `translation_key`, even when their slugs differ. Each collection permits only one published version per language and translation key.
 Untranslated items link to the other language's collection index and do not advertise a nonexistent translation through `hreflang`.
 
@@ -22,7 +22,8 @@ Profile text and photos can be edited in each language's About document. The ini
 The dedicated About pages show the full introduction; the blog home shows a short profile linking to About. Both read these same administrator-editable documents.
 
 New administrator content uses `_posts/<lang>/<category>/<date>-<slug>.md`, `_books/<lang>/<slug>.md`, or `_projects/<lang>/<slug>.md`.
-Existing source files retain their paths so existing working copies can still be opened. Legacy private drafts infer a language until saved with explicit metadata.
+Changing a blog post's language moves its source between the `en` and `ko` folders on publication. Posts predating those folders keep their source paths.
+Legacy private drafts infer a language until saved with explicit metadata.
 CLI authors can use `npm run post:new -- --lang ko ...` or `--lang en` (default).
 
 RSS: `/rss.xml` for English, `/ko/rss.xml` for Korean. Search indexes and sitemap are generated from the same language-aware content.
