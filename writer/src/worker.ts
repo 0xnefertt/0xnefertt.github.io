@@ -336,8 +336,8 @@ async function route(request: Request, env: Env): Promise<Response> {
       if (documentCollection(doc) !== documentCollection(original)) throw new HttpError(400, "초안의 콘텐츠 종류는 변경할 수 없습니다.");
       if (doc.sourcePath !== original.sourcePath || doc.sourceSha !== original.sourceSha)
         throw new HttpError(400, "원본 글 정보는 변경할 수 없습니다.");
-      if (original.sourcePath && documentLanguage(doc) !== documentLanguage(original))
-        throw new HttpError(400, "기존 글의 언어는 변경할 수 없습니다. 다른 언어 버전을 추가해 주세요.");
+      if (original.sourcePath && documentCollection(original) !== "blog" && documentLanguage(doc) !== documentLanguage(original))
+        throw new HttpError(400, "이 콘텐츠의 다른 언어 버전을 추가해 주세요.");
       if (original.sourcePath && (doc.date !== original.date || doc.slug !== original.slug))
         throw new HttpError(400, "기존 글의 날짜와 주소는 저장소에서 변경해 주세요.");
       const updated = new Date().toISOString();

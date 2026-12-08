@@ -65,7 +65,10 @@ async function github(request) {
   if (url.pathname.endsWith("/git/blobs")) return json({ sha: store(Buffer.from(data.content, data.encoding === "base64" ? "base64" : "utf8")) });
   if (url.pathname.endsWith("/git/trees")) {
     const files = new Map(trees.get(data.base_tree).map((file) => [file.path, file]));
-    for (const file of data.tree) files.set(file.path, file);
+    for (const file of data.tree) {
+      if (file.sha === null) files.delete(file.path);
+      else files.set(file.path, file);
+    }
     const tree = [...files.values()];
     const sha = hash(JSON.stringify(tree));
     trees.set(sha, tree);

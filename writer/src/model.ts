@@ -323,12 +323,9 @@ export function validateDocument(value: unknown, publishing = false): PostDocume
 
 export function postPath(doc: PostDocument): string {
   const collection = documentCollection(doc);
-  return (
-    doc.sourcePath ??
-    (collection === "blog"
-      ? `_posts/${documentLanguage(doc)}/${doc.category}/${doc.date}-${doc.slug}.md`
-      : `_${collection}/${documentLanguage(doc)}/${doc.slug}.md`)
-  );
+  const lang = documentLanguage(doc);
+  if (doc.sourcePath) return doc.sourcePath.replace(/^_posts\/(?:en|ko)\//, `_posts/${lang}/`);
+  return collection === "blog" ? `_posts/${lang}/${doc.category}/${doc.date}-${doc.slug}.md` : `_${collection}/${lang}/${doc.slug}.md`;
 }
 
 export function renderPost(doc: PostDocument, mediaPaths: Map<string, string> = new Map(), privateDraft = false): string {

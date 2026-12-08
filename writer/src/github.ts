@@ -184,7 +184,10 @@ export async function publishPost(env: Env, token: string, doc: PostDocument, me
     assertWritableCategory(validateSettings(settings), doc.category);
   }
   const path = postPath(doc);
-  const current = repo.files.find((file) => file.path === path);
+  const sourcePath = doc.sourcePath ?? path;
+  const current = repo.files.find((file) => file.path === sourcePath);
+  if (path !== sourcePath && repo.files.some((file) => file.path === path))
+    throw new HttpError(409, "선택한 언어에 같은 파일 주소를 사용하는 글이 있습니다.");
   if (doc.sourcePath && current && current.sha !== doc.sourceSha && documentCollection(doc) === "books") {
     const load = async (sha: string) => {
       const blob = await github<{ content: string; size: number }>(token, `${repo.root}/git/blobs/${sha}`);
@@ -197,7 +200,7 @@ export async function publishPost(env: Env, token: string, doc: PostDocument, me
   if (doc.sourcePath ? current?.sha !== doc.sourceSha : current)
     throw new HttpError(409, "같은 주소의 글이 있거나 원본이 변경되었습니다. 새로 불러온 후 발행해 주세요.");
   const files = repo.files.filter(
-    (file) => file.type === "blob" && file.path !== path && isContentPath(file.path) && pathCollection(file.path) === documentCollection(doc)
+    (file) => file.type === "blob" && file.path !== sourcePath && isContentPath(file.path) && pathCollection(file.path) === documentCollection(doc)
   );
   const otherDocuments = await readDocuments(env, token, repo, files);
   if (
@@ -239,7 +242,8 @@ export async function publishPost(env: Env, token: string, doc: PostDocument, me
     if (!publicMedia.has(image) && !repo.files.some((file) => file.path === imagePath))
       throw new HttpError(422, `이미지 파일을 찾을 수 없습니다: ${image}`);
   }
-  const entries: { path: string; mode: "100644"; type: "blob"; sha: string }[] = [];
+  const entries: { path: string; mode: "100644"; type: "blob"; sha: string | null }[] = [];
+  if (path !== sourcePath) entries.push({ path: sourcePath, mode: "100644", type: "blob", sha: null });
   for (const file of media) {
     const bytes = await readMedia(env.DB, file.id);
     let binary = "";

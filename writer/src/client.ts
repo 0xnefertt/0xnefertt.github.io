@@ -289,9 +289,7 @@ function setLocked(value: boolean) {
   element<HTMLSelectElement>("category-parent").disabled = value;
   if (current?.document.sourcePath) {
     slug.disabled = true;
-    language.disabled = true;
-  }
-  if (current?.document.sourcePath) {
+    language.disabled = value || selectedCollection !== "blog";
     date.disabled = true;
   }
 }
@@ -306,7 +304,7 @@ function showDraft(value: Draft) {
   details.load(selectedCollection, doc.metadata);
   language.value = documentLanguage(doc);
   translation.value = documentTranslationKey(doc);
-  language.disabled = Boolean(doc.sourcePath);
+  language.disabled = locked || (Boolean(doc.sourcePath) && selectedCollection !== "blog");
   translation.disabled = false;
   element("add-translation").hidden = !doc.sourcePath || selectedCollection === "about";
   element<HTMLButtonElement>("add-translation").disabled = !doc.sourcePath;
