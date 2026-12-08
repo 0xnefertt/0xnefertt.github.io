@@ -426,7 +426,7 @@ test("real Worker/D1 login, save, publish, unpublish, republish and logout", asy
   await page.locator("#body").fill("## 복구 검증\n\n비공개 초안 본문입니다.");
   await page.locator("#write-tab").click();
   await page.getByRole("textbox", { name: "글 본문", exact: true }).press("ControlOrMeta+End");
-  await page.locator("#image-file").setInputFiles(["astro/public/favicon-32x32.png", "astro/public/apple-touch-icon.png"]);
+  await page.locator("#image-file").setInputFiles(["tests/browser/fixtures/small.png", "tests/browser/fixtures/large.png"]);
   const editorImages = page.locator("#rich-body img");
   const row = page.locator('#rich-body p[data-image-pair="true"]');
   await expectImageRow(row);
