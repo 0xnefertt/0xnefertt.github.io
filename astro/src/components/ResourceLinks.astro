@@ -1,22 +1,164 @@
 ---
-import type { SiteSettings } from "../../../writer/src/site-settings";
+import { localeFromPath, localeText } from "../lib/locale";
 
 interface Props {
-  items: SiteSettings["favorites"][number]["items"];
+  items: {
+    href: string;
+    title: string;
+    category: string;
+    detail: string;
+    note?: string;
+    id?: string;
+    date?: { iso: string; label: string };
+  }[];
+  categories: { value: string; label: string }[];
+  emptyMessage: string;
+  filtersId?: string;
+  openExternalInNewTab?: boolean;
 }
+const { items, categories, emptyMessage, filtersId, openExternalInNewTab = false } = Astro.props;
+const locale = localeFromPath(Astro.url.pathname);
 ---
 
-<ul class="favorite-child-list">
-  {Astro.props.items.map((item) => (
-    <li class="favorite-item">
-      <a
-        href={item.href}
-        target={/^https?:\/\//.test(item.href) ? "_blank" : undefined}
-        rel={/^https?:\/\//.test(item.href) ? "noreferrer" : undefined}
-      >
-        {item.title}
-      </a>
-      {item.note && <p class="favorite-note">{item.note}</p>}
-    </li>
-  ))}
-</ul>
+<div id={filtersId} data-resource-list>
+  {categories.length > 1 && (
+    <div class="filters" role="group" aria-label={localeText(locale, "Filter by topic", "분야별로 보기")} hidden>
+      {[{ value: "", label: localeText(locale, "All", "전체") }, ...categories].map(({ value, label }) => (
+        <button type="button" data-category={value} aria-pressed={value === "" ? "true" : "false"}>
+          {label}
+        </button>
+      ))}
+    </div>
+  )}
+  <slot />
+  {items.length > 0 ? (
+    <ul class="resource-list">
+      {items.map((item) => {
+        const external = /^https?:\/\//i.test(item.href);
+        const newTab = external && openExternalInNewTab;
+        return (
+          <li id={item.id} data-topic={item.category}>
+            <div>
+              <a
+                id={item.id && `${item.id}-title`}
+                class="article-title"
+                href={item.href}
+                target={newTab ? "_blank" : undefined}
+                rel={newTab ? "noreferrer" : undefined}
+              >
+                {item.title}
+                {external && <span aria-hidden="true"> ↗</span>}
+              </a>
+              <div class="article-source">{item.detail}</div>
+              {item.note && <p class="link-note">{item.note}</p>}
+            </div>
+            {item.date && <time datetime={item.date.iso}>{item.date.label}</time>}
+          </li>
+        );
+      })}
+    </ul>
+  ) : (
+    <p>{emptyMessage}</p>
+  )}
+</div>
+
+<script>
+  for (const list of document.querySelectorAll("[data-resource-list]")) {
+    const filters = list.querySelector<HTMLElement>(".filters");
+    if (!filters) continue;
+    const buttons = filters.querySelectorAll<HTMLButtonElement>("button");
+    const rows = list.querySelectorAll<HTMLElement>("[data-topic]");
+    filters.hidden = false;
+    for (const button of buttons) {
+      button.addEventListener("click", () => {
+        for (const other of buttons) other.setAttribute("aria-pressed", String(other === button));
+        for (const row of rows) row.hidden = Boolean(button.dataset.category && row.dataset.topic !== button.dataset.category);
+      });
+    }
+  }
+</script>
+
+<style>
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 1rem 0;
+  }
+  .filters button {
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--text-muted);
+    border-radius: 999px;
+    padding: 0.27rem 0.85rem;
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+  .filters button[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .resource-list {
+    list-style: none;
+    margin: 1rem 0 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+  }
+  .resource-list li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.4rem 1rem;
+    scroll-margin-top: 6rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .resource-list li[hidden],
+  .filters[hidden] {
+    display: none;
+  }
+  .article-title {
+    color: var(--text);
+    font-weight: 600;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+  .article-title:visited {
+    color: var(--text-muted);
+  }
+  .article-title span {
+    color: var(--text-muted);
+    font-weight: 400;
+    font-size: 0.78em;
+  }
+  .article-source,
+  .link-note,
+  time {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+  .article-source,
+  .link-note {
+    overflow-wrap: anywhere;
+    margin: 0.1rem 0 0;
+  }
+  time {
+    white-space: nowrap;
+  }
+  @media (max-width: 520px) {
+    .resource-list li {
+      display: block;
+      position: relative;
+    }
+    .resource-list li:has(time) .article-source {
+      padding-right: 4.2rem;
+    }
+    .resource-list time {
+      position: absolute;
+      right: 0;
+      bottom: 0.7rem;
+    }
+  }
+</style>

@@ -1,4 +1,6 @@
 ---
+import ResourceHeading from "./ResourceHeading.astro";
+import ResourceLinks from "./ResourceLinks.astro";
 import { digestWeeks, type DigestWeek } from "../lib/digest";
 import { localeFromPath, localizedPath, localeText } from "../lib/locale";
 
@@ -19,122 +21,62 @@ const categoryLabel = (category: string) => (category === "Engineering" ? label(
 ---
 
 <section aria-labelledby="digest-heading">
-  <div class="edition-heading">
-    <div>
-      <h2 id="digest-heading">{label("Weekly Digest", "주간 다이제스트")}</h2>
-      {edition && monday && sunday && (
-        <p class="edition-meta">
-          {range.formatRange(monday, sunday)} · {label(`${edition.items.length} articles`, `글 ${edition.items.length}개`)}
-        </p>
-      )}
-      {edition && (
-        <p class="edition-meta">
-          {label("Last updated", "마지막 업데이트")} <time datetime={edition.updatedAt}>{updateDate.format(new Date(edition.updatedAt))}</time>
-        </p>
-      )}
-    </div>
-    {edition && (
-      <details class="week-picker">
-        <summary aria-label={label(`Select edition, ${weekLabel(edition)}`, `주차 선택, ${weekLabel(edition)}`)}>{weekLabel(edition)}</summary>
-        <ul>
-          {digestWeeks.map((week) => (
-            <li>
-              <a href={localizedPath(week.path, locale)} aria-current={week.start === edition.start ? "date" : undefined}>
-                {weekLabel(week)}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </details>
+  <ResourceHeading id="digest-heading" title={label("Weekly Digest", "주간 다이제스트")}>
+    {edition && monday && sunday && (
+      <p class="edition-meta">
+        {range.formatRange(monday, sunday)} · {label(`${edition.items.length} articles`, `글 ${edition.items.length}개`)}
+      </p>
     )}
-  </div>
-  {categories.length > 1 && (
-    <div class="filters" data-digest-filters role="group" aria-label={label("Filter by topic", "분야별로 보기")} hidden>
-      {["", ...categories].map((category) => (
-        <button type="button" data-category={category} aria-pressed={category === "" ? "true" : "false"}>
-          {category ? categoryLabel(category) : label("All", "전체")}
-        </button>
-      ))}
-    </div>
-  )}
-  {edition && edition.missingSources.length > 0 && (
-    <p>
-      {label("Feeds unavailable at the last check", "마지막 수집 때 확인하지 못한 피드")} · {edition.missingSources.join(", ")}
-    </p>
-  )}
-  {edition && edition.items.length > 0 ? (
-    <ul class="digest-list">
-      {edition.items.map((item) => (
-        <li data-digest-topic={item.category}>
-          <div>
-            <a class="article-title" href={item.url}>
-              {item.title} <span aria-hidden="true">↗</span>
-            </a>
-            <div class="article-source">
-              {item.source} · {categoryLabel(item.category)}
-            </div>
-          </div>
-          <time datetime={item.published}>{articleDate.format(new Date(item.published))}</time>
-        </li>
-      ))}
-    </ul>
-  ) : (
-    <p>
-      {edition
+    {edition && (
+      <p class="edition-meta">
+        {label("Last updated", "마지막 업데이트")} <time datetime={edition.updatedAt}>{updateDate.format(new Date(edition.updatedAt))}</time>
+      </p>
+    )}
+    <Fragment slot="picker">
+      {edition && (
+        <details class="week-picker">
+          <summary aria-label={label(`Select edition, ${weekLabel(edition)}`, `주차 선택, ${weekLabel(edition)}`)}>{weekLabel(edition)}</summary>
+          <ul>
+            {digestWeeks.map((week) => (
+              <li>
+                <a href={localizedPath(week.path, locale)} aria-current={week.start === edition.start ? "date" : undefined}>
+                  {weekLabel(week)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </Fragment>
+  </ResourceHeading>
+  <ResourceLinks
+    categories={categories.map((value) => ({ value, label: categoryLabel(value) }))}
+    items={(edition?.items ?? []).map((item) => ({
+      href: item.url,
+      title: item.title,
+      category: item.category,
+      detail: `${item.source} · ${categoryLabel(item.category)}`,
+      date: { iso: item.published, label: articleDate.format(new Date(item.published)) },
+    }))}
+    emptyMessage={
+      edition
         ? label("No new articles collected for this week.", "이번 주에 수집된 새 글이 없습니다.")
-        : label("The first edition is on its way.", "첫 주간 다이제스트를 준비하고 있습니다.")}
-    </p>
-  )}
+        : label("The first edition is on its way.", "첫 주간 다이제스트를 준비하고 있습니다.")
+    }
+  >
+    {edition && edition.missingSources.length > 0 && (
+      <p>
+        {label("Feeds unavailable at the last check", "마지막 수집 때 확인하지 못한 피드")} · {edition.missingSources.join(", ")}
+      </p>
+    )}
+  </ResourceLinks>
   <div class="digest-footer">
     <span>{label("Feeds checked daily · Published on Mondays", "피드 수집은 매일 · 발행은 매주 월요일")}</span>
     <a href="/resources/digest/rss.xml">RSS</a>
   </div>
 </section>
 
-<script>
-  const filters = document.querySelector<HTMLElement>("[data-digest-filters]");
-  if (filters) {
-    filters.hidden = false;
-    const buttons = filters.querySelectorAll<HTMLButtonElement>("button");
-    const rows = document.querySelectorAll<HTMLElement>("[data-digest-topic]");
-    for (const button of buttons) {
-      button.addEventListener("click", () => {
-        for (const other of buttons) other.setAttribute("aria-pressed", String(other === button));
-        for (const row of rows) row.hidden = Boolean(button.dataset.category && row.dataset.digestTopic !== button.dataset.category);
-      });
-    }
-  }
-</script>
-
 <style>
-  .edition-heading,
-  .digest-footer,
-  .digest-list li {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 0.4rem 1rem;
-  }
-  .edition-heading {
-    flex-wrap: wrap;
-    align-items: center;
-    margin-block: 1.6rem 0.8rem;
-  }
-  h2 {
-    margin: 0;
-    font-size: 1.35rem;
-    line-height: 1.35;
-  }
-  .edition-meta,
-  .article-source,
-  time,
-  .digest-footer {
-    color: var(--text-muted);
-    font-size: 0.85rem;
-  }
-  .edition-meta {
-    margin: 0.2rem 0 0;
-  }
   .week-picker {
     position: relative;
   }
@@ -170,80 +112,16 @@ const categoryLabel = (category: string) => (category === "Engineering" ? label(
   .week-picker a[aria-current] {
     background: var(--accent-soft);
   }
-  .filters {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    margin: 1rem 0;
-  }
-  .filters button {
-    border: 1px solid var(--line);
-    background: transparent;
-    color: var(--text-muted);
-    border-radius: 999px;
-    padding: 0.27rem 0.85rem;
-    font: inherit;
-    font-size: 0.85rem;
-    cursor: pointer;
-  }
-  .filters button[aria-pressed="true"] {
-    border-color: var(--accent);
-    background: var(--accent-soft);
-    color: var(--accent);
-  }
-  .digest-list {
-    list-style: none;
-    margin: 1rem 0 0;
-    padding: 0;
-    border-top: 1px solid var(--line);
-  }
-  .digest-list li {
-    padding: 0.7rem 0;
-    border-bottom: 1px solid var(--line);
-  }
-  .digest-list li[hidden],
-  .filters[hidden] {
-    display: none;
-  }
-  .article-title {
-    color: var(--text);
-    font-weight: 600;
-    line-height: 1.35;
-    overflow-wrap: anywhere;
-  }
-  .article-title:visited {
-    color: var(--text-muted);
-  }
-  .article-title span {
-    color: var(--text-muted);
-    font-weight: 400;
-    font-size: 0.78em;
-  }
-  .article-source {
-    margin-top: 0.1rem;
-  }
-  time {
-    white-space: nowrap;
-  }
   .digest-footer {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.4rem 1rem;
     margin-top: 0.8rem;
+    color: var(--text-muted);
+    font-size: 0.85rem;
   }
   @media (max-width: 520px) {
-    .digest-list li {
-      display: block;
-      position: relative;
-    }
-    .article-source {
-      padding-right: 4.2rem;
-    }
-    .digest-list time {
-      position: absolute;
-      right: 0;
-      bottom: 0.7rem;
-    }
-    .edition-heading {
-      align-items: flex-start;
-    }
     .week-picker summary {
       padding-inline: 0.5rem;
     }
