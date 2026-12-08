@@ -29,3 +29,11 @@ const items = groups.flatMap((group) =>
     openExternalInNewTab
   />
 </section>
+
+<style>
+  .resources-favorites :global(.resource-list) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+    column-gap: 2rem;
+  }
+</style>
