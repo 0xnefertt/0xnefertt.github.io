@@ -302,6 +302,38 @@ test("admin centers the login and restores it in a new tab until logout", async 
   await expect(reopened.getByRole("link", { name: "GitHub로 로그인" })).toBeVisible();
 });
 
+test("admin can collapse and restore the content list on desktop and mobile", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto("/admin/");
+  await page.getByRole("link", { name: "GitHub로 로그인" }).click();
+  const library = page.locator("#library");
+  const toggle = page.locator("#library-toggle");
+  const editor = page.locator(".writing-area");
+  await expect(library).toBeVisible();
+  await page.locator("#search").fill("기록");
+  const initialWidth = (await editor.boundingBox()).width;
+  await toggle.press("Enter");
+  await expect(library).toBeHidden();
+  await expect(toggle).toHaveAccessibleName("목록 펼치기");
+  expect((await editor.boundingBox()).width).toBeGreaterThan(initialWidth);
+  await page.reload();
+  await expect(toggle).toBeVisible();
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await page.locator("#manage-books").click();
+  await expect(page.locator("#workspace")).toHaveAttribute("data-collection", "books");
+  await expect(library).toBeHidden();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await toggle.click();
+  await expect(library).toBeVisible();
+  await page.locator("#search").fill("독서");
+  await toggle.click();
+  await expect(library).toBeHidden();
+  await toggle.click();
+  await expect(page.locator("#search")).toHaveValue("독서");
+  await page.locator("#manage-categories").click();
+  await expect(toggle).toBeHidden();
+});
+
 test("admin offers separate English and Korean SEO descriptions without changing the visible introduction", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/admin/");

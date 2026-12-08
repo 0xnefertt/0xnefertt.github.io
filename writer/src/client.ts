@@ -24,6 +24,20 @@ import "./style.css";
 import editor from "./editor.html?raw";
 
 if (!document.getElementById("workspace")) document.body.insertAdjacentHTML("afterbegin", editor);
+const library = element("library");
+const libraryToggle = element<HTMLButtonElement>("library-toggle");
+const libraryPreference = "writer.library-collapsed";
+function setLibraryCollapsed(collapsed: boolean) {
+  library.hidden = collapsed;
+  libraryToggle.setAttribute("aria-expanded", String(!collapsed));
+  libraryToggle.title = collapsed ? "목록 펼치기" : "목록 접기";
+  libraryToggle.setAttribute("aria-label", libraryToggle.title);
+}
+setLibraryCollapsed(sessionStorage.getItem(libraryPreference) === "true");
+libraryToggle.addEventListener("click", () => {
+  setLibraryCollapsed(!library.hidden);
+  sessionStorage.setItem(libraryPreference, String(library.hidden));
+});
 const apiBase = document.querySelector<HTMLMetaElement>('meta[name="writer-api"]')?.content ?? "";
 const loginNonceKey = "writer.login-nonce";
 const sessionKey = "writer.session";

@@ -120,6 +120,23 @@ body:has(#login-screen:not([hidden])) {
   grid-template-columns: 16rem minmax(0, 1fr);
   min-height: calc(100vh - 77px);
 }
+.workspace:has(> .library[hidden]) {
+  grid-template-columns: minmax(0, 1fr);
+}
+.writer-main:has(#workspace[hidden], #workspace[data-collection="about"]) #library-toggle {
+  display: none;
+}
+#library-toggle {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.75rem;
+  flex: none;
+}
+#library-toggle[aria-expanded="false"] .library-chevron {
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scaleX(-1);
+}
 .category-selector {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
