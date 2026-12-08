@@ -3,6 +3,7 @@ import { test, expect } from "@playwright/test";
 
 const archive = JSON.parse(await readFile(new URL("../../_data/digest/archive.json", import.meta.url), "utf8"));
 const editions = Object.entries(archive).sort(([a], [b]) => b.localeCompare(a));
+const { favorites } = JSON.parse(await readFile(new URL("../../_data/site-settings.json", import.meta.url), "utf8"));
 
 for (const [width, prefix] of [
   [390, "/ko"],
@@ -13,7 +14,7 @@ for (const [width, prefix] of [
     await page.emulateMedia({ colorScheme: width === 390 ? "dark" : "light" });
     await page.route("**/*", (route) => (new URL(route.request().url()).hostname === "127.0.0.1" ? route.continue() : route.abort()));
     await page.goto(`${prefix}/resources/`);
-    const articles = page.locator(".digest-list .article-title");
+    const articles = page.locator(".resource-list .article-title");
     const updateTime = page.locator(".edition-meta time");
     await expect(updateTime).toHaveAttribute("datetime", editions[0][1].updatedAt);
     await expect(updateTime).toBeVisible();
@@ -36,7 +37,7 @@ for (const [width, prefix] of [
     const button = page.locator(`button[data-category="${category}"]`);
     await button.click();
     await expect(button).toHaveAttribute("aria-pressed", "true");
-    const visible = page.locator(".digest-list li:visible a");
+    const visible = page.locator(".resource-list li:visible a");
     expect(await visible.evaluateAll((links) => links.map((link) => link.href))).toEqual(
       edition.items.filter((item) => item.category === category).map((item) => item.url)
     );
@@ -52,5 +53,35 @@ for (const [width, prefix] of [
     const rss = await page.request.get("/resources/digest/rss.xml");
     expect(rss.ok()).toBe(true);
     expect(await rss.text()).toContain("<rss ");
+  });
+
+  test(`Favorites lists and filters saved links at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 844 });
+    await page.emulateMedia({ colorScheme: width === 390 ? "dark" : "light" });
+    await page.goto(`${prefix}/resources/favorites/`);
+    const section = page.locator(".resources-favorites");
+    const links = section.locator(".resource-list li:visible a");
+    const hrefs = () => links.evaluateAll((items) => items.map((link) => link.getAttribute("href")));
+    const groups = favorites.filter((group) => group.items.length);
+    const savedUrls = groups.flatMap((group) => group.items.map((item) => item.href));
+    expect(await hrefs()).toEqual(savedUrls);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+    await test.info().attach(`favorites-${width}`, { body: await page.screenshot(), contentType: "image/png" });
+    if (groups.length > 1) {
+      for (const group of groups) {
+        const filter = section.getByRole("button", { name: group.name, exact: true });
+        await filter.click();
+        await expect(filter).toHaveAttribute("aria-pressed", "true");
+        expect(await hrefs()).toEqual(group.items.map((item) => item.href));
+      }
+      await section.locator('button[data-category=""]').click();
+      expect(await hrefs()).toEqual(savedUrls);
+    }
+    if (groups.length) {
+      const group = groups.at(-1);
+      const id = "resource-" + encodeURIComponent(group.name.toLowerCase().replace(/\s+/g, "-"));
+      await page.goto(`${prefix}/resources/#${encodeURIComponent(id)}`);
+      await expect(page.locator(":target a")).toHaveAttribute("href", group.items[0].href);
+    }
   });
 }

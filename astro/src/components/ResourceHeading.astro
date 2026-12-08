@@ -1,0 +1,41 @@
+---
+interface Props {
+  id: string;
+  title: string;
+}
+const { id, title } = Astro.props;
+---
+
+<header class="resource-heading">
+  <div>
+    <h2 id={id}>{title}</h2>
+    <slot />
+  </div>
+  <slot name="picker" />
+</header>
+
+<style>
+  .resource-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    margin-block: 1.6rem 0.8rem;
+  }
+  h2 {
+    margin: 0;
+    font-size: 1.35rem;
+    line-height: 1.35;
+  }
+  .resource-heading :global(p) {
+    margin: 0.2rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+  @media (max-width: 520px) {
+    .resource-heading {
+      align-items: flex-start;
+    }
+  }
+</style>
