@@ -66,6 +66,19 @@ for (const [width, prefix] of [
     const savedUrls = groups.flatMap((group) => group.items.map((item) => item.href));
     expect(await hrefs()).toEqual(savedUrls);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+    async function checkColumns() {
+      const rows = section.locator(".resource-list li:visible");
+      if ((await rows.count()) < 2) return;
+      const [first, second] = await Promise.all([rows.nth(0).boundingBox(), rows.nth(1).boundingBox()]);
+      if (width === 1280) {
+        expect(second.y).toBe(first.y);
+        expect(second.x).toBeGreaterThanOrEqual(first.x + first.width);
+      } else {
+        expect(second.x).toBe(first.x);
+        expect(second.y).toBeGreaterThanOrEqual(first.y + first.height);
+      }
+    }
+    await checkColumns();
     await test.info().attach(`favorites-${width}`, { body: await page.screenshot(), contentType: "image/png" });
     if (groups.length > 1) {
       for (const group of groups) {
@@ -73,6 +86,7 @@ for (const [width, prefix] of [
         await filter.click();
         await expect(filter).toHaveAttribute("aria-pressed", "true");
         expect(await hrefs()).toEqual(group.items.map((item) => item.href));
+        await checkColumns();
       }
       await section.locator('button[data-category=""]').click();
       expect(await hrefs()).toEqual(savedUrls);
