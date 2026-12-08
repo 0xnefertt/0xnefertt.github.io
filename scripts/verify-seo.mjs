@@ -47,7 +47,7 @@ for (const url of urls) {
     assert.ok(!meta("description").startsWith("Posts in"), "Korean category descriptions must be localized");
   if (attr(elements("main")[0], "class")?.split(" ").includes("blog-post-content")) {
     const headerImage = elements("img").find((node) => attr(node, "class")?.split(" ").includes("post-header-image"));
-    const expectedImage = new URL(attr(headerImage, "src") ?? (settings.defaultOgImage || "/favicon.svg"), url).href;
+    const expectedImage = new URL(attr(headerImage, "src") ?? (settings.defaultOgImage || defaults.defaultOgImage), url).href;
     assert.equal(meta("og:image"), expectedImage, `${url}: share the post's selected image`);
     assert.equal(meta("twitter:image"), expectedImage, `${url}: Twitter card image`);
   }

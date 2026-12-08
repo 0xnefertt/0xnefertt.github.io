@@ -7,10 +7,6 @@ const repoRoot = process.cwd();
 const distRoot = path.join(repoRoot, "astro", "dist");
 const requiredFiles = [
   ".nojekyll",
-  "favicon.svg",
-  "favicon.ico",
-  "favicon-32x32.png",
-  "apple-touch-icon.png",
   "404.html",
   "ads.txt",
   "sitemap.xml",
@@ -75,6 +71,10 @@ async function run() {
   if (missing.length > 0) {
     console.error(`[verify-site-output] missing files: ${missing.join(", ")}`);
     process.exit(1);
+  }
+
+  for (const icon of ["favicon.ico", "favicon.svg", "favicon-32x32.png", "apple-touch-icon.png"]) {
+    if (await exists(path.join(distRoot, icon))) throw new Error(`[verify-site-output] unexpected icon: ${icon}`);
   }
 
   const searchHtml = await fs.readFile(path.join(distRoot, "blog", "search", "index.html"), "utf8");

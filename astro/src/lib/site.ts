@@ -3,6 +3,7 @@ import { localizedPath, type Locale } from "./locale";
 import { t } from "./messages";
 import { getPublishedBlogPosts, listBlogCategoryTree } from "./blog";
 import { siteSettings } from "./settings";
+import defaults from "../../../_data/site-defaults.json";
 
 const gaMeasurementId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID?.trim() ?? "";
 const adsensePublisherId = import.meta.env.PUBLIC_ADSENSE_PUBLISHER_ID?.trim() ?? "";
@@ -15,7 +16,7 @@ export const siteConfig = {
   seoDescription: siteSettings.seoDescription,
   seoDescriptionKo: siteSettings.seoDescriptionKo,
   blogDescription: siteSettings.blogDescription,
-  defaultOgImage: siteSettings.defaultOgImage || "/favicon.svg",
+  defaultOgImage: siteSettings.defaultOgImage || defaults.defaultOgImage,
   xHandle: siteSettings.xUrl.match(/^https?:\/\/(?:www\.)?(?:x\.com|twitter\.com)\/([\w]+)\/?$/)?.[1],
   socialLinks: [
     ...(siteSettings.email ? [{ label: "email", href: `mailto:${siteSettings.email}` }] : []),

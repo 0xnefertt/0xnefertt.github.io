@@ -27,7 +27,12 @@ const settingFields: Record<"site" | "resources" | "privacy", SettingField[]> = 
     { path: "email", label: "이메일", max: 254, note: "비워 두면 사이트 하단과 개인정보 안내의 이메일 링크를 숨깁니다." },
     { path: "githubUrl", label: "GitHub 링크", max: 2000 },
     { path: "xUrl", label: "X 링크", max: 2000 },
-    { path: "defaultOgImage", label: "공유 기본 이미지 주소", max: 2000, note: "이미지 주소 또는 /assets/ 경로. 비워 두면 파비콘을 사용합니다." },
+    {
+      path: "defaultOgImage",
+      label: "공유 기본 이미지 주소",
+      max: 2000,
+      note: "이미지 주소 또는 /assets/ 경로. 비워 두면 사이트 기본 공유 이미지를 사용합니다.",
+    },
     { path: "latestPostsLimit", label: "홈 화면 최근 글 수", type: "number", min: 1, limit: 20 },
   ],
   resources: [
