@@ -3,7 +3,7 @@ categories:
   - useful-tips/in-canada
 date: 2026-12-07
 description: Warren Buffett and Billinaire List
-lang: en
+lang: ko
 last_updated: 2026-12-07
 tags:
   - 워렌버핏
