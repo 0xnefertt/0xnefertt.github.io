@@ -18,6 +18,7 @@ import { richEditor } from "./rich-editor";
 import { IMAGE_LIMIT } from "./media-limits";
 import { slugify } from "../../shared/slug";
 import { configureCollection, contentLabels, element } from "./workspace-ui";
+import { changeLabel, libraryEntries, type DraftSummary, type LibraryTab, type PostSummary } from "./library";
 import { mediaManager } from "./media-manager";
 import "../../astro/public/assets/styles/global.css";
 import "./style.css";
@@ -75,19 +76,10 @@ let switching = false;
 let checkingPinFor: string | null = null;
 let saveFlight: Promise<void> | null = null;
 let timer: ReturnType<typeof setTimeout>;
-let drafts: {
-  id: string;
-  title: string;
-  sourcePath: string | null;
-  language?: string;
-  updated: string;
-  version: number;
-  trashedAt?: string | null;
-  published?: boolean;
-}[] = [];
-let posts: { path: string; sha: string; language: string; published?: boolean; pinned?: boolean }[] | null = null;
-let showingPosts = false;
-let showingTrash = false;
+let drafts: DraftSummary[] = [];
+let posts: PostSummary[] | null = null;
+let trashedPaths = new Set<string>();
+let libraryTab: LibraryTab = "draft";
 let listRevision = 0;
 let selectedCollection: ContentCollection = "blog";
 
@@ -151,7 +143,7 @@ async function selectCollection(kind: ContentCollection): Promise<boolean> {
     button.disabled = true;
   });
   try {
-    const result = await api<{ drafts: typeof drafts }>(`/api/drafts?collection=${kind}`);
+    const result = await fetchDrafts(kind);
     const existingAbout = result.drafts.find((draft) => draft.sourcePath === "_pages/about.md");
     const aboutDraft =
       kind === "about"
@@ -164,19 +156,17 @@ async function selectCollection(kind: ContentCollection): Promise<boolean> {
     dirty = false;
     conflict = false;
     clearTimeout(timer);
-    drafts = result.drafts;
     posts = null;
-    showingPosts = false;
-    showingTrash = false;
-    element("trash-tab").setAttribute("aria-pressed", "false");
+    setLibraryTab("draft");
+    drafts = result.drafts;
+    trashedPaths = new Set(result.trashedPaths);
     element<HTMLInputElement>("search").value = "";
-    element("draft-tab").setAttribute("aria-pressed", "true");
-    element("post-tab").setAttribute("aria-pressed", "false");
     element("editor").hidden = true;
     element("empty").hidden = false;
     configureCollection(kind, { category, description });
     details.load(kind, {});
     if (aboutDraft) showDraft(aboutDraft);
+    else void refreshLibrary(false, result).catch(report);
     renderList();
     status(aboutDraft ? "모든 변경사항 저장됨" : "연결됨");
     return true;
@@ -339,9 +329,9 @@ function showDraft(value: Draft) {
   element("empty").hidden = true;
   element("editor").hidden = false;
   element("notice").hidden = true;
-  element("document-state").textContent = doc.sourcePath ? (doc.metadata.draft === true ? "발행 취소됨" : "발행본 편집 중") : "비공개 초안";
+  updateDocumentState();
   element("unpublish").hidden = !doc.sourcePath || selectedCollection === "about" || doc.metadata.draft === true;
-  element("publish").textContent = doc.sourcePath && doc.metadata.draft === true ? "다시 발행" : "발행하기";
+
   attachments.changed();
   status("모든 변경사항 저장됨");
   view(false);
@@ -361,7 +351,10 @@ async function save(): Promise<void> {
   const version = current.version;
   status("저장 중…");
   saveFlight = (async () => {
-    const saved = await api<Draft>(`/api/drafts/${id}`, { method: "PUT", body: JSON.stringify({ document: snapshot, version }) });
+    const saved = await api<Draft & { contentHash?: string }>(`/api/drafts/${id}`, {
+      method: "PUT",
+      body: JSON.stringify({ document: snapshot, version }),
+    });
     if (current?.id === id) {
       current = saved;
       details.acceptSaved(saved.document.metadata);
@@ -373,6 +366,8 @@ async function save(): Promise<void> {
       entry.title = snapshot.title;
       entry.language = documentLanguage(saved.document);
       entry.updated = saved.updated;
+      entry.version = saved.version;
+      entry.contentHash = saved.contentHash;
       renderList();
     }
   })();
@@ -600,73 +595,114 @@ element("download").addEventListener("click", () => {
   notice("본문을 내려받았습니다. 첨부 이미지는 비공개 초안에 보관됩니다.");
 });
 
-async function refreshDrafts() {
-  const kind = selectedCollection;
-  const trash = showingTrash;
-  const revision = ++listRevision;
-  let result: { drafts: typeof drafts };
-  try {
-    result = await api<{ drafts: typeof drafts }>(`/api/drafts?collection=${kind}${trash ? "&trash=1" : ""}`);
-  } catch (error) {
-    if (revision === listRevision && kind === selectedCollection && trash === showingTrash) throw error;
-    return;
+function setLibraryTab(tab: LibraryTab) {
+  if ((libraryTab === "trash") !== (tab === "trash")) drafts = [];
+  libraryTab = tab;
+  listRevision++;
+  for (const name of ["draft", "post", "trash"]) element(name + "-tab").setAttribute("aria-pressed", String(name === tab));
+  element("post-list").textContent = "목록을 불러오는 중…";
+  if (!current) {
+    element("empty-heading").textContent = tab === "trash" ? "휴지통" : tab === "post" ? "발행된 콘텐츠" : "초안";
+    element("empty-description").textContent = tab === "trash" ? "되돌릴 항목의 복원 버튼을 선택하세요." : "목록에서 편집할 항목을 선택하세요.";
   }
-  if (revision !== listRevision || kind !== selectedCollection || trash !== showingTrash) return;
-  drafts = result.drafts;
+}
+function fetchDrafts(kind: ContentCollection, trash = false) {
+  return api<{ drafts: DraftSummary[]; trashedPaths: string[] }>(`/api/drafts?collection=${kind}${trash ? "&trash=1" : ""}`);
+}
+async function refreshLibrary(reloadPosts = false, loadedDrafts?: Awaited<ReturnType<typeof fetchDrafts>>) {
+  const revision = ++listRevision;
+  const trash = libraryTab === "trash";
+  const needPosts = !trash && selectedCollection !== "about" && (reloadPosts || !posts);
+  const [working, repository] = await Promise.allSettled([
+    loadedDrafts ?? fetchDrafts(selectedCollection, trash),
+    needPosts ? api<{ posts: PostSummary[] }>(`/api/posts?collection=${selectedCollection}`) : null,
+  ]);
+  if (revision !== listRevision) return;
+  if (working.status === "rejected") throw working.reason;
+  const latest = new Map(drafts.map((draft) => [draft.id, draft]));
+  drafts = working.value.drafts.map((draft) => {
+    const local = latest.get(draft.id);
+    return local && local.version > draft.version ? local : draft;
+  });
+  if (!trash) trashedPaths = new Set(working.value.trashedPaths);
+  if (repository.status === "fulfilled" && repository.value) posts = repository.value.posts;
   renderList();
+  if (repository.status === "rejected") throw repository.reason;
+}
+function updateDocumentState() {
+  if (!current) return;
+  const doc = current.document;
+  const published = doc.sourcePath && doc.metadata.draft !== true;
+  const post = published ? posts?.find((post) => post.path === doc.sourcePath) : undefined;
+  const changes = changeLabel(
+    post,
+    drafts.find((draft) => draft.id === current!.id)
+  );
+  element("document-state").textContent = published ? changes || "발행됨" : doc.sourcePath ? "발행 취소됨" : "비공개 초안";
+  element("publish").textContent =
+    selectedCollection === "about" ? "소개 반영하기" : published ? "수정사항 발행" : doc.sourcePath ? "다시 발행" : "발행하기";
+  element("save").textContent = published ? "수정본 저장" : "초안 저장";
+  element("delete-draft").textContent = published ? "수정본 휴지통으로" : "초안 휴지통으로";
 }
 function renderList() {
-  element<HTMLInputElement>("search").placeholder = showingPosts ? `${contentLabels[selectedCollection]} 주소로 검색` : "제목으로 검색";
-  const search = element<HTMLInputElement>("search").value.toLowerCase();
+  updateDocumentState();
+  const search = element<HTMLInputElement>("search").value.trim().toLowerCase();
   const container = element("post-list");
   container.replaceChildren();
-  const items = showingPosts
-    ? (posts ?? []).map((post) => ({
-        label: post.path.split("/").at(-1)!.replace(/\.md$/, ""),
-        language: post.language,
-        detail: `${post.language === "ko" ? "한국어" : "English"} · ${post.published === false ? "발행 취소 · " : ""}${post.path.split("/").slice(1, -1).join(" / ")}`,
-        action: () => openPost(post.path),
-        selected: current?.document.sourcePath === post.path,
-      }))
-    : drafts.map((draft) => ({
-        label: draft.title || `제목 없는 ${contentLabels[selectedCollection]}`,
-        language: draft.language,
-        detail: [
-          showingTrash && "복원",
-          languageFilter.value === "all" && (draft.language === "ko" ? "한국어" : draft.language === "en" ? "English" : "언어 미지정"),
-          draft.sourcePath && (draft.published === false ? "발행 취소" : "발행본"),
-          new Date(draft.updated).toLocaleDateString("ko-KR"),
-        ]
-          .filter(Boolean)
-          .join(" · "),
-        action: () => (showingTrash ? restoreDraft(draft.id, draft.version) : openDraft(draft.id)),
-        selected: current?.id === draft.id,
-      }));
-  for (const item of items.filter(
-    (item) =>
-      (languageFilter.value === "all" || item.language === languageFilter.value) && `${item.label} ${item.detail}`.toLowerCase().includes(search)
-  )) {
+  const entries = libraryEntries(libraryTab, drafts, posts, trashedPaths);
+  for (const item of entries) {
+    if (languageFilter.value !== "all" && item.language !== languageFilter.value) continue;
+    if (!`${item.title} ${item.draft?.title ?? ""} ${item.path ?? ""} ${item.detail} ${item.change ?? ""}`.toLowerCase().includes(search)) continue;
+    const label = document.createElement("strong");
+    label.textContent = item.title || `제목 없는 ${contentLabels[selectedCollection]}`;
+    const detail = document.createElement("small");
+    detail.textContent = [languageFilter.value === "all" && (item.language === "ko" ? "한국어" : "English"), item.detail].filter(Boolean).join(" · ");
+    if (libraryTab === "trash" && item.draft) {
+      const { id, version } = item.draft;
+      const row = document.createElement("div");
+      row.className = "post-item trash-item";
+      const text = document.createElement("div");
+      text.append(label, detail);
+      const restore = document.createElement("button");
+      restore.type = "button";
+      restore.textContent = "복원";
+      restore.setAttribute("aria-label", `${label.textContent} 복원`);
+      restore.addEventListener("click", () => void restoreDraft(id, version).catch(report));
+      row.append(text, restore);
+      container.append(row);
+      continue;
+    }
     const button = document.createElement("button");
     button.className = "post-item";
-    button.setAttribute("aria-current", String(item.selected));
-    const label = document.createElement("strong");
-    label.textContent = item.label;
-    const detail = document.createElement("small");
-    detail.textContent = item.detail;
-    button.append(label, detail);
-    button.addEventListener("click", () => void item.action().catch(report));
+    button.setAttribute(
+      "aria-current",
+      String(Boolean(current && (current.id === item.draft?.id || (item.path && current.document.sourcePath === item.path))))
+    );
+    button.append(label);
+    if (item.change) {
+      const badge = document.createElement("span");
+      badge.className = "revision-label";
+      badge.textContent = item.change;
+      button.append(badge);
+    }
+    if (detail.textContent) button.append(detail);
+    button.addEventListener("click", () => {
+      const action = item.draft ? openDraft(item.draft.id) : openPost(item.path!);
+      void action.catch(report);
+    });
     container.append(button);
   }
   if (!container.childElementCount) {
     const empty = document.createElement("p");
     empty.className = "muted";
-    empty.textContent = search
-      ? "검색 결과가 없습니다."
-      : showingTrash
-        ? "휴지통이 비어 있습니다."
-        : showingPosts
-          ? "불러온 글이 없습니다."
-          : "아직 초안이 없습니다.";
+    empty.textContent =
+      search || languageFilter.value !== "all"
+        ? "조건에 맞는 항목이 없습니다."
+        : libraryTab === "trash"
+          ? "휴지통이 비어 있습니다."
+          : libraryTab === "post"
+            ? "발행된 항목이 없습니다."
+            : "아직 초안이 없습니다.";
     container.append(empty);
   }
 }
@@ -686,12 +722,13 @@ async function restoreDraft(id: string, version: number) {
   setLocked(true);
   try {
     const restored = await api<Draft>(`/api/drafts/${id}/restore`, { method: "POST", body: JSON.stringify({ version }) });
-    showingTrash = false;
-    element("trash-tab").setAttribute("aria-pressed", "false");
-    element("draft-tab").setAttribute("aria-pressed", "true");
+    const { sourcePath, metadata } = restored.document;
+    const isPublished = posts ? posts.some((post) => post.path === sourcePath && post.published) : sourcePath && metadata.draft !== true;
+    setLibraryTab(isPublished ? "post" : "draft");
+    resetLibraryFilters();
     showDraft(restored);
-    await refreshDrafts();
-    status("초안을 복원했습니다.");
+    await refreshLibrary();
+    status("항목을 복원했습니다.");
   } finally {
     setLocked(false);
     switching = false;
@@ -703,7 +740,7 @@ async function openPost(path: string) {
   try {
     if (!(await leave())) return;
     showDraft(await api<Draft>("/api/posts/open", { method: "POST", body: JSON.stringify({ path }) }));
-    await refreshDrafts();
+    await refreshLibrary();
   } finally {
     switching = false;
   }
@@ -725,12 +762,8 @@ element("add-translation").addEventListener(
         const document = translationDraft(read());
         const target = documentLanguage(document);
         showDraft(await api<Draft>("/api/drafts", { method: "POST", body: JSON.stringify({ document }) }));
-        showingPosts = false;
-        showingTrash = false;
-        element("trash-tab").setAttribute("aria-pressed", "false");
-        element("draft-tab").setAttribute("aria-pressed", "true");
-        element("post-tab").setAttribute("aria-pressed", "false");
-        await refreshDrafts();
+        setLibraryTab("draft");
+        await refreshLibrary();
         const locale = target === "ko" ? "한국어" : "English";
         notice(
           selectedCollection === "projects"
@@ -744,65 +777,31 @@ element("add-translation").addEventListener(
     })().catch(report)
 );
 element("search").addEventListener("input", renderList);
-element("trash-tab").addEventListener(
-  "click",
-  () =>
-    void (async () => {
-      if (switching || locked) return;
-      switching = true;
-      try {
-        if (!(await leave())) return;
-        current = null;
-        dirty = false;
-        clearTimeout(timer);
-        showingPosts = false;
-        showingTrash = true;
-        element("editor").hidden = true;
-        element("empty").hidden = false;
-        element("empty-heading").textContent = "휴지통";
-        element("empty-description").textContent = "목록에서 초안을 클릭하면 본문과 첨부 이미지를 함께 복원합니다.";
-        element("draft-tab").setAttribute("aria-pressed", "false");
-        element("post-tab").setAttribute("aria-pressed", "false");
-        element("trash-tab").setAttribute("aria-pressed", "true");
-        await refreshDrafts();
-      } finally {
-        switching = false;
-      }
-    })().catch(report)
-);
-element("draft-tab").addEventListener("click", () => {
-  showingPosts = false;
-  showingTrash = false;
-  element("trash-tab").setAttribute("aria-pressed", "false");
-  element("draft-tab").setAttribute("aria-pressed", "true");
-  element("post-tab").setAttribute("aria-pressed", "false");
-  void refreshDrafts().catch(report);
-});
-element("post-tab").addEventListener("click", () => {
-  const kind = selectedCollection;
-  const revision = ++listRevision;
-  showingPosts = true;
-  showingTrash = false;
-  element("trash-tab").setAttribute("aria-pressed", "false");
-  element("draft-tab").setAttribute("aria-pressed", "false");
-  element("post-tab").setAttribute("aria-pressed", "true");
-  void (async () => {
-    if (!posts) {
-      status(`기존 ${contentLabels[selectedCollection]} 불러오는 중…`);
-      let result: { posts: NonNullable<typeof posts> };
-      try {
-        result = await api<{ posts: NonNullable<typeof posts> }>(`/api/posts?collection=${kind}`);
-      } catch (error) {
-        if (revision === listRevision && kind === selectedCollection && showingPosts) throw error;
-        return;
-      }
-      if (revision !== listRevision || kind !== selectedCollection || !showingPosts) return;
-      posts = result.posts;
-      status(`기존 ${selectedCollection === "projects" ? "프로젝트를" : contentLabels[selectedCollection] + "을"} 불러왔습니다`);
+async function switchLibraryTab(tab: LibraryTab) {
+  if (locked || switching) return;
+  if (tab !== libraryTab) {
+    switching = true;
+    try {
+      if (!(await leave())) return;
+      current = null;
+      dirty = false;
+      clearTimeout(timer);
+      element("editor").hidden = true;
+      element("empty").hidden = false;
+    } finally {
+      switching = false;
     }
-    renderList();
-  })().catch(report);
-});
+  }
+  setLibraryTab(tab);
+  await refreshLibrary(tab === "post");
+}
+for (const tab of ["draft", "post", "trash"] as const)
+  element(tab + "-tab").addEventListener("click", () => void switchLibraryTab(tab).catch(report));
+
+function resetLibraryFilters() {
+  element<HTMLInputElement>("search").value = "";
+  languageFilter.value = "all";
+}
 element("new-post").addEventListener(
   "click",
   () =>
@@ -831,12 +830,8 @@ element("new-post").addEventListener(
           sourceSha: null,
         };
         showDraft(await api<Draft>("/api/drafts", { method: "POST", body: JSON.stringify({ document }) }));
-        showingPosts = false;
-        showingTrash = false;
-        element("trash-tab").setAttribute("aria-pressed", "false");
-        element("draft-tab").setAttribute("aria-pressed", "true");
-        element("post-tab").setAttribute("aria-pressed", "false");
-        await refreshDrafts();
+        setLibraryTab("draft");
+        await refreshLibrary();
         view(false);
         title.focus();
       } finally {
@@ -937,12 +932,9 @@ unpublishDialog.addEventListener("close", () => {
       link.rel = "noopener noreferrer";
       link.textContent = "배포 상태 확인";
       element("notice").append(link);
-      showingPosts = false;
-      showingTrash = false;
-      element("post-tab").setAttribute("aria-pressed", "false");
-      element("draft-tab").setAttribute("aria-pressed", "true");
-      element("trash-tab").setAttribute("aria-pressed", "false");
-      await refreshDrafts();
+      setLibraryTab("draft");
+      resetLibraryFilters();
+      await refreshLibrary();
       status("발행 취소 완료 · 사이트 반영 대기");
     } finally {
       setLocked(false);
@@ -972,14 +964,10 @@ deleteDialog.addEventListener("close", () => {
       clearTimeout(timer);
       element("editor").hidden = true;
       element("empty").hidden = false;
-      configureCollection(selectedCollection, { category, description });
-      showingPosts = false;
-      showingTrash = false;
-      element("draft-tab").setAttribute("aria-pressed", "true");
-      element("post-tab").setAttribute("aria-pressed", "false");
-      element("trash-tab").setAttribute("aria-pressed", "false");
-      await refreshDrafts();
-      status("초안을 휴지통으로 옮겼습니다. 휴지통에서 복원할 수 있습니다.");
+      setLibraryTab("trash");
+      resetLibraryFilters();
+      await refreshLibrary();
+      status("휴지통으로 옮겼습니다.");
     } finally {
       setLocked(false);
     }
@@ -1018,12 +1006,9 @@ dialog.addEventListener("close", () => {
       link.rel = "noopener noreferrer";
       link.textContent = "배포 상태 확인";
       element("notice").append(link);
-      showingPosts = false;
-      showingTrash = false;
-      element("trash-tab").setAttribute("aria-pressed", "false");
-      element("draft-tab").setAttribute("aria-pressed", "true");
-      element("post-tab").setAttribute("aria-pressed", "false");
-      await refreshDrafts();
+      setLibraryTab("post");
+      resetLibraryFilters();
+      await refreshLibrary();
       status("발행 완료 · 사이트 반영 대기");
     } catch (error) {
       if (error instanceof ApiError && error.message === PIN_LIMIT_MESSAGE) window.alert(PIN_LIMIT_MESSAGE);
@@ -1094,8 +1079,8 @@ async function start() {
   element("admin-nav").hidden = false;
   element("logout").hidden = false;
   status("연결됨");
-  await refreshDrafts().catch(report);
   void manager.load();
+  await refreshLibrary().catch(report);
 }
 element("login-link").addEventListener("click", (event) => {
   if (!apiBase) return;

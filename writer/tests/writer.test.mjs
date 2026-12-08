@@ -1102,6 +1102,31 @@ test("trash preserves private attachments and the document, hides active access,
   assert.ok(!calls.some((call) => call.path.includes("/git/")));
 });
 
+test("the library compares legacy working copies with the published content independently of revisions and key order", async () => {
+  const path = "_posts/study-log/dev/2026-01-01-legacy-library.md";
+  noticeSources.set(path, existing);
+  const source = (await (await request("/api/posts")).json()).posts.find((post) => post.path === path);
+  const legacy = model.parsePost(existing, path, source.sha);
+  delete legacy.collection;
+  legacy.metadata = Object.fromEntries(Object.entries(legacy.metadata).reverse());
+  const db = await mf.getD1Database("DB");
+  const id = crypto.randomUUID();
+  await db.prepare("INSERT INTO drafts (id, document, updated) VALUES (?, ?, ?)").bind(id, JSON.stringify(legacy), "2026-01-02").run();
+  const item = async () => (await (await request("/api/drafts")).json()).drafts.find((entry) => entry.id === id);
+  assert.equal((await item()).contentHash, source.contentHash);
+  const saved = await (
+    await request(`/api/drafts/${id}`, {
+      method: "PUT",
+      data: { version: 1, document: { ...legacy, description: "Private revision" } },
+    })
+  ).json();
+  assert.match(saved.contentHash, /^[a-f0-9]{64}$/);
+  assert.notEqual(saved.contentHash, source.contentHash);
+  assert.equal((await item()).contentHash, saved.contentHash);
+  const reverted = await (await request(`/api/drafts/${id}`, { method: "PUT", data: { version: saved.version, document: legacy } })).json();
+  assert.equal(reverted.contentHash, source.contentHash);
+});
+
 test("trashing a published working copy keeps GitHub content and refuses restoration over a new active working copy", async () => {
   const opened = await (await request("/api/posts/open", { method: "POST", data: { path: bookPath } })).json();
   calls = [];

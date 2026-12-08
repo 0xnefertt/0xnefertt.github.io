@@ -15,7 +15,6 @@ export function configureCollection(kind: ContentCollection, fields: { category:
   element("new-post").textContent = kind === "books" ? "＋ 새 기록" : kind === "projects" ? "＋ 새 프로젝트" : "＋ 새 글";
   element<HTMLButtonElement>("new-post").disabled = kind === "blog" && !fields.category.value;
   element("library-search-label").textContent = `${label} 찾기`;
-  element("post-tab").textContent = `기존 ${label}`;
   element("library-heading").textContent = kind === "books" ? "독서 기록" : kind === "projects" ? "프로젝트 목록" : "글 목록";
   element("empty-heading").textContent = `${object} 선택하세요`;
   element("empty-description").textContent = `새 ${object} 작성하거나 목록에서 수정할 항목을 선택하세요.`;

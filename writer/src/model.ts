@@ -35,6 +35,23 @@ export function documentCollection(doc: Pick<PostDocument, "collection" | "sourc
   return contentCollection(doc.collection ?? (doc.sourcePath ? pathCollection(doc.sourcePath) : "blog"));
 }
 
+function ordered(value: unknown): unknown {
+  if (Array.isArray(value)) return value.map(ordered);
+  if (value && typeof value === "object")
+    return Object.fromEntries(
+      Object.entries(value)
+        .sort(([a], [b]) => a.localeCompare(b))
+        .map(([key, item]) => [key, ordered(item)])
+    );
+  return value;
+}
+
+// Compare the editable content, including legacy drafts, independently of DB versions and Git revisions.
+export function documentContent(doc: PostDocument): string {
+  const { sourcePath, sourceSha, ...content } = editableDocument(doc);
+  return JSON.stringify(ordered({ ...content, collection: documentCollection(doc) }));
+}
+
 // Existing book working copies may predate the one-time publication-date backfill.
 // Accept only that additive field; all other repository changes still conflict.
 export function rebaseBookDateBackfill(doc: PostDocument, base: PostDocument, latest: PostDocument): PostDocument | undefined {
@@ -48,16 +65,6 @@ export function rebaseBookDateBackfill(doc: PostDocument, base: PostDocument, la
   const comparable = (item: PostDocument) => {
     const { date, ...metadata } = item.metadata;
     const { sourceSha, ...rest } = item;
-    const ordered = (value: unknown): unknown =>
-      Array.isArray(value)
-        ? value.map(ordered)
-        : value && typeof value === "object"
-          ? Object.fromEntries(
-              Object.entries(value)
-                .sort(([a], [b]) => a.localeCompare(b))
-                .map(([key, item]) => [key, ordered(item)])
-            )
-          : value;
     return JSON.stringify(ordered({ ...rest, metadata }));
   };
   if (comparable(base) !== comparable(latest)) return;

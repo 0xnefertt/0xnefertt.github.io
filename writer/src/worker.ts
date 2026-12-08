@@ -1,5 +1,6 @@
 import { youtubePlayerOrigin } from "../../shared/youtube.mjs";
-import { timingSafeEqual } from "node:crypto";
+import type { DraftSummary } from "./library";
+import { createHash, timingSafeEqual } from "node:crypto";
 import { boundedBody, github, publishPost, unpublishPost, readPost, repositoryTree, readDocuments, type MediaFile } from "./github";
 import {
   HttpError,
@@ -11,6 +12,7 @@ import {
   contentImages,
   editableDocument,
   documentLanguage,
+  documentContent,
   type Draft,
   type PostDocument,
 } from "./model";
@@ -116,6 +118,9 @@ async function input(request: Request): Promise<Record<string, unknown>> {
     if (error instanceof HttpError) throw error;
     throw new HttpError(400, "입력 형식이 올바르지 않습니다.");
   }
+}
+function contentHash(doc: PostDocument): string {
+  return createHash("sha256").update(documentContent(doc)).digest("hex");
 }
 function draft(row: DraftRow): Draft {
   return { id: row.id, document: editableDocument(JSON.parse(row.document)), version: row.version, updated: row.updated };
@@ -240,6 +245,8 @@ async function route(request: Request, env: Env): Promise<Response> {
     const posts = (await readDocuments(env, user.token, repo, files)).map((doc) => ({
       path: doc.sourcePath,
       sha: doc.sourceSha,
+      title: doc.title,
+      contentHash: contentHash(doc),
       language: documentLanguage(doc),
       published: doc.metadata.draft !== true,
       pinned: doc.metadata.pinned === true,
@@ -262,28 +269,46 @@ async function route(request: Request, env: Env): Promise<Response> {
   if (path === "/api/drafts" && request.method === "GET") {
     const collection = contentCollection(url.searchParams.get("collection") ?? "blog");
     const trash = url.searchParams.get("trash") === "1";
-    const rows = await env.DB.prepare(
-      `SELECT id, json_extract(document, '$.title') AS title, json_extract(document, '$.sourcePath') AS sourcePath, document, updated, version, deleted_at FROM drafts WHERE COALESCE(json_extract(document, '$.collection'), 'blog') = ? AND deleted_at IS ${
-        trash ? "NOT " : ""
-      }NULL ORDER BY updated DESC LIMIT 500`
-    )
-      .bind(collection)
-      .all();
-    return json({
-      drafts: rows.results.map((row) => {
-        const doc = JSON.parse(String(row.document)) as PostDocument;
-        return {
+    // Keep old working copies visible while reading full documents in bounded batches.
+    const query = env.DB.prepare(
+      `SELECT id, document, updated, version, deleted_at FROM drafts WHERE id > ?
+       AND COALESCE(json_extract(document, '$.collection'), 'blog') = ? AND deleted_at IS ${trash ? "NOT " : ""}NULL ORDER BY id LIMIT ?`
+    );
+    const batchSize = 50;
+    const drafts: DraftSummary[] = [];
+    let cursor = "";
+    while (true) {
+      const { results } = await query.bind(cursor, collection, batchSize).all<DraftRow>();
+      for (const row of results) {
+        const doc = JSON.parse(row.document) as PostDocument;
+        drafts.push({
           id: row.id,
-          title: row.title,
-          sourcePath: row.sourcePath,
+          title: doc.title,
+          sourcePath: doc.sourcePath,
+          sourceSha: doc.sourceSha,
+          contentHash: doc.sourcePath && !trash ? contentHash(doc) : undefined,
           updated: row.updated,
           version: row.version,
           trashedAt: row.deleted_at,
           language: documentLanguage(doc),
           published: Boolean(doc.sourcePath) && doc.metadata.draft !== true,
-        };
-      }),
-    });
+        });
+      }
+      if (results.length < batchSize) break;
+      cursor = results[results.length - 1].id;
+    }
+    drafts.sort((a, b) => b.updated.localeCompare(a.updated));
+    const deleted = trash
+      ? []
+      : (
+          await env.DB.prepare(
+            `SELECT DISTINCT json_extract(document, '$.sourcePath') AS path FROM drafts WHERE deleted_at IS NOT NULL
+       AND COALESCE(json_extract(document, '$.collection'), 'blog') = ? AND json_extract(document, '$.sourcePath') IS NOT NULL`
+          )
+            .bind(collection)
+            .all<{ path: string }>()
+        ).results;
+    return json({ drafts, trashedPaths: deleted.map((row) => row.path) });
   }
   if (path === "/api/drafts" && request.method === "POST") {
     const data = await input(request);
@@ -347,7 +372,7 @@ async function route(request: Request, env: Env): Promise<Response> {
         .bind(JSON.stringify(doc), updated, id, Number(data.version), Date.now())
         .first<DraftRow>();
       if (!result) throw new HttpError(409, "다른 기기에서 변경했거나 발행 중인 글입니다. 내용을 내려받고 초안을 다시 열어 주세요.");
-      return json(draft(result));
+      return json({ ...draft(result), contentHash: doc.sourcePath ? contentHash(doc) : undefined });
     }
     if (action === "media" && !mediaId && request.method === "GET") {
       const files = await env.DB.prepare("SELECT id, mime, size FROM media WHERE draft_id = ? ORDER BY id").bind(id).all<MediaFile>();
