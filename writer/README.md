@@ -82,9 +82,10 @@ Never put the GitHub Client Secret or the session secret in a `PUBLIC_` variable
 Secrets, local database state, generated UI bundles, and test bundles are ignored by Git.
 `worker-configuration.d.ts` is also generated and ignored; `npm run writer:check` regenerates it before checking Worker types.
 
-Use **초안 삭제** to move a working copy to **휴지통**. Clicking its entry in Trash restores the document and private attachments. Published GitHub content and public images remain untouched.
+The **초안** list contains new and unpublished documents. Publishing moves the entry to **발행됨**. Saved edits to a published document appear there with **미발행 변경 있음** until the changes are published or reverted.
+
+Use **초안 휴지통으로** or **수정본 휴지통으로** to move a private working copy to **휴지통**. Its **복원** button restores the document and private attachments. A restored revision appears alongside its published original in **발행됨**.
 Trash requires migration `0002_draft_trash.sql` before deploying the updated Worker. Deletion/restoration require the current revision and CSRF, and are blocked during publication.
-Published copies are labeled **발행된 글의 작업본** because saving a private change and publishing it are separate actions.
 
 ## Post editor
 

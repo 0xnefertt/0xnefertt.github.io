@@ -152,7 +152,14 @@ async function setup({ publishedNotices = [] } = {}) {
       return response({
         posts: [
           ...(kind === "blog" ? publishedNotices : []),
-          { path: kind === "books" ? "_books/book.md" : "_posts/study-log/post.md", sha: "fixture", language: "en" },
+          {
+            path: kind === "books" ? "_books/book.md" : "_posts/study-log/post.md",
+            sha: "fixture",
+            title: kind === "books" ? "book title" : "post title",
+            language: "en",
+            published: true,
+            contentHash: "original",
+          },
         ],
       });
     }
@@ -167,6 +174,9 @@ async function setup({ publishedNotices = [] } = {}) {
             title: d.document.title,
             language: d.document.metadata.lang,
             sourcePath: d.document.sourcePath,
+            sourceSha: d.document.sourceSha,
+            published: Boolean(d.document.sourcePath) && d.document.metadata.draft !== true,
+            trashedAt: d.trashedAt,
             updated: d.updated,
             version: d.version,
           })),
@@ -486,6 +496,10 @@ test("draft trash confirmation resets on cancel and restores the same saved docu
   assert.match(document.getElementById("post-list").textContent, /Saved review.*복원/s);
   document.querySelector("#post-list .post-item").click();
   await settle();
+  assert.ok(ui.drafts.get("draft-1").trashedAt);
+  document.querySelector('#post-list button[aria-label="Saved review 복원"]').click();
+  await settle();
+  assert.equal(document.getElementById("draft-tab").getAttribute("aria-pressed"), "true");
   assert.equal(ui.drafts.get("draft-1").trashedAt, null);
   assert.equal(document.getElementById("title").value, "Saved review");
   assert.equal(document.getElementById("editor").hidden, false);
