@@ -4,7 +4,7 @@ categories:
 date: 2026-10-09
 description: 요즘 AI에 대한 개인적인 생각을 적어보자.
 lang: ko
-last_updated: 2026-11-14
+last_updated: 2026-12-08
 naver_date: 2026-10-09
 naver_url: https://blog.naver.com/martin-lee/224435902708
 tags:
@@ -15,7 +15,7 @@ translation_key: 2026-10-09-will-this-moment-last
 
 영원할건가보다.
 
-[\[MUSE ON 2021\] LIVE / 리도어 Redoor – 영원은 그렇듯 Forever Has Always Been](https://youtu.be/JNy_pVfs6yQ?si=KWSnFYls6x1dQoWW)
+https://youtu.be/JNy_pVfs6yQ
 
 요즘 AI에 대한 개인적인 생각을 적어보자.
 
@@ -49,10 +49,8 @@ translation_key: 2026-10-09-will-this-moment-last
 
 그럼에도 불구하고 우리는 무엇을 해야 하는가?
 
-AI의 발전이 멈추지 않는 이상 우리는 할 수 있는건 리타이어 하거나 라이이어 되는 것 뿐이다.
+AI의 발전이 멈추지 않는 이상 우리는 할 수 있는건 리타이어 하거나 라타이어 되는 것 뿐이다.
 
 자발적으로 리타이어하지 않는다면 우리가 할 수 있는것도 정해져있다. 아직까지 이 필드에 대해서 모르는 사람들을 대상으로 선전활동을 하거나, 만일의 사태에 대비해두는 것뿐이다.
 
 AI 시대의 수혜자로서 꾸준히 팔로우업하면서, 땅따먹기 싸움처럼 느껴지는 어느 한 분야에서 1등이 되기 위해 달려가야 한다. 뭐 하나가 잘 된다 그러면 누구나 득달같이 달려들고 따라 한다. 그리고 순식간에 트렌드는 변한다. 영원한 건 절대 없고 발 빠르게 변해야 한다. 그게 전부다.
-
-![](/assets/img/posts/51ad8144-6b62-5cee-a940-712bac73af74/1afe0598-f087-5f7d-a114-4f4fd1d12734.png)
