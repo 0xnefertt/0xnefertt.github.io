@@ -7,6 +7,13 @@
     "published": "2026-12-08T13:19:35Z"
   },
   {
+    "title": "Helping Older Adults Stay Safe From Scams",
+    "url": "https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/",
+    "source": "Meta Newsroom",
+    "category": "AI",
+    "published": "2026-12-09T12:00:59Z"
+  },
+  {
     "title": "Learn How to Make Your Posts Go Further on Threads",
     "url": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/",
     "source": "Meta Newsroom",
@@ -42,6 +49,41 @@
     "published": "2026-12-08T12:35:10Z"
   },
   {
+    "title": "Another Look at Arista Next Generation Firewall",
+    "url": "https://bishopfox.com/blog/another-look-at-arista-next-generation-firewall",
+    "source": "Bishop Fox",
+    "category": "Security",
+    "published": "2026-12-08T08:00:00Z"
+  },
+  {
+    "title": "Arista Next Generation Firewall | 17.5.0",
+    "url": "https://bishopfox.com/blog/arista-next-generation-firewall-17-5-0",
+    "source": "Bishop Fox",
+    "category": "Security",
+    "published": "2026-12-08T08:00:00Z"
+  },
+  {
+    "title": "Making sites using Cloudflare easier to find",
+    "url": "https://blog.cloudflare.com/ai-discovery/",
+    "source": "Cloudflare",
+    "category": "Engineering",
+    "published": "2026-12-08T19:06:08Z"
+  },
+  {
+    "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+    "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+    "source": "Cloudflare",
+    "category": "Engineering",
+    "published": "2026-12-09T14:00:00Z"
+  },
+  {
+    "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+    "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+    "source": "Cloudflare",
+    "category": "Engineering",
+    "published": "2026-12-09T14:00:00Z"
+  },
+  {
     "title": "PQAI #2: Cryptographic War Mode",
     "url": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
     "source": "Ethereum Blog",
@@ -56,11 +98,74 @@
     "published": "2026-12-07T16:54:29Z"
   },
   {
+    "title": "Secure your repository in two minutes with gh secure",
+    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+    "source": "GitHub Blog",
+    "category": "AI",
+    "published": "2026-12-08T20:06:26Z"
+  },
+  {
+    "title": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+    "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/were-welcoming-new-neighbors-to-londons-platform-37-offices/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-09T08:00:00Z"
+  },
+  {
+    "title": "Bringing the Gemini agent to businesses everywhere",
+    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-09T14:30:00Z"
+  },
+  {
+    "title": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-08T17:00:00Z"
+  },
+  {
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-08T17:00:00Z"
+  },
+  {
+    "title": "Bringing Nano Banana 3 to Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-08T17:00:00Z"
+  },
+  {
     "title": "Pomelli can now turn your photos and video clips into short promo videos.",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
     "source": "Google Blog",
     "category": "AI",
     "published": "2026-12-07T18:00:00Z"
+  },
+  {
+    "title": "Bringing a Google quantum computer to MIT’s campus",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-09T11:30:00Z"
+  },
+  {
+    "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-08T17:00:00Z"
+  },
+  {
+    "title": "Create comics with Gemini Notebook.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-08T17:00:00Z"
   },
   {
     "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -84,6 +189,41 @@
     "published": "2026-12-07T14:00:00Z"
   },
   {
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-08T17:00:00Z"
+  },
+  {
+    "title": "How people searched in new ways in 2026",
+    "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-09T08:01:00Z"
+  },
+  {
+    "title": "Year in Search 2026: Explore this year’s top trending searches.",
+    "url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-09T08:01:00Z"
+  },
+  {
+    "title": "Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.",
+    "url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-08T17:00:00Z"
+  },
+  {
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-08T17:00:00Z"
+  },
+  {
     "title": "A patching playbook built from 500+ merged fixes",
     "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
     "source": "Trail of Bits",
@@ -91,11 +231,46 @@
     "published": "2026-12-08T12:00:00Z"
   },
   {
+    "title": "When crypto becomes wealth: A Q&A with Bron's Dmitry Tokarev",
+    "url": "https://defillama.com/research/interview/when-crypto-becomes-wealth-bron-dmitry-tokarev",
+    "source": "DefiLlama Research",
+    "category": "Blockchain",
+    "published": "2026-12-09T13:44:29Z"
+  },
+  {
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "source": "Hugging Face",
+    "category": "AI",
+    "published": "2026-12-08T20:06:21Z"
+  },
+  {
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "source": "Hugging Face",
+    "category": "AI",
+    "published": "2026-12-09T00:00:00Z"
+  },
+  {
     "title": "Post-quantum SSH on the Hub",
     "url": "https://huggingface.co/blog/ssh-post-quantum",
     "source": "Hugging Face",
     "category": "AI",
     "published": "2026-12-08T00:00:00Z"
+  },
+  {
+    "title": "Continuing day-use passes at Mount Seymour Park this winter",
+    "url": "https://news.gov.bc.ca/releases/2026ENV0042-001171",
+    "source": "BC Gov News",
+    "category": "Canada",
+    "published": "2026-12-08T20:00:00Z"
+  },
+  {
+    "title": "Minister’s statement on update to student-loan disbursement",
+    "url": "https://news.gov.bc.ca/releases/2026FIN0035-001173",
+    "source": "BC Gov News",
+    "category": "Canada",
+    "published": "2026-12-08T17:45:00Z"
   },
   {
     "title": "New Highway 1 HOV lanes open for daytime travel in Langley",
@@ -385,11 +560,186 @@
     "published": "2026-12-08T12:02:43Z"
   },
   {
+    "title": "한국어권 Vim 사용자 모임 VIMRC 2026 발표자료 공유",
+    "url": "https://news.hada.io/topic?id=38649",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T03:21:36Z"
+  },
+  {
+    "title": "Ask GN: ai 사용하실 때(특히 코딩 특화 모델) 가이드를 어떻게, 얼마나 활용하시는지 궁금합니다.",
+    "url": "https://news.hada.io/topic?id=38651",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T04:09:10Z"
+  },
+  {
+    "title": "GameStop, 매입가보다 낮은 가격에 비트코인 포지션 전량 정리",
+    "url": "https://news.hada.io/topic?id=38652",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T04:32:51Z"
+  },
+  {
+    "title": "Zig, C, Rust, Go: 어떤 작업에 어떤 언어를 쓸까",
+    "url": "https://news.hada.io/topic?id=38653",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T05:02:15Z"
+  },
+  {
+    "title": "Show HN: 파란 Morpho Didius 나비의 가우시안 스플랫",
+    "url": "https://news.hada.io/topic?id=38654",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T05:33:35Z"
+  },
+  {
+    "title": "Australia Post 해킹, 고객 500만 명 데이터에 무단 접근 발생",
+    "url": "https://news.hada.io/topic?id=38655",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T05:36:35Z"
+  },
+  {
+    "title": "Show GN: hometty - 안드로이드 홈 화면을 터미널로 바꿔주는 런처",
+    "url": "https://news.hada.io/topic?id=38657",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T05:50:13Z"
+  },
+  {
+    "title": "Show GN: 하루치 - Claude Code 세션, 커밋, 브라우저 기록을 모아 일일 보고로 정리하는 로컬 도구",
+    "url": "https://news.hada.io/topic?id=38658",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T05:58:12Z"
+  },
+  {
+    "title": "Anneal - Lean 4로 Rust 프로그램을 형식 검증하는 도구",
+    "url": "https://news.hada.io/topic?id=38659",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T06:32:21Z"
+  },
+  {
+    "title": "Show GN: Household Navigation - 로그인 없이 초대 코드로 함께 쓰는 맞춤형 집안일 루틴 관리 웹",
+    "url": "https://news.hada.io/topic?id=38660",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T06:40:23Z"
+  },
+  {
+    "title": "Cloudflare CLI (cf) 1.0 정식 출시",
+    "url": "https://news.hada.io/topic?id=38665",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T09:34:06Z"
+  },
+  {
+    "title": "Anthropic, Claude에서 널리 쓰이는 암호를 깨는 새 기법 개발 금지",
+    "url": "https://news.hada.io/topic?id=38666",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T09:37:06Z"
+  },
+  {
+    "title": "새로운 독학자들 - 마스터클래스 시대의 평생학습",
+    "url": "https://news.hada.io/topic?id=38667",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T10:35:29Z"
+  },
+  {
+    "title": "TPDE로 rustc 속도 높이기",
+    "url": "https://news.hada.io/topic?id=38668",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T11:02:37Z"
+  },
+  {
+    "title": "존 카맥: AI에 반대하는 동기가 궁금하다",
+    "url": "https://news.hada.io/topic?id=38669",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T11:35:34Z"
+  },
+  {
+    "title": "War Thunder 공식 포럼 폐쇄",
+    "url": "https://news.hada.io/topic?id=38670",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T11:38:34Z"
+  },
+  {
+    "title": "Kodak, 장기 기록 보존을 위한 마이크로필름 생산 재개",
+    "url": "https://news.hada.io/topic?id=38672",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T12:32:04Z"
+  },
+  {
+    "title": "Show GN: Freeboard: 태블릿으로 필기하고 웹으로 실시간으로 공유",
+    "url": "https://news.hada.io/topic?id=38673",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T13:01:34Z"
+  },
+  {
+    "title": "핵융합 에너지를 향한 플라스마 물리학의 진전",
+    "url": "https://news.hada.io/topic?id=38675",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T13:33:51Z"
+  },
+  {
+    "title": "Show GN: Read On Me - 읽고 싶은 책 중 동네 도서관에서 빌릴 수 있는 책을 보여 주는 웹앱",
+    "url": "https://news.hada.io/topic?id=38676",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-09T13:52:40Z"
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "OpenAI News",
+    "category": "AI",
+    "published": "2026-12-08T08:00:00Z"
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "source": "OpenAI News",
+    "category": "AI",
+    "published": "2026-12-09T16:00:00Z"
+  },
+  {
     "title": "Millennium expands access to OpenAI models and expertise",
     "url": "https://openai.com/index/millennium-expands-openai-access",
     "source": "OpenAI News",
     "category": "AI",
     "published": "2026-12-08T05:00:00Z"
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "source": "OpenAI News",
+    "category": "AI",
+    "published": "2026-12-08T18:00:00Z"
+  },
+  {
+    "title": "Claws Together Strong: OpenClaw Focus Weeks Progress",
+    "url": "https://openclaw.ai/blog/openclaw-focus-weeks-progress/",
+    "source": "OpenClaw Blog",
+    "category": "AI",
+    "published": "2026-12-08T00:00:00Z"
+  },
+  {
+    "title": "November 2026: Attackers Went Where the Keys Were Stored",
+    "url": "https://quantstamp.com/blog/november-2026-attackers-went-where-the-keys-were-stored",
+    "source": "Quantstamp",
+    "category": "Security",
+    "published": "2026-12-08T11:26:00Z"
   },
   {
     "title": "Expanding Safeguards for Teens on Reddit",
@@ -399,7 +749,7 @@
     "published": "2026-12-07T17:00:11Z"
   },
   {
-    "title": "90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust",
+    "title": "Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust",
     "url": "https://shopify.engineering/rust",
     "source": "Shopify Engineering",
     "category": "Engineering",
@@ -427,6 +777,20 @@
     "published": "2026-12-07T18:00:05Z"
   },
   {
+    "title": "Canada and Ontario $10 million to protect farmers and food processors",
+    "url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/canada-and-ontario-10-million-to-protect-farmers-and-food-processors.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-08T16:47:27Z"
+  },
+  {
+    "title": "$1.3 million federal investment will help community infrastructure keep pace with growth in Halifax Regional Municipality",
+    "url": "https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/12/13-million-federal-investment-will-help-community-infrastructure-keep-pace-with-growth-in-halifax-regional-municipality.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-09T11:50:14Z"
+  },
+  {
     "title": "CBSA delivers more results for Canada’s Border Plan in 2026",
     "url": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-delivers-results-for-canadas-border-plan-in-2026.html",
     "source": "Government of Canada",
@@ -448,11 +812,39 @@
     "published": "2026-12-08T13:31:16Z"
   },
   {
+    "title": "Competition Bureau warns Spring Financial about deceptive marketing concerns",
+    "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-warns-spring-financial-about-deceptive-marketing-concerns.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-08T18:07:41Z"
+  },
+  {
     "title": "Death of an inmate from Bath Institution’s Regional Treatment Centre",
     "url": "https://www.canada.ca/en/correctional-service/news/2026/12/death-of-an-inmate-from-bath-institutions-regional-treatment-centre.html",
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-08T15:57:07Z"
+  },
+  {
+    "title": "Death of an inmate from Shepody Healing Centre",
+    "url": "https://www.canada.ca/en/correctional-service/news/2026/12/death-of-an-inmate-from-shepody-healing-centre.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-08T16:47:53Z"
+  },
+  {
+    "title": "Seizure of contraband and unauthorized items at Regional Reception Centre",
+    "url": "https://www.canada.ca/en/correctional-service/news/2026/12/seizure-of-contraband-and-unauthorized-items-at-regional-reception-centre.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-08T16:53:33Z"
+  },
+  {
+    "title": "National Judicial Symposium tour heading to Saskatchewan in January 2027",
+    "url": "https://www.canada.ca/en/department-justice/news/2026/12/national-judicial-symposium-tour-heading-to-saskatchewan-in-january-2027.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-08T18:06:00Z"
   },
   {
     "title": "Canadian Armed Forces concludes Operation KOBOLD, Canada’s contribution to NATO mission in Kosovo",
@@ -469,6 +861,13 @@
     "published": "2026-12-08T13:38:13Z"
   },
   {
+    "title": "Environment and Climate Change Canada presents winter seasonal outlook: very strong El Niño likely to bring milder temperatures and more climate extremes",
+    "url": "https://www.canada.ca/en/environment-climate-change/news/2026/12/environment-and-climate-change-canada-presents-winter-seasonal-outlook-very-strong-el-nino-likely-to-bring-milder-temperatures-and-more-climate-ext.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-08T15:27:27Z"
+  },
+  {
     "title": "FCAC is renewing the National Financial Literacy Strategy to meet Canadians’ changing needs",
     "url": "https://www.canada.ca/en/financial-consumer-agency/news/2026/12/fcac-is-renewing-the-national-financial-literacy-strategy-to-meet-canadians-changing-needs.html",
     "source": "Government of Canada",
@@ -483,11 +882,25 @@
     "published": "2026-12-07T15:00:33Z"
   },
   {
+    "title": "Minister Anand launches North Star: Canada’s Foreign Policy to strengthen Canadian strategic autonomy and national resilience",
+    "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-launches-north-star-canadas-foreign-policy-to-strengthen-canadian-strategic-autonomy-and-national-resilience.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-09T13:36:25Z"
+  },
+  {
     "title": "Minister Anand to welcome Chile's Minister of Foreign Affairs Francisco Pérez Mackenna",
     "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-to-welcome-chiles-minister-of-foreign-affairs-francisco-perez-mackenna.html",
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-07T15:25:09Z"
+  },
+  {
+    "title": "Secretary of State Sarai announces grassroots Canadian organizations selected for Canada LIFTs Catalyst Fund",
+    "url": "https://www.canada.ca/en/global-affairs/news/2026/12/secretary-of-state-sarai-announces-grassroots-canadian-organizations-selected-for-canada-lifts-catalyst-fund.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-08T17:53:10Z"
   },
   {
     "title": "Secretary of State Sarai strengthens Canada–Qatar relations and advances cooperation on global challenges",
@@ -497,11 +910,32 @@
     "published": "2026-12-07T15:00:17Z"
   },
   {
+    "title": "Federal government and Government of Nunavut invest in powerplant replacement in Kugluktuk",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-and-government-of-nunavut-invest-in-powerplant-replacement-in-kugluktuk.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-08T18:00:12Z"
+  },
+  {
     "title": "Tribunal Initiates Inquiry—Low Voltage Power Cables from China",
     "url": "https://www.canada.ca/en/international-trade-tribunal/news/2026/12/tribunal-initiates-inquirylow-voltage-power-cables-from-china.html",
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-07T21:10:00Z"
+  },
+  {
+    "title": "Small businesses generate new economic opportunities across the North",
+    "url": "https://www.canada.ca/en/northern-economic-development/news/2026/12/small-businesses-generate-new-economic-opportunities-across-the-north.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-08T21:02:57Z"
+  },
+  {
+    "title": "PacifiCan invests in Canada's defence manufacturing capabilities",
+    "url": "https://www.canada.ca/en/pacific-economic-development/news/2026/12/pacifican-invests-in-canadas-defence-manufacturing-capabilities.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-08T21:30:05Z"
   },
   {
     "title": "Improving access to treatments for drug-resistant infections in Canada",
@@ -516,6 +950,20 @@
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-08T13:30:00Z"
+  },
+  {
+    "title": "Canadian Digital Regulators Forum advances shared priorities to better serve Canadians",
+    "url": "https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/canadian-digital-regulators-forum-advances-shared-priorities-to-better-serve-canadians.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-09T16:00:12Z"
+  },
+  {
+    "title": "Mobius MST Incident Analysis",
+    "url": "https://www.certik.com/blog/mobius-mst-incident-analysis",
+    "source": "CertiK",
+    "category": "Security",
+    "published": "2026-12-08T23:00:00Z"
   },
   {
     "title": "How PowerX One Turns Social Identity Into Onchain Action",
@@ -537,6 +985,13 @@
     "source": "Cobalt",
     "category": "Security",
     "published": "2026-12-07T18:17:21Z"
+  },
+  {
+    "title": "The future isn't humans vs. AI. It's humans + AI.",
+    "url": "https://www.cobalt.io/blog/the-future-isnt-humans-vs.-ai.-its-humans-ai",
+    "source": "Cobalt",
+    "category": "Security",
+    "published": "2026-11-23T18:49:31Z"
   },
   {
     "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
@@ -581,6 +1036,20 @@
     "published": "2026-12-08T15:30:25Z"
   },
   {
+    "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
+    "url": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-08T18:29:00Z"
+  },
+  {
+    "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+    "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-08T22:50:56Z"
+  },
+  {
     "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
     "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
     "source": "CoinDesk",
@@ -595,6 +1064,27 @@
     "published": "2026-12-08T12:30:00Z"
   },
   {
+    "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+    "url": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-08T23:40:16Z"
+  },
+  {
+    "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
+    "url": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T05:16:10Z"
+  },
+  {
+    "title": "Polymarket's $1 billion raise stalls as Kalshi widens lead and regulatory risks mount",
+    "url": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T12:24:29Z"
+  },
+  {
     "title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
     "url": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
     "source": "CoinDesk",
@@ -607,6 +1097,13 @@
     "source": "CoinDesk",
     "category": "Blockchain",
     "published": "2026-12-08T12:15:00Z"
+  },
+  {
+    "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
+    "url": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T12:25:59Z"
   },
   {
     "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
@@ -679,11 +1176,67 @@
     "published": "2026-12-08T05:29:43Z"
   },
   {
+    "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
+    "url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-08T16:30:22Z"
+  },
+  {
     "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
     "url": "https://www.coindesk.com/markets/2026/12/08/while-bitcoin-races-to-address-quantum-risk-only-8-of-european-banks-have-a-plan-in-motion",
     "source": "CoinDesk",
     "category": "Blockchain",
     "published": "2026-12-08T11:15:07Z"
+  },
+  {
+    "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+    "url": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T07:09:51Z"
+  },
+  {
+    "title": "Bitcoin 'implied volatility' cools after a panic spike to 170%",
+    "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T10:21:15Z"
+  },
+  {
+    "title": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
+    "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T11:09:22Z"
+  },
+  {
+    "title": "Fed is about to make a big mistake, experts say",
+    "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T10:19:09Z"
+  },
+  {
+    "title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
+    "url": "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T04:14:03Z"
+  },
+  {
+    "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
+    "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T11:54:09Z"
+  },
+  {
+    "title": "Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor",
+    "url": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T04:42:33Z"
   },
   {
     "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
@@ -721,11 +1274,32 @@
     "published": "2026-12-08T14:21:33Z"
   },
   {
+    "title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
+    "url": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T02:17:02Z"
+  },
+  {
+    "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+    "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-08T17:07:13Z"
+  },
+  {
     "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
     "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
     "source": "CoinDesk",
     "category": "Blockchain",
     "published": "2026-12-08T15:52:56Z"
+  },
+  {
+    "title": "Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition",
+    "url": "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T06:53:45Z"
   },
   {
     "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
@@ -777,6 +1351,41 @@
     "published": "2026-12-08T11:39:43Z"
   },
   {
+    "title": "Anthropic’s Claude can no longer be used to break widely used encryption",
+    "url": "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T04:25:33Z"
+  },
+  {
+    "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+    "url": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T07:22:00Z"
+  },
+  {
+    "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
+    "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T13:13:39Z"
+  },
+  {
+    "title": "Live updates: Bitcoin climbs above $50,000 ahead of Fed rate hike",
+    "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T13:02:02Z"
+  },
+  {
+    "title": "XRP Ledger catches a flaw that could have charged borrowers twice before lending launch",
+    "url": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-09T08:07:41Z"
+  },
+  {
     "title": "Is Bitcoin Really at Risk? What We Know So Far",
     "url": "https://www.coingecko.com/learn/is-bitcoin-really-at-risk-what-we-know-so-far?locale=en",
     "source": "CoinGecko",
@@ -784,11 +1393,25 @@
     "published": "2026-12-07T08:57:54Z"
   },
   {
+    "title": "Opening remarks on tokenisation at the Global Financial Regulators Summit",
+    "url": "https://www.fsb.org/2026/12/opening-remarks-on-tokenisation-at-the-global-financial-regulators-summit/",
+    "source": "FSB",
+    "category": "Reading",
+    "published": "2026-12-09T12:51:09Z"
+  },
+  {
     "title": "Point Tools vs. a Unified DevSecOps Platform: Webinar Recap",
     "url": "https://www.harness.io/blog/autonomous-sdlc-unified-devsecops-platform-webinar",
     "source": "Harness Blog",
     "category": "AI",
     "published": "2026-12-07T00:00:00Z"
+  },
+  {
+    "title": "Confidence isn’t control: agent security in 2026",
+    "url": "https://www.harness.io/blog/confidence-isnt-control-agent-security-2026",
+    "source": "Harness Blog",
+    "category": "AI",
+    "published": "2026-12-09T00:00:00Z"
   },
   {
     "title": "Give Your CI an AI Brain: Build a PR Summarizer Agent",
@@ -805,10 +1428,24 @@
     "published": "2026-12-07T00:00:00Z"
   },
   {
+    "title": "Android Native Library Fuzzing with AFL++: A Practical Guide to QEMU and Frida Modes",
+    "url": "https://www.ioactive.com/android-native-library-fuzzing-afl-plus-plus/",
+    "source": "IOActive",
+    "category": "Security",
+    "published": "2026-12-09T15:09:59Z"
+  },
+  {
     "title": "NSA Post-Quantum Cryptography Advisory: What CISOs Should Do Next",
     "url": "https://www.netspi.com/blog/executive-blog/ciso-perspectives/nsa-post-quantum-cryptography-advisory-what-cisos-should-do-next/",
     "source": "NetSPI",
     "category": "Security",
     "published": "2026-12-07T19:30:10Z"
+  },
+  {
+    "title": "Microsoft .NET Framework (ASP.NET) | Critical RCE Vulnerability “NemesIIS” (CVE-2026-142748)",
+    "url": "https://www.netspi.com/blog/executive-blog/critical-vulnerability/microsoft-net-framework-asp-net-critical-rce-vulnerability-nemesiis-cve-2026-142748/",
+    "source": "NetSPI",
+    "category": "Security",
+    "published": "2026-12-09T00:49:00Z"
   }
 ]
