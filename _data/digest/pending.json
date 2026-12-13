@@ -1533,6 +1533,146 @@
     "published": "2026-12-12T15:37:10Z"
   },
   {
+    "title": "하드웨어 비용 급등이 2027년 이후 Wikimedia 커뮤니티에 미칠 영향",
+    "url": "https://news.hada.io/topic?id=38880",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T00:09:06Z"
+  },
+  {
+    "title": "Mason - Postgres의 집계 쿼리를 빠르게 처리하는 컬럼형 읽기 복제본",
+    "url": "https://news.hada.io/topic?id=38881",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T00:30:02Z"
+  },
+  {
+    "title": "Home Assistant 2026.12.2 긴급 보안 업데이트",
+    "url": "https://news.hada.io/topic?id=38882",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T01:32:37Z"
+  },
+  {
+    "title": "OpenAI의 확장 리만 가설 증명, Lean 검증 통과",
+    "url": "https://news.hada.io/topic?id=38884",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T02:36:38Z"
+  },
+  {
+    "title": "Acorn Computers 공동 창업자 Chris Curry, 향년 80세로 별세",
+    "url": "https://news.hada.io/topic?id=38885",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T02:39:38Z"
+  },
+  {
+    "title": "QEMU가 당신의 시간을 낭비하고 있다",
+    "url": "https://news.hada.io/topic?id=38890",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T03:32:26Z"
+  },
+  {
+    "title": "고양이 쓰다듬기 시뮬레이터",
+    "url": "https://news.hada.io/topic?id=38891",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T04:31:08Z"
+  },
+  {
+    "title": "Show GN: a&#039;log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
+    "url": "https://news.hada.io/topic?id=38893",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T04:55:17Z"
+  },
+  {
+    "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
+    "url": "https://news.hada.io/topic?id=38895",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T06:32:29Z"
+  },
+  {
+    "title": "Seagate, 내년 HDD 생산분 전량 판매… 가격을 계속 올려도 아직 상한선 못 찾아",
+    "url": "https://news.hada.io/topic?id=38898",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T07:32:37Z"
+  },
+  {
+    "title": "Chrome과 Edge, HTML `&lt;install&gt;` 태그로 PWA 설치 지원",
+    "url": "https://news.hada.io/topic?id=38900",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T08:33:38Z"
+  },
+  {
+    "title": "OpenAI, 11월 매출 성장률 3%로 둔화… 주요 고객 3사의 신규 모델 지출은 전작 대비 95% 감소",
+    "url": "https://news.hada.io/topic?id=38902",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T09:32:53Z"
+  },
+  {
+    "title": "네이버의 물류 투자는 주주 입장에서도 일자리 측면에서도 좋지 않습니다",
+    "url": "https://news.hada.io/topic?id=38903",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T10:17:42Z"
+  },
+  {
+    "title": "컴파일 시점에 메모리 안전성을 검사하는 C와 C++",
+    "url": "https://news.hada.io/topic?id=38906",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T11:32:37Z"
+  },
+  {
+    "title": "Ask HN: 여러분은 무엇에 대해 낙관하고 있나요?",
+    "url": "https://news.hada.io/topic?id=38909",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T12:36:33Z"
+  },
+  {
+    "title": "Show GN: BitChord - 아이폰·아이패드용 오픈소스 YouTube Music 클라이언트",
+    "url": "https://news.hada.io/topic?id=38910",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T13:21:24Z"
+  },
+  {
+    "title": "텍사스주에서 건설이 제안된 데이터센터 중 과반은 고객 없어",
+    "url": "https://news.hada.io/topic?id=38911",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T13:32:07Z"
+  },
+  {
+    "title": "미국인들은 의료비에 짓눌리는데, 헬스케어 기업 CEO들은 43억 달러 챙겨",
+    "url": "https://news.hada.io/topic?id=38912",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T14:32:33Z"
+  },
+  {
+    "title": "사라져 가는 화이트 크리스마스",
+    "url": "https://news.hada.io/topic?id=38913",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T15:34:29Z"
+  },
+  {
+    "title": "전자기 결함 주입으로 스마트 홈 기기 펌웨어 추출하기",
+    "url": "https://news.hada.io/topic?id=38914",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-13T15:37:29Z"
+  },
+  {
     "title": "HALF KELLY",
     "url": "https://news.polymarket.com/p/half-kelly",
     "source": "Polymarket",
@@ -1727,6 +1867,13 @@
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-07T20:00:00Z"
+  },
+  {
+    "title": "Building Canada Strong through sport: Government of Canada strengthens support for national multisport service organizations.",
+    "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/building-canada-strong-through-sport-government-of-canada-strengthens-support-for-national-multisport-service-organizations.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-12T18:00:00Z"
   },
   {
     "title": "Secretary of State van Koeverden announces funding for blind hockey through partnership between Hockey Canada and Canadian Blind Hockey",
@@ -2289,6 +2436,34 @@
     "published": "2026-12-11T15:24:33Z"
   },
   {
+    "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+    "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-12T17:43:48Z"
+  },
+  {
+    "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+    "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-12T16:55:48Z"
+  },
+  {
+    "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+    "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-12T18:55:27Z"
+  },
+  {
+    "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+    "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-12T17:16:39Z"
+  },
+  {
     "title": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes",
     "url": "https://www.coindesk.com/coindesk-indices/2026/12/10/crypto-for-advisors",
     "source": "CoinDesk",
@@ -2833,6 +3008,20 @@
     "source": "CoinDesk",
     "category": "Blockchain",
     "published": "2026-12-11T06:52:49Z"
+  },
+  {
+    "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+    "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-13T15:29:42Z"
+  },
+  {
+    "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+    "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-13T15:31:17Z"
   },
   {
     "title": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
