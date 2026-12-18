@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://0xnefertt.github.io/</loc>
-    <lastmod>2026-12-03T21:19:42.000Z</lastmod>
+    <lastmod>2026-12-18T22:39:36.000Z</lastmod>
   </url>
   <url>
     <loc>https://0xnefertt.github.io/about/</loc>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://0xnefertt.github.io/blog/</loc>
-    <lastmod>2026-12-03T21:19:42.000Z</lastmod>
+    <lastmod>2026-12-18T22:39:36.000Z</lastmod>
   </url>
   <url>
     <loc>https://0xnefertt.github.io/books/</loc>
@@ -32,6 +32,9 @@
   </url>
   <url>
     <loc>https://0xnefertt.github.io/resources/useful-info/</loc>
+  </url>
+  <url>
+    <loc>https://0xnefertt.github.io/resources/digest/2026/week-50/</loc>
   </url>
   <url>
     <loc>https://0xnefertt.github.io/resources/digest/2026/week-49/</loc>
@@ -403,6 +406,14 @@
     <lastmod>2026-11-23T07:03:01.000Z</lastmod>
   </url>
   <url>
+    <loc>https://0xnefertt.github.io/blog/category/study-log/dev/work-on-write-the-compact-code-in-everything/</loc>
+    <lastmod>2026-12-18T22:38:02.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://0xnefertt.github.io/blog/category/useful-tips/in-canada/my-thoughts-living-in-vancouver-approximately-7-months/</loc>
+    <lastmod>2026-12-18T22:39:36.000Z</lastmod>
+  </url>
+  <url>
     <loc>https://0xnefertt.github.io/blog/category/useful-tips/in-canada/vancouver-working-holiday/</loc>
     <lastmod>2026-11-23T07:03:01.000Z</lastmod>
   </url>
@@ -554,6 +565,9 @@
   </url>
   <url>
     <loc>https://0xnefertt.github.io/ko/resources/useful-info/</loc>
+  </url>
+  <url>
+    <loc>https://0xnefertt.github.io/ko/resources/digest/2026/week-50/</loc>
   </url>
   <url>
     <loc>https://0xnefertt.github.io/ko/resources/digest/2026/week-49/</loc>
