@@ -133,6 +133,20 @@
     "published": "2026-12-16T17:31:44Z"
   },
   {
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "source": "GitHub Blog",
+    "category": "AI",
+    "published": "2026-12-17T23:34:10Z"
+  },
+  {
+    "title": "Adding custom CodeQL queries to Code Scanning",
+    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+    "source": "GitHub Blog",
+    "category": "AI",
+    "published": "2026-12-18T16:00:00Z"
+  },
+  {
     "title": "How the UK searched for love IRL in 2026",
     "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/",
     "source": "Google Blog",
@@ -152,6 +166,20 @@
     "source": "Google Blog",
     "category": "AI",
     "published": "2026-12-15T14:00:00Z"
+  },
+  {
+    "title": "A new fund to help scientists validate AI-generated ideas",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-17T17:00:00Z"
+  },
+  {
+    "title": "Google.org supports pediatric literacy in Georgia.",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-17T17:00:00Z"
   },
   {
     "title": "Gemini Decision 2: A frontier decision model",
@@ -210,6 +238,20 @@
     "published": "2026-12-16T18:00:00Z"
   },
   {
+    "title": "Here’s how we help cities time traffic lights to cut emissions.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-17T17:00:00Z"
+  },
+  {
+    "title": "Inside our project to curb stop-and-go traffic",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-17T17:00:00Z"
+  },
+  {
     "title": "Announcing the first research projects selected for REPLIQA",
     "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
     "source": "Google Blog",
@@ -259,11 +301,32 @@
     "published": "2026-12-15T15:00:00Z"
   },
   {
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-17T17:00:00Z"
+  },
+  {
+    "title": "Google Play introduced more ways to reach, build, and grow in 2026.",
+    "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-17T17:00:00Z"
+  },
+  {
     "title": "Providing schools and parents controls for AI products",
     "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
     "source": "Google Blog",
     "category": "AI",
     "published": "2026-12-16T16:16:00Z"
+  },
+  {
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "source": "Google Blog",
+    "category": "AI",
+    "published": "2026-12-17T17:00:00Z"
   },
   {
     "title": "Generate more AI videos in Google Vids through January 31",
@@ -322,6 +385,13 @@
     "published": "2026-12-15T15:47:52Z"
   },
   {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "Hugging Face",
+    "category": "AI",
+    "published": "2026-12-17T19:24:18Z"
+  },
+  {
     "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
     "url": "https://huggingface.co/blog/diffusersjs",
     "source": "Hugging Face",
@@ -336,11 +406,32 @@
     "published": "2026-12-16T12:20:44Z"
   },
   {
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "source": "Hugging Face",
+    "category": "AI",
+    "published": "2026-12-17T17:52:43Z"
+  },
+  {
     "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
     "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
     "source": "Hugging Face",
     "category": "AI",
     "published": "2026-12-15T15:13:08Z"
+  },
+  {
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "source": "Hugging Face",
+    "category": "AI",
+    "published": "2026-12-17T00:00:00Z"
+  },
+  {
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "source": "Hugging Face",
+    "category": "AI",
+    "published": "2026-12-18T05:00:13Z"
   },
   {
     "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -357,6 +448,13 @@
     "published": "2026-12-15T00:00:00Z"
   },
   {
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "source": "Hugging Face",
+    "category": "AI",
+    "published": "2026-12-18T00:00:00Z"
+  },
+  {
     "title": "SmolSwarm: learning to collaborate through self-distillation",
     "url": "https://huggingface.co/blog/smolswarm",
     "source": "Hugging Face",
@@ -371,11 +469,25 @@
     "published": "2026-12-16T00:00:00Z"
   },
   {
+    "title": "Mistral 5. Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "source": "Mistral AI News",
+    "category": "AI",
+    "published": "2026-12-17T12:00:06Z"
+  },
+  {
     "title": "Province moves to better protect public interest, defend private property in courts",
     "url": "https://news.gov.bc.ca/releases/2026AG0073-001186",
     "source": "BC Gov News",
     "category": "Canada",
     "published": "2026-12-15T18:00:00Z"
+  },
+  {
+    "title": "New chief judge appointed to B.C. Provincial Court",
+    "url": "https://news.gov.bc.ca/releases/2026AG0074-001190",
+    "source": "BC Gov News",
+    "category": "Canada",
+    "published": "2026-12-17T18:15:00Z"
   },
   {
     "title": "B.C. launches dedicated support for rural destination events",
@@ -392,6 +504,20 @@
     "published": "2026-12-16T20:08:00Z"
   },
   {
+    "title": "Releasing 2025 speculation and vacancy tax data",
+    "url": "https://news.gov.bc.ca/releases/2026FIN0038-001197",
+    "source": "BC Gov News",
+    "category": "Canada",
+    "published": "2026-12-18T16:00:00Z"
+  },
+  {
+    "title": "Province taking action to strengthen fibre supply opportunities, cut red tape in forestry",
+    "url": "https://news.gov.bc.ca/releases/2026FOR0048-001195",
+    "source": "BC Gov News",
+    "category": "Canada",
+    "published": "2026-12-18T14:30:00Z"
+  },
+  {
     "title": "Ministers’ statements on B.C. surpassing 20,000 drug overdose deaths",
     "url": "https://news.gov.bc.ca/releases/2026HLTH0041-001187",
     "source": "BC Gov News",
@@ -404,6 +530,13 @@
     "source": "BC Gov News",
     "category": "Canada",
     "published": "2026-12-14T22:00:00Z"
+  },
+  {
+    "title": "Province cancels tunnel, commits to new Fraser River bridge",
+    "url": "https://news.gov.bc.ca/releases/2026PREM0041-001193",
+    "source": "BC Gov News",
+    "category": "Canada",
+    "published": "2026-12-17T17:15:00Z"
   },
   {
     "title": "Coroner’s inquest into death of Nicholas Paulokangas starts Jan. 11",
@@ -896,6 +1029,153 @@
     "published": "2026-12-17T15:33:43Z"
   },
   {
+    "title": "Astigmo - 내 난시에 맞춰 진화시킨 코딩 폰트",
+    "url": "https://news.hada.io/topic?id=39211",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T06:33:09Z"
+  },
+  {
+    "title": "X.Org Server 26.1 출시, 5년 만의 첫 메이저 버전",
+    "url": "https://news.hada.io/topic?id=39213",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T07:01:33Z"
+  },
+  {
+    "title": "Show GN: 루비스(Luvis) – AI 에이전트에 공개 주소를 주는 서비스",
+    "url": "https://news.hada.io/topic?id=39214",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T07:09:09Z"
+  },
+  {
+    "title": "Show GN: jihoop - 시스템 프로그래밍과 수학적 증명을 함께 할 수 있는 셀프호스팅 언어",
+    "url": "https://news.hada.io/topic?id=39215",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T07:19:45Z"
+  },
+  {
+    "title": "Gmail, 서드파티 계정의 ‘다른 주소로 메일 보내기(Send as)’ 지원 유지",
+    "url": "https://news.hada.io/topic?id=39216",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T07:31:43Z"
+  },
+  {
+    "title": "Show GN: Liquid Glass Design - 디자인 사례와 구현 자료 모음",
+    "url": "https://news.hada.io/topic?id=39217",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T07:31:50Z"
+  },
+  {
+    "title": "Show GN: RubraSpice: 작고 가벼운 Windows용 네이티브 SPICE 클라이언트",
+    "url": "https://news.hada.io/topic?id=39218",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T07:40:49Z"
+  },
+  {
+    "title": "Show GN: G.A.T.E - 비밀·기억 하네스를 갖춘 AI 키퍼 브라우저 TRPG",
+    "url": "https://news.hada.io/topic?id=39219",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T08:00:07Z"
+  },
+  {
+    "title": "우리 도시의 Hacker News 커뮤니티 찾기",
+    "url": "https://news.hada.io/topic?id=39221",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T08:31:29Z"
+  },
+  {
+    "title": "NoModem - 모뎀 칩과 SIM 카드 없이 5달러짜리 ESP32-S3로 LTE 구현",
+    "url": "https://news.hada.io/topic?id=39223",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T10:35:15Z"
+  },
+  {
+    "title": "Pangram, AI 글 탐지기 오탐 현상금 수상자 발표",
+    "url": "https://news.hada.io/topic?id=39224",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T10:38:15Z"
+  },
+  {
+    "title": "전직 VirtualBox 개발자들, 프로젝트 포크 검토",
+    "url": "https://news.hada.io/topic?id=39225",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T11:01:06Z"
+  },
+  {
+    "title": "BX3D - NES에서 타일로 3D 풍경을 구현하는 엔진",
+    "url": "https://news.hada.io/topic?id=39227",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T13:32:50Z"
+  },
+  {
+    "title": "Show HN: 이젠 다 쓰레기다 - 빅테크 서비스가 나빠진 사례를 날짜와 출처와 함께 기록한 사이트",
+    "url": "https://news.hada.io/topic?id=39229",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T14:48:41Z"
+  },
+  {
+    "title": "독일 연방의회, 인터넷 서비스 제공업체의 IP 주소 보관 의무화 법안 가결",
+    "url": "https://news.hada.io/topic?id=39230",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T14:51:41Z"
+  },
+  {
+    "title": "거짓말, 새빨간 거짓말, 그리고 AI 벤치마크",
+    "url": "https://news.hada.io/topic?id=39231",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T14:54:41Z"
+  },
+  {
+    "title": "운영이 무기한 중단된 온라인 도서관 Anna&#039;s Archive 만세",
+    "url": "https://news.hada.io/topic?id=39232",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T15:32:26Z"
+  },
+  {
+    "title": "Show GN: Onttle - 설명하면 AI가 관리자와 REST API를 만들어 주는 헤드리스 CMS",
+    "url": "https://news.hada.io/topic?id=39233",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T15:34:33Z"
+  },
+  {
+    "title": "Offpunk - 오프라인 우선 커맨드라인 브라우저",
+    "url": "https://news.hada.io/topic?id=39234",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T16:01:09Z"
+  },
+  {
+    "title": "Show GN: Tiny ICN : 인천공항의 실시간 모형을 만들었습니다.",
+    "url": "https://news.hada.io/topic?id=39235",
+    "source": "GeekNews",
+    "category": "Reading",
+    "published": "2026-12-18T16:15:56Z"
+  },
+  {
+    "title": "MATTRESS KING",
+    "url": "https://news.polymarket.com/p/mattress-king",
+    "source": "Polymarket",
+    "category": "Blockchain",
+    "published": "2026-12-18T14:37:51Z"
+  },
+  {
     "title": "How Brex is testing Daybreak to speed up security reviews",
     "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
     "source": "OpenAI News",
@@ -959,6 +1239,20 @@
     "published": "2026-12-15T06:00:00Z"
   },
   {
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI News",
+    "category": "AI",
+    "published": "2026-12-17T17:00:00Z"
+  },
+  {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "OpenAI News",
+    "category": "AI",
+    "published": "2026-12-18T08:00:00Z"
+  },
+  {
     "title": "Is insurance the answer?",
     "url": "https://openai.com/index/is-insurance-the-answer",
     "source": "OpenAI News",
@@ -1001,6 +1295,20 @@
     "published": "2026-12-16T14:00:00Z"
   },
   {
+    "title": "AI Accelerates, Blockchain Adapts",
+    "url": "https://panteracapital.com/blockchain-letter/ai-accelerates-blockchain-adapts/",
+    "source": "Pantera Capital",
+    "category": "Blockchain",
+    "published": "2026-12-17T23:14:05Z"
+  },
+  {
+    "title": "Data Licensing Update",
+    "url": "https://redditinc.com/news/data-licensing-update",
+    "source": "Reddit Blog",
+    "category": "Reading",
+    "published": "2026-12-17T21:30:21Z"
+  },
+  {
     "title": "Getting Ready for Glamsterdam with Lighthouse",
     "url": "https://sigmaprime.io/blog/glamsterdam-hoodi/",
     "source": "Sigma Prime",
@@ -1020,6 +1328,13 @@
     "source": "Toss Tech",
     "category": "Engineering",
     "published": "2026-12-17T10:54:00Z"
+  },
+  {
+    "title": "페이퍼 제로 #2: 개발 없이 만드는 접수 화면",
+    "url": "https://toss.tech/article/paper-zero-2",
+    "source": "Toss Tech",
+    "category": "Engineering",
+    "published": "2026-12-18T09:22:00Z"
   },
   {
     "title": "폭발하는 수요를 감당하는 토스증권 LLM 게이트웨이 구축기",
@@ -1106,6 +1421,13 @@
     "published": "2026-12-15T00:00:00Z"
   },
   {
+    "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
+    "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
+    "source": "BIS",
+    "category": "Reading",
+    "published": "2026-12-18T00:00:00Z"
+  },
+  {
     "title": "Accessibility Standards Canada and the Rick Hansen Foundation join forces to break down accessibility barriers",
     "url": "https://www.canada.ca/en/accessibility-standards-canada/news/2026/12/accessibility-standards-canada-and-the-rick-hansen-foundation-join-forces-to-break-down-accessibility-barriers.html",
     "source": "Government of Canada",
@@ -1118,6 +1440,20 @@
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-15T17:21:57Z"
+  },
+  {
+    "title": "Crust Craft rises to new heights in Alberta",
+    "url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/crust-craft-rises-to-new-heights-in-alberta.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T14:57:19Z"
+  },
+  {
+    "title": "Expanded cycling trails will connect key attractions in the Restigouche region",
+    "url": "https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/12/expanded-cycling-trails-will-connect-key-attractions-in-the-restigouche-region.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T14:47:38Z"
   },
   {
     "title": "Expanding opportunities for recreation and active living in Robertville",
@@ -1174,6 +1510,13 @@
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-14T16:00:00Z"
+  },
+  {
+    "title": "CBSA officers seize more than 18 kg of ketamine at Vancouver International Airport",
+    "url": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-officers-seize-more-than-18-kg-of-ketamine-at-vancouver-international-airport.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T17:00:00Z"
   },
   {
     "title": "CBSA signs Mutual Recognition Arrangement with South Africa to enhance supply chain security and facilitate trade",
@@ -1246,11 +1589,25 @@
     "published": "2026-12-14T21:25:36Z"
   },
   {
+    "title": "Death of an inmate from the Regional Psychiatric Centre",
+    "url": "https://www.canada.ca/en/correctional-service/news/2026/12/death-of-an-inmate-from-the-regional-psychiatric-centre.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T21:14:03Z"
+  },
+  {
     "title": "End of modified routine at Bowden Institution - Minimum Security",
     "url": "https://www.canada.ca/en/correctional-service/news/2026/12/end-of-modified-routine-at-bowden-institution---minimum-security.html",
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-16T21:55:19Z"
+  },
+  {
+    "title": "Seizures of contraband and unauthorized items at Cowansville Institution",
+    "url": "https://www.canada.ca/en/correctional-service/news/2026/12/seizure-of-contraband-and-unauthorized-items-at-cowansville-institution0.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T15:36:01Z"
   },
   {
     "title": "Seizure of contraband and unauthorized items at the Federal Training Centre",
@@ -1330,6 +1687,13 @@
     "published": "2026-12-14T17:31:21Z"
   },
   {
+    "title": "Government of Canada to acquire and test 840 Canadian-made drones for the Canadian Armed Forces",
+    "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/government-of-canada-to-acquire-and-test-840-canadian-made-drones-for-the-canadian-armed-forces.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T23:22:31Z"
+  },
+  {
     "title": "His Majesty’s Canadian Ship Regina returns from Operations HORIZON and NEON",
     "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/his-majestys-canadian-ship-regina-returns-from-operations-horizon-and-neon.html",
     "source": "Government of Canada",
@@ -1365,11 +1729,25 @@
     "published": "2026-12-15T18:29:19Z"
   },
   {
+    "title": "Government of Canada provides nearly $2 billion in funding to extend affordable early learning and child care across Alberta for one year",
+    "url": "https://www.canada.ca/en/employment-social-development/news/2026/12/government-of-canada-provides-nearly-2-billion-in-funding-to-extend-affordable-early-learning-and-child-care-across-alberta-for-one-year.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T16:55:00Z"
+  },
+  {
     "title": "Canada’s top 10 weather stories of 2026",
     "url": "https://www.canada.ca/en/environment-climate-change/news/2026/12/canadas-top-10-weather-stories-of-2026.html",
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-15T18:40:23Z"
+  },
+  {
+    "title": "Government of Canada submits its latest report on progress to reduce greenhouse gas emissions and efforts to address climate change",
+    "url": "https://www.canada.ca/en/environment-climate-change/news/2026/12/government-of-canada-submits-its-latest-report-on-progress-to-reduce-greenhouse-gas-emissions-and-efforts-to-address-climate-change.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T21:13:51Z"
   },
   {
     "title": "Government of Canada invests $2 million to establish the Northern Defence Innovation Centre at Cambrian College",
@@ -1391,6 +1769,13 @@
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-15T17:00:08Z"
+  },
+  {
+    "title": "Minister Thompson announces new wharves and breakwater that will strengthen harbour infrastructure in St. Bride's",
+    "url": "https://www.canada.ca/en/fisheries-oceans/news/2026/12/minister-thompson-announces-new-wharves-and-breakwater-that-will-strengthen-harbour-infrastructure-in-st-brides.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T15:45:06Z"
   },
   {
     "title": "Minister Thompson approves transfer of Clearwater Seafoods fishing licences to FNC Quota",
@@ -1435,11 +1820,32 @@
     "published": "2026-12-16T18:15:28Z"
   },
   {
+    "title": "Building Canada strong by investing in the Courtright Wastewater Treatment Plant expansion",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-the-courtright-wastewater-treatment-plant-expansion.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T16:17:12Z"
+  },
+  {
     "title": "Building Canada strong by investing in the Crystal Pool and Wellness Centre",
     "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-the-crystal-pool-and-wellness-centre.html",
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-15T16:45:00Z"
+  },
+  {
+    "title": "Building Canada strong by investing in the expansion of the Chuck Bailey Recreation Centre",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-the-expansion-of-the-chuck-bailey-recreation-centre.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T18:15:12Z"
+  },
+  {
+    "title": "Building Canada strong by investing in the future of Edmonton’s Citadel Theatre",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-the-future-of-edmontons-citadel-theatre.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T15:15:02Z"
   },
   {
     "title": "Building Canada strong by investing in the modernization of the Musée POP in Trois-Rivières' infrastructure",
@@ -1470,6 +1876,20 @@
     "published": "2026-12-14T14:45:44Z"
   },
   {
+    "title": "Canada and Newfoundland and Labrador invest in water and wastewater infrastructure to support more housing in Conception Bay South",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-newfoundland-and-labrador-invest-in-water-and-wastewater-infrastructure-to-support-more-housing-in-conception-bay-south.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T14:45:00Z"
+  },
+  {
+    "title": "Canada and Nova Scotia announce funding to address unsheltered homelessness and encampments",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-nova-scotia-announce-funding-to-address-unsheltered-homelessness-and-encampments.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T17:15:46Z"
+  },
+  {
     "title": "Canada and Prince Edward Island announce funding to address unsheltered homelessness and encampments",
     "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-prince-edward-island-announce-funding-to-address-unsheltered-homelessness-and-encampments.html",
     "source": "Government of Canada",
@@ -1491,6 +1911,13 @@
     "published": "2026-12-17T15:15:28Z"
   },
   {
+    "title": "Federal government invests nearly $4 million in two projects promoting active transportation in Mercier–Hochelaga-Maisonneuve",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-nearly-4-million-in-two-projects-promoting-active-transportation-in-mercierhochelaga-maisonneuve.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T19:30:10Z"
+  },
+  {
     "title": "Government of Canada invests in pedestrian bridge to improve connectivity to the trail system, schools, and recreation centre in Carbonear",
     "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/government-of-canada-invests-in-pedestrian-bridge-to-improve-connectivity-to-the-trail-system-schools-and-recreation-centre-in-carbonear.html",
     "source": "Government of Canada",
@@ -1505,6 +1932,34 @@
     "published": "2026-12-14T15:15:10Z"
   },
   {
+    "title": "More homes, lower costs and stronger communities: Canada’s government delivers on housing in 2026",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/more-homes-lower-costs-and-stronger-communities-canadas-government-delivers-on-housing-in-2026.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T14:30:38Z"
+  },
+  {
+    "title": "Pedestrian bridge rebuild forms new partnership between Canada and Pickering",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/pedestrian-bridge-rebuild-forms-new-partnership-between-canada-and-pickering.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T15:00:00Z"
+  },
+  {
+    "title": "The federal government is investing in a new commemorative and cultural space at the site of the Montreal Irish Monument",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/the-federal-government-is-investing-in-a-new-commemorative-and-cultural-space-at-the-site-of-the-montreal-irish-monument.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T15:30:06Z"
+  },
+  {
+    "title": "The federal government is investing in the redevelopment of Chic Resto Pop in Montreal",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/the-federal-government-is-investing-in-the-redevelopment-of-chic-resto-pop-in-montreal.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T16:30:32Z"
+  },
+  {
     "title": "The Government of Canada announces a new appointment to the Board of Directors of The Jacques Cartier and Champlain Bridges Incorporated",
     "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/the-government-of-canada-announces-a-new-appointment-to-the-board-of-directors-of-the-jacques-cartier-and-champlain-bridges-incorporated.html",
     "source": "Government of Canada",
@@ -1512,11 +1967,25 @@
     "published": "2026-12-14T21:13:14Z"
   },
   {
+    "title": "The Government of Canada is investing over $11.1 million to support 20 infrastructure projects across Quebec",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/the-government-of-canada-is-investing-over-111-million-to-support-20-infrastructure-projects-across-quebec.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T21:19:27Z"
+  },
+  {
     "title": "Berens River Bridge Project Reaches Key Milestone",
     "url": "https://www.canada.ca/en/indigenous-services-canada/news/2026/12/berens-river-bridge-project-reaches-key-milestone.html",
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-15T16:36:46Z"
+  },
+  {
+    "title": "The Anicinape community of Kitcisakik and Indigenous Services Canada celebrate a new milestone in community health care",
+    "url": "https://www.canada.ca/en/indigenous-services-canada/news/2026/12/the-anicinape-community-of-kitcisakik-and-indigenous-services-canada-celebrate-a-new-milestone-in-community-health-care.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T18:23:40Z"
   },
   {
     "title": "The Government of Canada, Government of Quebec and the City of Québec celebrate the official opening of the Yahndawa’ community living environment",
@@ -1580,6 +2049,13 @@
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-14T15:30:16Z"
+  },
+  {
+    "title": "Law Commission of Canada announces Fall-Winter 2026-2027 Emerging Scholars",
+    "url": "https://www.canada.ca/en/law-commission-canada/news/2026/12/law-commission-of-canada-announces-fall-winter-2026-2027-emerging-scholars.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T22:00:25Z"
   },
   {
     "title": "Behold the dazzling ascent of Brian Mulroney, the “Boy from Baie-Comeau”. Matthew Rankin’s genre-bending NFB feature documentary Ladies and Gentlemen, Brian Mulroney opens in Quebec theatres.",
@@ -1764,6 +2240,13 @@
     "published": "2026-12-14T20:38:32Z"
   },
   {
+    "title": "Commission renews licence for Pickering Nuclear Generating Station and Pickering Waste Management Facility and authorizes refurbishment of Pickering Nuclear Generating Station",
+    "url": "https://www.canada.ca/en/nuclear-safety-commission/news/2026/12/commission-renews-licence-for-pickering-nuclear-generating-station-and-pickering-waste-management-facility-and-authorizes-refurbishment-of-pickerin.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T18:00:00Z"
+  },
+  {
     "title": "Commission renews operating licence for Orano Canada Inc.’s McClean Lake Operation for a period of 2 years",
     "url": "https://www.canada.ca/en/nuclear-safety-commission/news/2026/12/commission-renews-operating-licence-for-orano-canada-incs-mcclean-lake-operation-for-a-period-of-2-years.html",
     "source": "Government of Canada",
@@ -1771,11 +2254,25 @@
     "published": "2026-12-16T18:00:00Z"
   },
   {
+    "title": "Government of Canada responds to Federal Ombudsperson for Victims of Crime’s calls to strengthen victims’ rights and improve justice for survivors of sexual violence",
+    "url": "https://www.canada.ca/en/office-federal-ombudsperson-victims-crime/news/2026/12/government-of-canada-responds-to-federal-ombudsperson-for-victims-of-crimes-calls-to-strengthen-victims-rights-and-improve-justice-for-survivors-of.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T20:08:00Z"
+  },
+  {
     "title": "Building Canada Strong Act receives Royal Assent",
     "url": "https://www.canada.ca/en/one-canadian-economy/news/2026/12/building-canada-strong-act-receives-royal-assent.html",
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-16T19:30:00Z"
+  },
+  {
+    "title": "Government of Canada invests $36.6 million to help B.C. businesses grow and compete globally",
+    "url": "https://www.canada.ca/en/pacific-economic-development/news/2026/12/government-of-canada-invests-366-million-to-help-bc-businesses-grow-and-compete-globally.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T19:30:31Z"
   },
   {
     "title": "Government of Canada invests $8.6 million to strengthen British Columbia’s aerospace, defence and critical minerals sectors",
@@ -1790,6 +2287,13 @@
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-14T15:00:48Z"
+  },
+  {
+    "title": "Government of Canada recognizes six new designations of national historic significance",
+    "url": "https://www.canada.ca/en/parks-canada/news/2026/12/government-of-canada-recognizes-six-new-designations-of-national-historic-significance.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T16:00:00Z"
   },
   {
     "title": "Milestone reached towards protecting the Seal River Watershed",
@@ -1811,6 +2315,13 @@
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-14T16:42:38Z"
+  },
+  {
+    "title": "Government of Canada strengthening supports for Alberta entrepreneurs and businesses to advance innovation and enter new markets",
+    "url": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-strengthening-supports-for-alberta-entrepreneurs-and-businesses-to-advance-innovation-and-enter-new-markets.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T16:18:52Z"
   },
   {
     "title": "PrairiesCan launches the Regional Food Processing Innovation Fund in Alberta, Saskatchewan and Manitoba",
@@ -1855,6 +2366,13 @@
     "published": "2026-12-14T15:30:00Z"
   },
   {
+    "title": "Government of Canada awards contract for mission and rescue boats to be built in Canada using Canadian-sourced aluminum",
+    "url": "https://www.canada.ca/en/public-services-procurement/news/2026/12/government-of-canada-awards-contract-for-mission-and-rescue-boats-to-be-built-in-canada-using-canadian-sourced-aluminum.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-17T16:30:59Z"
+  },
+  {
     "title": "CRTC takes action to help broadcasting companies reach agreements more quickly",
     "url": "https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/crtc-takes-action-to-help-broadcasting-companies-reach-agreements-more-quickly.html",
     "source": "Government of Canada",
@@ -1867,6 +2385,13 @@
     "source": "Government of Canada",
     "category": "Canada",
     "published": "2026-12-15T15:03:28Z"
+  },
+  {
+    "title": "The Government of Canada invests $74.5 million to support trade diversification and unlock private sector investments",
+    "url": "https://www.canada.ca/en/transport-canada/news/2026/12/the-government-of-canada-invests-745-million-to-support-trade-diversification-and-unlock-private-sector-investments.html",
+    "source": "Government of Canada",
+    "category": "Canada",
+    "published": "2026-12-18T14:08:40Z"
   },
   {
     "title": "Transport Canada approves Marine Atlantic to continue operation of the MV Leif Ericson during the peak 2027 season to meet growing passenger demand for ferry services",
@@ -1895,6 +2420,13 @@
     "source": "CertiK",
     "category": "Security",
     "published": "2026-12-16T14:30:35Z"
+  },
+  {
+    "title": "Dymension Hub Incident Analysis",
+    "url": "https://www.certik.com/blog/dymension-hub-incident-analysis",
+    "source": "CertiK",
+    "category": "Security",
+    "published": "2026-12-17T23:00:00Z"
   },
   {
     "title": "Preparing Wallets and Smart Contracts for Post-Quantum Signatures",
@@ -1946,6 +2478,13 @@
     "published": "2026-12-16T12:30:00Z"
   },
   {
+    "title": "Pentester Spotlight — Mehmet Ülkem Demircioğlu",
+    "url": "https://www.cobalt.io/blog/pentester-spotlight-mehmet-%C3%BClkem-demircio%C4%9Flu",
+    "source": "Cobalt",
+    "category": "Security",
+    "published": "2026-12-18T03:20:42Z"
+  },
+  {
     "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
     "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
     "source": "CoinDesk",
@@ -1988,6 +2527,13 @@
     "published": "2026-12-16T17:53:34Z"
   },
   {
+    "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+    "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-17T20:44:33Z"
+  },
+  {
     "title": "Crypto Long & Short: Pre-IPO perpetuals called Anthropic’s open within 0.2%",
     "url": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
     "source": "CoinDesk",
@@ -2028,6 +2574,13 @@
     "source": "CoinDesk",
     "category": "Blockchain",
     "published": "2026-12-17T12:22:17Z"
+  },
+  {
+    "title": "Bitcoin’s year in summary: More pain, less gain",
+    "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-18T12:22:40Z"
   },
   {
     "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
@@ -2128,6 +2681,13 @@
     "published": "2026-12-17T09:38:54Z"
   },
   {
+    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+    "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-18T07:52:10Z"
+  },
+  {
     "title": "In the age of AI, cryptography cannot stand still",
     "url": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
     "source": "CoinDesk",
@@ -2205,6 +2765,13 @@
     "published": "2026-12-16T21:13:58Z"
   },
   {
+    "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+    "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-17T21:47:02Z"
+  },
+  {
     "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
     "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
     "source": "CoinDesk",
@@ -2233,7 +2800,14 @@
     "published": "2026-12-16T12:01:03Z"
   },
   {
-    "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+    "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+    "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-17T18:00:00Z"
+  },
+  {
+    "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
     "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
     "source": "CoinDesk",
     "category": "Blockchain",
@@ -2245,6 +2819,20 @@
     "source": "CoinDesk",
     "category": "Blockchain",
     "published": "2026-12-17T05:19:56Z"
+  },
+  {
+    "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+    "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-18T05:30:56Z"
+  },
+  {
+    "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+    "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+    "source": "CoinDesk",
+    "category": "Blockchain",
+    "published": "2026-12-18T10:37:46Z"
   },
   {
     "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
@@ -2345,6 +2933,13 @@
     "published": "2026-12-16T00:00:00Z"
   },
   {
+    "title": "AI Coding Assistants: When Trusted Channels Lie | Harness",
+    "url": "https://www.harness.io/blog/ai-coding-assistants-when-trusted-channels-lie",
+    "source": "Harness Blog",
+    "category": "AI",
+    "published": "2026-12-18T00:00:00Z"
+  },
+  {
     "title": "Amdahl's Law: Why AI Coding Isn't Shipping Software Faster",
     "url": "https://www.harness.io/blog/amdahls-law-explains-why-ai-isnt-making-your-engineering-team-ship-faster",
     "source": "Harness Blog",
@@ -2401,6 +2996,13 @@
     "published": "2026-12-16T00:00:00Z"
   },
   {
+    "title": "Cargo Crates: Manage and Secure Rust Packages | Harness",
+    "url": "https://www.harness.io/blog/manage-and-secure-cargo-crates-with-harness-artifacts",
+    "source": "Harness Blog",
+    "category": "AI",
+    "published": "2026-12-18T03:34:59Z"
+  },
+  {
     "title": "Microservices Tools: Build, Deploy & Observe Services",
     "url": "https://www.harness.io/blog/microservices-tools",
     "source": "Harness Blog",
@@ -2434,6 +3036,13 @@
     "source": "IOActive",
     "category": "Security",
     "published": "2026-12-17T15:17:23Z"
+  },
+  {
+    "title": "In knots about curves",
+    "url": "https://www.latacora.com/blog/2026/12/17/in-knots-about-curves/",
+    "source": "Latacora",
+    "category": "Security",
+    "published": "2026-12-17T13:00:00Z"
   },
   {
     "title": "Cisco Secure Firewall ASA & FTD VPN Web Server — Critical RCE Vulnerability (CVE-2026-131524)",
