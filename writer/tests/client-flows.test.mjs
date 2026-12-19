@@ -465,7 +465,7 @@ test("cover thumbnails appear while writing, report failures, and can be cleared
   ui.edit("metadata-cover", "assets/img/cover.jpg");
   await settle();
   const thumbnail = document.getElementById("cover-thumbnail");
-  assert.equal(thumbnail.src, "https://0xnefertt.github.io/assets/img/cover.jpg");
+  assert.equal(thumbnail.src, "https://yonayonay.github.io/assets/img/cover.jpg");
   assert.equal(thumbnail.hidden, false);
   assert.equal(document.getElementById("preview-panel").hidden, true);
   thumbnail.dispatchEvent(new dom.window.Event("load"));
@@ -562,7 +562,7 @@ test("adding another language retains the original book body, image positions an
   assert.equal(ui.calls.filter((call) => call.method === "POST" && call.path.endsWith("/media")).length, 0);
   await ui.click("preview-tab");
   const images = [...document.querySelectorAll("#preview-body img")].map((img) => img.getAttribute("src"));
-  assert.deepEqual(images, ["https://0xnefertt.github.io/assets/img/photo.png", "https://example.com/second.png"]);
+  assert.deepEqual(images, ["https://yonayonay.github.io/assets/img/photo.png", "https://example.com/second.png"]);
   assert.equal(document.getElementById("preview-cover").dataset.source, "/assets/img/cover.png");
   assert.match(document.body.textContent, /원문 본문과 이미지를 가져왔습니다/);
 });

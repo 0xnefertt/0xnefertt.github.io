@@ -181,7 +181,7 @@ async function selectCollection(kind: ContentCollection): Promise<boolean> {
   }
 }
 async function imageSrc(source: string): Promise<string> {
-  if (source.startsWith("/assets/")) return `https://0xnefertt.github.io${source}`;
+  if (source.startsWith("/assets/")) return `https://yonayonay.github.io${source}`;
   if (!source.startsWith("/api/media/")) return source;
   if (!mediaUrls.has(source))
     mediaUrls.set(

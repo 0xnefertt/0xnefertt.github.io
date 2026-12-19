@@ -42,7 +42,7 @@ converter.addRule("styledBlock", {
 export function safeLink(value: string): boolean {
   if (!value || /[\u0000-\u001f\u007f]/.test(value)) return false;
   try {
-    const url = new URL(value, "https://0xnefertt.github.io");
+    const url = new URL(value, "https://yonayonay.github.io");
     return ["http:", "https:", "mailto:"].includes(url.protocol) && !url.username && !url.password;
   } catch {
     return false;

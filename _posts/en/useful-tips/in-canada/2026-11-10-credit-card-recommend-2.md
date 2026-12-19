@@ -17,7 +17,7 @@ translation_key: credit-card-recommend-2
 
 > **Affiliate disclosure:** This post includes the author's referral links. If a card application through one of these links is approved, the author may receive reward points. The reader's card costs do not depend on whether they use a link, and the possibility of compensation does not change the criteria used to evaluate the cards. Benefits and fees may change, so check the official terms before applying.
 
-In my previous post, [Canadian Credit Card Recommendations](https://0xnefertt.github.io/ko/blog/category/useful-tips/in-canada/credit-card-recommend/), I recommended the American Express Cobalt, which I still use and enjoy. I recently got another card, so I am writing about it again.
+In my previous post, [Canadian Credit Card Recommendations](/blog/category/useful-tips/in-canada/credit-card-recommend/), I recommended the American Express Cobalt, which I still use and enjoy. I recently got another card, so I am writing about it again.
 
 As I mentioned before, I recommend getting a credit card with better terms rather than simply using one from a major bank such as RBC, CIBC, TD, Scotiabank, or BMO. My reasons are the long-term outlook and convenience. Working holiday participants and international students who have recently arrived in Canada often open bank accounts through promotions recommended by blogs and communities. These have advantages: meeting a few conditions can earn a small cash reward or a gift, and newcomers may have their account fees covered. But if you plan to keep an account for a long time, would it not be better to choose a bank with no account fees from the start? And how convenient would it be to open or close an account without visiting a branch?
 

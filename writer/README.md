@@ -10,7 +10,7 @@ serves a compatible standalone editor for older links.
 - Worker: `nefertt-writer`.
 - URL: <https://nefertt-writer.0xnefertt-writer.workers.dev>.
 - D1 database: `nefertt-writer` (`7106355a-00d4-492d-8b33-c5a7c919ab83`).
-- GitHub repository and publication branch: `0xnefertt/0xnefertt.github.io`, `main`.
+- GitHub repository and publication branch: `yonayonay/yonayonay.github.io`, `main`.
 - Allowed GitHub user ID: `170924802`. Authorization uses this immutable ID rather than the account name.
 - GitHub OAuth App: `0xnefertt Writer`, managed at <https://github.com/settings/applications/3918864>.
 

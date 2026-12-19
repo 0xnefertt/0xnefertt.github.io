@@ -59,7 +59,7 @@ for (const locale of ["en", "ko"]) {
     const navigation = html.match(/<nav[^>]+id="primary-nav"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
     assert.ok(navigation?.includes(`href="/${prefix}resources/"`), "Primary navigation must include localized Resources");
     for (const match of navigation.matchAll(/<a\b[^>]*href="([^"]+)"/g)) {
-      const href = new URL(match[1], "https://0xnefertt.github.io");
+      const href = new URL(match[1], "https://yonayonay.github.io");
       if (href.pathname.includes("/blog/category/"))
         await fs.access(path.join(root, decodeURIComponent(href.pathname).replace(/^\//, ""), "index.html"));
     }
@@ -84,7 +84,7 @@ for (const locale of ["en", "ko"]) {
       assert.ok(html.includes('class="about-page"') && html.includes('class="about-photo"'), "About must render the introduction and profile photo");
       assert.ok(!html.includes('class="post-list"') && !html.includes('class="feed-more"'), "About must not render the blog feed");
       assert.ok(
-        html.includes(`href="https://0xnefertt.github.io/${prefix === "" ? "ko/" : ""}about/"`),
+        html.includes(`href="https://yonayonay.github.io/${prefix === "" ? "ko/" : ""}about/"`),
         "About must link to its translated counterpart"
       );
     }

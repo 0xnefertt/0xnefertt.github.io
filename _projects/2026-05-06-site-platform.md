@@ -10,7 +10,7 @@ category: website
 status: 운영 중
 period: 2026
 role: 개인 프로젝트 · 설계, 구현, 운영
-redirect: https://github.com/0xnefertt/0xnefertt.github.io
+redirect: https://github.com/yonayonay/yonayonay.github.io
 stack:
   - Astro
   - TypeScript

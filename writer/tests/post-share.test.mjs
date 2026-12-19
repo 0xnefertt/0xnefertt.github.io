@@ -19,9 +19,9 @@ before(async () => {
 
 test("share destinations preserve Korean titles and canonical locale paths without tracking queries or fragments", () => {
   const title = "개발 기록 & C++ / 한 줄\n다음 줄";
-  const input = "https://0xnefertt.github.io/ko/blog/2026/example/?utm_source=test#section";
+  const input = "https://yonayonay.github.io/ko/blog/2026/example/?utm_source=test#section";
   const links = postShareLinks(title, input);
-  assert.equal(links.url, "https://0xnefertt.github.io/ko/blog/2026/example/");
+  assert.equal(links.url, "https://yonayonay.github.io/ko/blog/2026/example/");
   assert.equal(new URL(links.facebook).searchParams.get("u"), links.url);
   assert.equal(new URL(links.reddit).searchParams.get("title"), title);
   assert.equal(new URL(links.reddit).searchParams.get("url"), links.url);
@@ -32,7 +32,7 @@ test("share destinations preserve Korean titles and canonical locale paths witho
 });
 
 function setup(lang, writeText) {
-  const url = "https://0xnefertt.github.io/ko/blog/2026/example/";
+  const url = "https://yonayonay.github.io/ko/blog/2026/example/";
   const dom = new JSDOM(
     `<html lang="${lang}"><body><div data-post-share data-share-url="${url}"><button data-share-open>Share</button><dialog><button data-share-close>Close</button><button data-share-copy>Copy</button><input type="url" class="post-share-url" value="${url}"><p data-share-status></p></dialog></div></body></html>`
   );

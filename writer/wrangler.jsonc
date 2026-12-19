@@ -14,8 +14,8 @@
     "not_found_handling": "single-page-application",
   },
   "vars": {
-    "SITE_URL": "https://0xnefertt.github.io",
-    "GITHUB_REPOSITORY": "0xnefertt/0xnefertt.github.io",
+    "SITE_URL": "https://yonayonay.github.io",
+    "GITHUB_REPOSITORY": "yonayonay/yonayonay.github.io",
     "GITHUB_BRANCH": "main",
     "OWNER_ID": "170924802",
     "GITHUB_CLIENT_ID": "Ov23ctl29BzkDWDPKL6t",

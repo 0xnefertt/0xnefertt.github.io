@@ -10,7 +10,7 @@ const adsensePublisherId = import.meta.env.PUBLIC_ADSENSE_PUBLISHER_ID?.trim() ?
 
 export const siteConfig = {
   title: siteSettings.siteTitle,
-  siteUrl: "https://0xnefertt.github.io",
+  siteUrl: new URL(import.meta.env.SITE).origin,
   blogName: siteSettings.blogName,
   blogDescriptionKo: siteSettings.blogDescriptionKo,
   seoDescription: siteSettings.seoDescription,

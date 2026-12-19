@@ -5,7 +5,7 @@ import { markdownStrongFallback } from "./markdown-strong-fallback.mjs";
 import { markdownYoutube } from "./markdown-youtube.mjs";
 
 export default defineConfig({
-  site: "https://0xnefertt.github.io",
+  site: "https://yonayonay.github.io",
   i18n: { defaultLocale: "en", locales: ["en", "ko"], routing: { prefixDefaultLocale: false } },
   markdown: {
     processor: unified({ remarkPlugins: [markdownStrongFallback, markdownYoutube] }),

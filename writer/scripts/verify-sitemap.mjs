@@ -22,7 +22,7 @@ for (const entry of urls) {
   assert.ok(location && !locations.has(location), "Sitemap URLs must be present and unique");
   locations.add(location);
   const url = new URL(location);
-  assert.equal(url.origin, "https://0xnefertt.github.io");
+  assert.equal(url.origin, "https://yonayonay.github.io");
   const modified = entry.getElementsByTagNameNS(namespace, "lastmod")[0]?.textContent;
   if (modified) {
     assert.match(modified, /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/);

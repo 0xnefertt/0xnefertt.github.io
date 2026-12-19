@@ -19,7 +19,7 @@ before(async () => {
     ...options,
     entryPoints: ["../astro/src/lib/site.ts"],
     outfile: ".test-build/description-site.mjs",
-    define: { "import.meta.env": "{}" },
+    define: { "import.meta.env": JSON.stringify({ SITE: "https://blog.example.com/" }) },
     plugins: [
       {
         name: "configured-blog-descriptions",
@@ -65,6 +65,7 @@ test("blog descriptions retain legacy defaults and validate each language indepe
 });
 
 test("public site reads custom English and Korean descriptions from the saved settings", () => {
+  assert.equal(siteModule.siteConfig.siteUrl, "https://blog.example.com");
   assert.equal(siteModule.siteConfig.blogDescription, "Custom English introduction");
   assert.equal(siteModule.siteConfig.blogDescriptionKo, "직접 작성한 한국어 소개");
   assert.equal(siteModule.siteConfig.title, "Configured site name");
