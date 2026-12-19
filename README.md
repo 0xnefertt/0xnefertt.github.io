@@ -1,4 +1,4 @@
-# 0xnefertt's Blog
+# Yona's Blog
 
 A place to write, learn, and share.
 

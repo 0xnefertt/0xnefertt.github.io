@@ -51,6 +51,8 @@ before(async () => {
   aboutContent = await readFile("../_pages/about.md", "utf8");
   aboutKoContent = await readFile("../_pages/ko/about.md", "utf8");
   configuredSettings = JSON.parse(await readFile("../_data/site-settings.json", "utf8"));
+  // Keep the fixture older than today even when the live privacy notice just changed.
+  configuredSettings.privacy.updated = "2000-01-01";
   await mkdir(".test-build", { recursive: true });
   await build({
     entryPoints: ["src/worker.ts"],
@@ -99,6 +101,7 @@ before(async () => {
               { path: aboutPath, sha: originalSha, type: "blob" },
               { path: aboutKoPath, sha: originalSha, type: "blob" },
               { path: "astro/public/assets/img/prof_pic.jpg", sha: originalSha, type: "blob" },
+              { path: "astro/public/assets/img/yona.jpg", sha: originalSha, type: "blob" },
               { path: "astro/public/assets/img/book_covers/세상에서_가장_쉬운_본질육아.png", sha: originalSha, type: "blob" },
               { path: "_data/site-settings.json", sha: settingsSha, type: "blob" },
             ],

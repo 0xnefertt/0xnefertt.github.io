@@ -1,7 +1,7 @@
 ---
 description: Go hang out with your loved ones or something.
 lang: en
-last_updated: 2026-10-11
+last_updated: 2026-12-18
 latest_posts:
   enabled: true
   limit: 5
@@ -11,12 +11,12 @@ permalink: /
 profile:
   align: right
   bio: Go hang out with your loved ones or something.
-  image: prof_pic.jpg
+  image: yona.jpg
   image_circular: false
   location: Vancouver, Canada
   more_info: |
     <p>Software Developer</p> <p>British Columbia, Canada</p> <p>React · TypeScript · Blockchain</p>
-  name: 0xnefertt
+  name: Yona
 social: true
 subtitle: Go hang out with your loved ones or something.
 title: about

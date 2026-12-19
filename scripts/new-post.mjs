@@ -115,7 +115,7 @@ function validateRequired(input, name) {
 
 function seoTitleCandidates(title) {
   const base = title.trim();
-  return [base, `${base} | 0xnefertt`];
+  return [base, `${base} | Yona`];
 }
 
 async function run() {
