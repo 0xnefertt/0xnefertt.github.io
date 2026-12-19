@@ -29,13 +29,13 @@ button:disabled {
 }
 .primary {
   background: var(--accent);
-  color: #fff;
+  color: var(--surface);
   border-color: var(--accent);
   display: inline-block;
 }
 .primary:hover {
-  background: #155c31;
-  color: #fff;
+  background: color-mix(in srgb, var(--accent), black 14%);
+  color: var(--surface);
   text-decoration: none;
 }
 input,
@@ -457,7 +457,7 @@ dialog {
   color: var(--text);
 }
 dialog::backdrop {
-  background: #12171266;
+  background: #211b1e66;
 }
 .dialog-actions {
   display: flex;
@@ -851,7 +851,7 @@ dialog::backdrop {
   border: 1px solid var(--line);
   cursor: pointer;
   text-decoration: underline;
-  text-decoration-color: #1d6c43;
+  text-decoration-color: var(--accent);
   text-underline-offset: 4px;
 }
 .color-tool input {

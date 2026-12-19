@@ -5,8 +5,6 @@
   --text: #242424;
   --text-muted: #686868;
   --line: #e8e8e8;
-  --accent: #14733e;
-  --accent-soft: #eef8f1;
   --max-width: 1080px;
 }
 
@@ -18,8 +16,6 @@ html[data-theme="dark"] {
   --text: #eeeeee;
   --text-muted: #a2a7ad;
   --line: #33373b;
-  --accent: #79d6a0;
-  --accent-soft: #22372b;
 }
 
 body {
